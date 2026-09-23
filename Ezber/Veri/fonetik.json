@@ -1,0 +1,99 @@
+{
+ "harfler": [
+  {
+   "rakam": 0,
+   "harfler": "s, z",
+   "ipucu": "Sıfır s ile başlar."
+  },
+  {
+   "rakam": 1,
+   "harfler": "t, d",
+   "ipucu": "t'nin tek dikey çizgisi var."
+  },
+  {
+   "rakam": 2,
+   "harfler": "n",
+   "ipucu": "n'nin iki ayağı var."
+  },
+  {
+   "rakam": 3,
+   "harfler": "m",
+   "ipucu": "m'nin üç ayağı var."
+  },
+  {
+   "rakam": 4,
+   "harfler": "r",
+   "ipucu": "Dört'ün son harfi r."
+  },
+  {
+   "rakam": 5,
+   "harfler": "l",
+   "ipucu": "Elinin beş parmağı: l ile açılan el."
+  },
+  {
+   "rakam": 6,
+   "harfler": "ş, c, ç, j",
+   "ipucu": "Altı'nın sesi: ş ile c yumuşak, çizgili harfler."
+  },
+  {
+   "rakam": 7,
+   "harfler": "k, g, ğ",
+   "ipucu": "k iki yedi sırt sırta."
+  },
+  {
+   "rakam": 8,
+   "harfler": "f, v",
+   "ipucu": "El yazısı f sekize benzer."
+  },
+  {
+   "rakam": 9,
+   "harfler": "p, b",
+   "ipucu": "p ters çevrilince 9."
+  }
+ ],
+ "pegler": {
+  "0": "su",
+  "1": "tay",
+  "2": "un",
+  "3": "mayo",
+  "4": "arı",
+  "5": "halı",
+  "6": "çay",
+  "7": "kaya",
+  "8": "ev",
+  "9": "ip",
+  "10": "tas",
+  "11": "dut",
+  "12": "ton",
+  "13": "dam",
+  "14": "tır",
+  "15": "dal",
+  "16": "taş",
+  "17": "dağ",
+  "18": "tava",
+  "19": "top",
+  "20": "ense",
+  "93": "pim",
+  "94": "bere",
+  "95": "bal",
+  "96": "baş",
+  "97": "boğa",
+  "98": "büfe",
+  "99": "baba",
+  "100": "tesis",
+  "101": "desti",
+  "102": "tosun",
+  "103": "tasma",
+  "104": "dozer",
+  "105": "dizel",
+  "106": "tuzcu",
+  "107": "tezgâh",
+  "108": "tesviye",
+  "109": "tespih",
+  "110": "tütsü",
+  "111": "tüttü",
+  "112": "tütün",
+  "113": "tutam",
+  "114": "Tatar"
+ }
+}

@@ -1,0 +1,397 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		263C638C882C652BECE6E020 /* cagrisimlar.json in Resources */ = {isa = PBXBuildFile; fileRef = 7FA4A9255D79731EBF851FD2 /* cagrisimlar.json */; };
+		2E737BCAF78B8F945C7F5B25 /* ZincirGorunum.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7DC2C6409E7745BB02442B9 /* ZincirGorunum.swift */; };
+		40510AEADFB2B9D99231929D /* Bilesenler.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA6BE97FE7C3181A7C4478DA /* Bilesenler.swift */; };
+		4AF2615849B35C9C51356826 /* Kart.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97352A82457C355AB2B558C9 /* Kart.swift */; };
+		5B1A6711165938CB3C2039ED /* FonetikGorunum.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0480765C5225FC75863B18D2 /* FonetikGorunum.swift */; };
+		70495B73C174BF289A67677D /* KokGorunum.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD8FB428F1C92FFBD5E255B2 /* KokGorunum.swift */; };
+		735F5A1E7A7B6EAAD862C7F3 /* KartGorunum.swift in Sources */ = {isa = PBXBuildFile; fileRef = 364D0568C794DE65F2E1974C /* KartGorunum.swift */; };
+		83B67DDA9AB979B97049978E /* EzberDepo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C40F9005B26D217A8A39083 /* EzberDepo.swift */; };
+		85F49EFAF94F52C496502024 /* EzberApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32F0BB7E548313BA6771F3E4 /* EzberApp.swift */; };
+		8A811C4BC645AA2B3467D317 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A17A41C2DEDDD03A8A0EC931 /* Assets.xcassets */; };
+		B09F6DF80ED0BAD15372AD34 /* OgrenGorunum.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FF85DBBF34F1DB6613A9407 /* OgrenGorunum.swift */; };
+		CAAC62FC9E1EC7AE2E1C695E /* fonetik.json in Resources */ = {isa = PBXBuildFile; fileRef = 964F6B1BE3C52E0E5A3CD300 /* fonetik.json */; };
+		EE5E811199588B512F8D0EAA /* SurelerGorunum.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A281A17F102538BE8EA6184 /* SurelerGorunum.swift */; };
+		F412897EC5FA33DE8C340D27 /* sureler.json in Resources */ = {isa = PBXBuildFile; fileRef = 5524A0F47E93277B8585C56A /* sureler.json */; };
+		F43479D70AF63F0EE7C2315D /* Veri.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEC1C6E56D2913F95995F617 /* Veri.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0480765C5225FC75863B18D2 /* FonetikGorunum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FonetikGorunum.swift; sourceTree = "<group>"; };
+		1C40F9005B26D217A8A39083 /* EzberDepo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EzberDepo.swift; sourceTree = "<group>"; };
+		2FF85DBBF34F1DB6613A9407 /* OgrenGorunum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OgrenGorunum.swift; sourceTree = "<group>"; };
+		32F0BB7E548313BA6771F3E4 /* EzberApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EzberApp.swift; sourceTree = "<group>"; };
+		364D0568C794DE65F2E1974C /* KartGorunum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KartGorunum.swift; sourceTree = "<group>"; };
+		3A281A17F102538BE8EA6184 /* SurelerGorunum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurelerGorunum.swift; sourceTree = "<group>"; };
+		5524A0F47E93277B8585C56A /* sureler.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = sureler.json; sourceTree = "<group>"; };
+		7FA4A9255D79731EBF851FD2 /* cagrisimlar.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = cagrisimlar.json; sourceTree = "<group>"; };
+		964F6B1BE3C52E0E5A3CD300 /* fonetik.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = fonetik.json; sourceTree = "<group>"; };
+		97352A82457C355AB2B558C9 /* Kart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Kart.swift; sourceTree = "<group>"; };
+		A17A41C2DEDDD03A8A0EC931 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AD8FB428F1C92FFBD5E255B2 /* KokGorunum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KokGorunum.swift; sourceTree = "<group>"; };
+		C8FB72FEED322B8EC010BBB4 /* Ezber.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Ezber.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DA6BE97FE7C3181A7C4478DA /* Bilesenler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bilesenler.swift; sourceTree = "<group>"; };
+		F7DC2C6409E7745BB02442B9 /* ZincirGorunum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZincirGorunum.swift; sourceTree = "<group>"; };
+		FEC1C6E56D2913F95995F617 /* Veri.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Veri.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		4A21AA1AA7BCE862D2DA19F7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C8FB72FEED322B8EC010BBB4 /* Ezber.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		85117836816F6090B352C1F9 /* Gorunum */ = {
+			isa = PBXGroup;
+			children = (
+				DA6BE97FE7C3181A7C4478DA /* Bilesenler.swift */,
+				0480765C5225FC75863B18D2 /* FonetikGorunum.swift */,
+				364D0568C794DE65F2E1974C /* KartGorunum.swift */,
+				AD8FB428F1C92FFBD5E255B2 /* KokGorunum.swift */,
+				2FF85DBBF34F1DB6613A9407 /* OgrenGorunum.swift */,
+				3A281A17F102538BE8EA6184 /* SurelerGorunum.swift */,
+				F7DC2C6409E7745BB02442B9 /* ZincirGorunum.swift */,
+			);
+			path = Gorunum;
+			sourceTree = "<group>";
+		};
+		954B3BCF7D30EE6E658DB365 = {
+			isa = PBXGroup;
+			children = (
+				F0B7B632F209AFF982FB4BCB /* Ezber */,
+				4A21AA1AA7BCE862D2DA19F7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CEDA8E3E9BD9E1DF17F80300 /* Veri */ = {
+			isa = PBXGroup;
+			children = (
+				7FA4A9255D79731EBF851FD2 /* cagrisimlar.json */,
+				964F6B1BE3C52E0E5A3CD300 /* fonetik.json */,
+				5524A0F47E93277B8585C56A /* sureler.json */,
+			);
+			path = Veri;
+			sourceTree = "<group>";
+		};
+		D81D2BC30B470DF2A30E2E6B /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				97352A82457C355AB2B558C9 /* Kart.swift */,
+				FEC1C6E56D2913F95995F617 /* Veri.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		F0B7B632F209AFF982FB4BCB /* Ezber */ = {
+			isa = PBXGroup;
+			children = (
+				A17A41C2DEDDD03A8A0EC931 /* Assets.xcassets */,
+				32F0BB7E548313BA6771F3E4 /* EzberApp.swift */,
+				FEEC21D1D464D05DE3B29CCB /* Depo */,
+				85117836816F6090B352C1F9 /* Gorunum */,
+				D81D2BC30B470DF2A30E2E6B /* Model */,
+				CEDA8E3E9BD9E1DF17F80300 /* Veri */,
+			);
+			path = Ezber;
+			sourceTree = "<group>";
+		};
+		FEEC21D1D464D05DE3B29CCB /* Depo */ = {
+			isa = PBXGroup;
+			children = (
+				1C40F9005B26D217A8A39083 /* EzberDepo.swift */,
+			);
+			path = Depo;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E23B543C2FAD76CC9654629E /* Ezber */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9C7CB9F9CAB8A17C432E9841 /* Build configuration list for PBXNativeTarget "Ezber" */;
+			buildPhases = (
+				95D3351764DC2B7E1C55E63E /* Sources */,
+				3A259635D8C815D0C9A1DBC5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Ezber;
+			packageProductDependencies = (
+			);
+			productName = Ezber;
+			productReference = C8FB72FEED322B8EC010BBB4 /* Ezber.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		432BB8E402A6B0BF129937D7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					E23B543C2FAD76CC9654629E = {
+						DevelopmentTeam = VS255B42JB;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 52DCAFAF07C200BAF0F06ACE /* Build configuration list for PBXProject "Ezber" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 954B3BCF7D30EE6E658DB365;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4A21AA1AA7BCE862D2DA19F7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E23B543C2FAD76CC9654629E /* Ezber */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3A259635D8C815D0C9A1DBC5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A811C4BC645AA2B3467D317 /* Assets.xcassets in Resources */,
+				263C638C882C652BECE6E020 /* cagrisimlar.json in Resources */,
+				CAAC62FC9E1EC7AE2E1C695E /* fonetik.json in Resources */,
+				F412897EC5FA33DE8C340D27 /* sureler.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		95D3351764DC2B7E1C55E63E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				40510AEADFB2B9D99231929D /* Bilesenler.swift in Sources */,
+				85F49EFAF94F52C496502024 /* EzberApp.swift in Sources */,
+				83B67DDA9AB979B97049978E /* EzberDepo.swift in Sources */,
+				5B1A6711165938CB3C2039ED /* FonetikGorunum.swift in Sources */,
+				4AF2615849B35C9C51356826 /* Kart.swift in Sources */,
+				735F5A1E7A7B6EAAD862C7F3 /* KartGorunum.swift in Sources */,
+				70495B73C174BF289A67677D /* KokGorunum.swift in Sources */,
+				B09F6DF80ED0BAD15372AD34 /* OgrenGorunum.swift in Sources */,
+				EE5E811199588B512F8D0EAA /* SurelerGorunum.swift in Sources */,
+				F43479D70AF63F0EE7C2315D /* Veri.swift in Sources */,
+				2E737BCAF78B8F945C7F5B25 /* ZincirGorunum.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B66DAA88AD2763B6C2232B89 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Ezber;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ozden.ezber;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		BDC011557BAA96084839FF6D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Ezber;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ozden.ezber;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		C15E4B6D3B4118BC1C30F6FB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = VS255B42JB;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DDED452297D54EBF6A63EC57 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = VS255B42JB;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		52DCAFAF07C200BAF0F06ACE /* Build configuration list for PBXProject "Ezber" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C15E4B6D3B4118BC1C30F6FB /* Debug */,
+				DDED452297D54EBF6A63EC57 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9C7CB9F9CAB8A17C432E9841 /* Build configuration list for PBXNativeTarget "Ezber" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BDC011557BAA96084839FF6D /* Debug */,
+				B66DAA88AD2763B6C2232B89 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 432BB8E402A6B0BF129937D7 /* Project object */;
+}
