@@ -132,6 +132,11 @@
       "kelime": "secâ",
       "yerine": "seccade",
       "resim": "Gece, sakin bir seccade gibi yeryüzüne seriliyor."
+     },
+     {
+      "kelime": "leyl",
+      "yerine": "Leyla (gece)",
+      "resim": "Leyla adında bir kız gece lambasını söndürüyor."
      }
     ],
     "mealResmi": "Her şey durulmuş, gece sükûnetle örtüsünü sermiş.",
@@ -159,6 +164,11 @@
       "kelime": "âhiret · ûlâ",
       "yerine": "son ve ilk",
       "resim": "İki kapı: ilki küçük ve sade, sonuncusu büyük ve ışıl ışıl."
+     },
+     {
+      "kelime": "hayr",
+      "yerine": "hayır",
+      "resim": "Üstünde 'HAYIRLI' yazan parlak bir etiket."
      }
     ],
     "mealResmi": "Sonrası senin için öncekinden daha hayırlı.",
@@ -175,6 +185,11 @@
       "kelime": "terdâ",
       "yerine": "terazi rıza",
       "resim": "Kutuyu açınca yüzün gülüyor, gönlün razı."
+     },
+     {
+      "kelime": "sevfe",
+      "yerine": "sefa (yakında)",
+      "resim": "Sefa sürerek bekliyorsun: hediye yakında geliyor."
      }
     ],
     "mealResmi": "Rabbin sana verecek, sen de hoşnut olacaksın.",
@@ -191,6 +206,16 @@
       "kelime": "âvâ",
       "yerine": "ev-ava (barınak)",
       "resim": "Çocuğun üstüne sıcak bir çatı kapanıyor."
+     },
+     {
+      "kelime": "elem",
+      "yerine": "elem (… değil mi?)",
+      "resim": "Yüzdeki elem bir soru işaretine dönüşüyor: 'Değil mi?'"
+     },
+     {
+      "kelime": "vecede",
+      "yerine": "vecd (buldu)",
+      "resim": "Fenerli biri sevinçle bağırıyor: 'Buldum!'"
      }
     ],
     "mealResmi": "Seni yetim bulup barındırmadı mı?",
@@ -207,6 +232,11 @@
       "kelime": "hedâ",
       "yerine": "hedef",
       "resim": "Önüne ışıklı bir ok çıkıp hedefi gösteriyor."
+     },
+     {
+      "kelime": "vecede",
+      "yerine": "vecd (buldu)",
+      "resim": "Fenerli biri sevinçle bağırıyor: 'Buldum!'"
      }
     ],
     "mealResmi": "Seni yolunu arar bulup doğru yola iletmedi mi?",
@@ -223,6 +253,11 @@
       "kelime": "ağnâ",
       "yerine": "ağına (dolu ağ)",
       "resim": "Balık ağı doldurulup sofraya boşaltılıyor."
+     },
+     {
+      "kelime": "vecede",
+      "yerine": "vecd (buldu)",
+      "resim": "Fenerli biri sevinçle bağırıyor: 'Buldum!'"
      }
     ],
     "mealResmi": "Seni ihtiyaç içinde bulup zenginleştirmedi mi?",
@@ -234,6 +269,11 @@
       "kelime": "takher",
       "yerine": "kahır",
       "resim": "Çocuğun üstüne kalkan el havada duruyor: 'Kahretme!'"
+     },
+     {
+      "kelime": "emme",
+      "yerine": "amma (öyleyse)",
+      "resim": "Bir işaret parmağı kalkıyor: 'Amma…'"
      }
     ],
     "mealResmi": "Öyleyse yetimi ezme, kahretme.",
@@ -250,6 +290,11 @@
       "kelime": "tenher",
       "yerine": "nehir (azar seli)",
       "resim": "Ağzından azar seli akmak üzere; sen bu nehri kurutuyorsun."
+     },
+     {
+      "kelime": "emme",
+      "yerine": "amma (öyleyse)",
+      "resim": "Bir işaret parmağı kalkıyor: 'Amma…'"
      }
     ],
     "mealResmi": "İsteyeni azarlama, geri çevirme.",
@@ -266,6 +311,11 @@
       "kelime": "haddis",
       "yerine": "hadis (anlatmak)",
       "resim": "Bir kürsüden herkese anlatıyorsun."
+     },
+     {
+      "kelime": "emme",
+      "yerine": "amma (öyleyse)",
+      "resim": "Bir işaret parmağı kalkıyor: 'Amma…'"
      }
     ],
     "mealResmi": "Rabbinin nimetini anlat da anlat.",
@@ -288,6 +338,11 @@
       "kelime": "sadr",
       "yerine": "sadrazam göğsü",
       "resim": "Sadrazamın kabarık, geniş göğsü."
+     },
+     {
+      "kelime": "elem",
+      "yerine": "elem (… değil mi?)",
+      "resim": "Yüzdeki elem bir soru işaretine dönüşüyor: 'Değil mi?'"
      }
     ],
     "mealResmi": "Senin göğsünü açıp genişletmedik mi?",
@@ -304,6 +359,11 @@
       "kelime": "vizr",
       "yerine": "vezir yükü",
       "resim": "Vezirin taşıdığı ağır kasa sırtından kalkıyor."
+     },
+     {
+      "kelime": "'anke",
+      "yerine": "Anka kuşu",
+      "resim": "Anka kuşu yükü pençesine alıp uçuruyor."
      }
     ],
     "mealResmi": "Yükünü senden indirmedik mi?",
@@ -336,6 +396,11 @@
       "kelime": "zikr",
       "yerine": "zikir",
       "resim": "Her yerde adın anılıyor."
+     },
+     {
+      "kelime": "leke",
+      "yerine": "leke (senin için)",
+      "resim": "Adının yanında hiç leke yok; pırıl pırıl."
      }
     ],
     "mealResmi": "Senin şanını yüceltmedik mi?",
@@ -352,6 +417,11 @@
       "kelime": "yüsr",
       "yerine": "yüzer (kolay)",
       "resim": "Yokuşun hemen yanında yüzer gibi kayan bir yürüyen merdiven."
+     },
+     {
+      "kelime": "me'a",
+      "yerine": "mea (beraber)",
+      "resim": "Zorluk ve kolaylık kapıları el ele tutuşmuş."
      }
     ],
     "mealResmi": "Zorlukla beraber bir kolaylık var.",
@@ -390,6 +460,11 @@
       "kelime": "fergab",
       "yerine": "rağbet",
       "resim": "Bütün rağbetin, bütün isteğin tek yöne akıyor."
+     },
+     {
+      "kelime": "ilâ",
+      "yerine": "ila (-e doğru)",
+      "resim": "Tek yöne dönük bir yön oku."
      }
     ],
     "mealResmi": "Yalnız Rabbine yönel, O'na rağbet et.",
@@ -444,6 +519,11 @@
       "kelime": "emîn",
       "yerine": "emin",
       "resim": "Kapıları kilitsiz, herkes emin."
+     },
+     {
+      "kelime": "hâzâ",
+      "yerine": "hazır (bu)",
+      "resim": "Parmağınla gösteriyorsun: işte bu, hazır burada."
      }
     ],
     "mealResmi": "Bu güvenli şehre yemin olsun.",
@@ -460,6 +540,16 @@
       "kelime": "takvîm",
       "yerine": "takvim (düzen)",
       "resim": "Heykelin her ölçüsü takvim gibi düzenli."
+     },
+     {
+      "kelime": "halaknâ",
+      "yerine": "halk etmek (yaratmak)",
+      "resim": "Heykelin kaidesinde tek kelime: YARATILDI."
+     },
+     {
+      "kelime": "insân",
+      "yerine": "insan",
+      "resim": "Aynadaki sen: bu âyet sana söyleniyor."
      }
     ],
     "mealResmi": "İnsanı en güzel biçimde yarattık.",
@@ -476,6 +566,11 @@
       "kelime": "esfele sâfilîn",
       "yerine": "sefil, safil",
       "resim": "En dipteki sefil bodrum."
+     },
+     {
+      "kelime": "sümme",
+      "yerine": "sümme (sonra)",
+      "resim": "Saatin yelkovanı bir tur atıyor: 'Sonra…'"
      }
     ],
     "mealResmi": "Sonra onu aşağıların aşağısına indirdik.",
@@ -492,6 +587,11 @@
       "kelime": "gayru memnûn",
       "yerine": "memnun, kesilmeyen",
       "resim": "Onlara ucu hiç kesilmeyen bir maaş bordrosu uzatılıyor."
+     },
+     {
+      "kelime": "ecr",
+      "yerine": "ecir",
+      "resim": "Bordronun başlığı: ECİR."
      }
     ],
     "mealResmi": "İman edip iyi işler yapanlar hariç; onlara kesintisiz bir ecir var.",
@@ -541,6 +641,11 @@
       "kelime": "halak",
       "yerine": "halk (yaratmak)",
       "resim": "Sayfada yaratılış resimleri."
+     },
+     {
+      "kelime": "bismi",
+      "yerine": "besmele",
+      "resim": "Sayfanın en üstünde parlayan besmele."
      }
     ],
     "mealResmi": "Yaratan Rabbinin adıyla oku!",
@@ -552,6 +657,11 @@
       "kelime": "'alak",
       "yerine": "alaka (yapışan)",
       "resim": "Rahim duvarına alakayla yapışmış minik bir hücre."
+     },
+     {
+      "kelime": "insân",
+      "yerine": "insan",
+      "resim": "Aynadaki sen: bu âyet sana söyleniyor."
      }
     ],
     "mealResmi": "İnsanı bir alakadan yarattı.",
@@ -574,6 +684,11 @@
       "kelime": "kalem",
       "yerine": "kalem",
       "resim": "Kendi kendine yazı yazan bir kalem."
+     },
+     {
+      "kelime": "'alleme",
+      "yerine": "allame (öğretmen)",
+      "resim": "Kalemi tutan eli bir öğretmen yönlendiriyor."
      }
     ],
     "mealResmi": "O ki kalemle öğretti.",
@@ -585,6 +700,11 @@
       "kelime": "'alleme",
       "yerine": "allame (öğretmen)",
       "resim": "Tahtada yazanlar: insanın bilmediği şeyler."
+     },
+     {
+      "kelime": "lem ya'lem",
+      "yerine": "ilim (bilmediği)",
+      "resim": "Tahtada daha önce hiç görmediğin bir satır."
      }
     ],
     "mealResmi": "İnsana bilmediğini öğretti.",
@@ -601,6 +721,11 @@
       "kelime": "yatğâ",
       "yerine": "tağut, taşkın",
       "resim": "Öğrenci taşan bir nehir gibi azıyor."
+     },
+     {
+      "kelime": "insân",
+      "yerine": "insan",
+      "resim": "Aynadaki sen: bu âyet sana söyleniyor."
      }
     ],
     "mealResmi": "Hayır! İnsan gerçekten azar.",
@@ -612,6 +737,11 @@
       "kelime": "istağnâ",
       "yerine": "istiğna (muhtaç değil)",
       "resim": "Cüzdanıyla aynaya bakıp kendini zengin sanıyor."
+     },
+     {
+      "kelime": "raâhü",
+      "yerine": "rey (gördü)",
+      "resim": "Aynada kendini görüp beğeniyor."
      }
     ],
     "mealResmi": "Kendini muhtaç görmediği için.",
@@ -623,6 +753,11 @@
       "kelime": "ruc'â",
       "yerine": "rücu (dönüş)",
       "resim": "Tabela: 'DÖNÜŞ YALNIZ BURAYA'."
+     },
+     {
+      "kelime": "ilâ",
+      "yerine": "ila (-e doğru)",
+      "resim": "Tek yöne dönük bir yön oku."
      }
     ],
     "mealResmi": "Dönüş şüphesiz Rabbinedir.",
@@ -677,6 +812,11 @@
       "kelime": "takvâ",
       "yerine": "takva",
       "resim": "Kulun elinde 'SAKIN' yazan bir fener."
+     },
+     {
+      "kelime": "emera",
+      "yerine": "emir",
+      "resim": "Kul fenerini kaldırıp emrediyor: 'Sakının!'"
      }
     ],
     "mealResmi": "Ya da takvayı emrediyorsa?",
@@ -704,6 +844,11 @@
       "kelime": "yerâ",
       "yerine": "yer yer görmek",
       "resim": "Yazı her yeri gösteriyor: hiçbir köşe gizli değil."
+     },
+     {
+      "kelime": "ya'lem",
+      "yerine": "ilim",
+      "resim": "Tahtadaki bilgiyi hiç öğrenmemiş gibi."
      }
     ],
     "mealResmi": "Bilmiyor mu ki Allah görüyor?",
@@ -720,6 +865,11 @@
       "kelime": "nâsiye",
       "yerine": "nasıl saç (perçem)",
       "resim": "Alnın üstündeki perçem."
+     },
+     {
+      "kelime": "lem yentehi",
+      "yerine": "intiha (son)",
+      "resim": "Adam hiç sona ermeyen yolunda yürüyor; vazgeçmiyor."
      }
     ],
     "mealResmi": "Hayır! Vazgeçmezse onu perçeminden yakalarız.",
@@ -758,6 +908,11 @@
       "kelime": "zebâniyeh",
       "yerine": "zebani",
       "resim": "Cehennem bekçileri kapıda sıraya giriyor."
+     },
+     {
+      "kelime": "sened'u",
+      "yerine": "davet",
+      "resim": "Karşı taraftan da bir davet: telefon çalıyor."
      }
     ],
     "mealResmi": "Biz de zebanileri çağıracağız.",
@@ -823,6 +978,11 @@
       "kelime": "elfi şehr",
       "yerine": "elif-bin, şehir-ay",
       "resim": "Terazinin bir kefesinde bin ay, öbüründe tek gece; tek gece ağır basıyor."
+     },
+     {
+      "kelime": "hayr",
+      "yerine": "hayır",
+      "resim": "Üstünde 'HAYIRLI' yazan parlak bir etiket."
      }
     ],
     "mealResmi": "Kadir gecesi bin aydan hayırlıdır.",
@@ -844,6 +1004,11 @@
       "kelime": "külli emr",
       "yerine": "emir",
       "resim": "Her ışık bir emir mektubu taşıyor."
+     },
+     {
+      "kelime": "izn",
+      "yerine": "izin",
+      "resim": "Her ışığın üstünde bir izin mührü."
      }
     ],
     "mealResmi": "Melekler ve Ruh o gece Rablerinin izniyle her iş için inerler.",
@@ -860,6 +1025,11 @@
       "kelime": "matla'i-l-fecr",
       "yerine": "matla (doğuş), fecir",
       "resim": "Ufukta tan ağarıyor; selam ancak o zaman bitiyor."
+     },
+     {
+      "kelime": "hattâ",
+      "yerine": "hatta (-e kadar)",
+      "resim": "Bir ışık çizgisi ta ufka kadar uzanıyor."
      }
     ],
     "mealResmi": "O gece tan yeri ağarana kadar esenliktir.",
@@ -882,6 +1052,16 @@
       "kelime": "beyyine",
       "yerine": "beyan",
       "resim": "Büfeye apaçık bir beyan dosyası geliyor."
+     },
+     {
+      "kelime": "ehli-l-kitâb",
+      "yerine": "ehil, kitap",
+      "resim": "Ellerinde kitap tutan bir grup."
+     },
+     {
+      "kelime": "müşrikîn",
+      "yerine": "şirket (ortak)",
+      "resim": "Yanında putlarına ortak arayan bir grup."
      }
     ],
     "mealResmi": "Kitap ehli ve müşriklerden inkâr edenler, kendilerine apaçık delil gelene kadar ayrılacak değillerdi.",
@@ -903,6 +1083,11 @@
       "kelime": "mutahhara",
       "yerine": "tahâret (temiz)",
       "resim": "Sayfalar pırıl pırıl, lekesiz."
+     },
+     {
+      "kelime": "yetlû",
+      "yerine": "tilavet",
+      "resim": "Elçi sayfaları yüksek sesle tilavet ediyor."
      }
     ],
     "mealResmi": "Allah'tan gelen, tertemiz sayfaları okuyan bir elçi.",
@@ -951,6 +1136,16 @@
       "kelime": "salât · zekât",
       "yerine": "namaz ve zekât",
       "resim": "Listede bir seccade ve bir zekât kesesi."
+     },
+     {
+      "kelime": "ümirû",
+      "yerine": "emir",
+      "resim": "Listenin başlığı: EMİR."
+     },
+     {
+      "kelime": "dînü-l-kayyime",
+      "yerine": "kayyum",
+      "resim": "3. âyetteki dimdik kitaplar burada da duruyor."
      }
     ],
     "mealResmi": "Onlara ancak dini Allah'a halis kılıp hanifler olarak O'na ibadet etmeleri, namazı kılıp zekâtı vermeleri emredildi. Dosdoğru din budur.",
@@ -967,6 +1162,11 @@
       "kelime": "şerru-l-beriyye",
       "yerine": "şer, beriyye (yaratılmış)",
       "resim": "Kuyunun üstünde 'EN ŞERLİLER' tabelası."
+     },
+     {
+      "kelime": "hâlidîn",
+      "yerine": "Halit (ebedî)",
+      "resim": "Kuyunun duvarına kazınmış: EBEDÎ."
      }
     ],
     "mealResmi": "İnkâr edenler cehennem ateşindedir, orada ebedî kalırlar; onlar yaratılmışların en şerlisidir.",
@@ -978,6 +1178,11 @@
       "kelime": "hayru-l-beriyye",
       "yerine": "hayır",
       "resim": "Bahçe kapısında 'EN HAYIRLILAR' tabelası."
+     },
+     {
+      "kelime": "hayr",
+      "yerine": "hayır",
+      "resim": "Üstünde 'HAYIRLI' yazan parlak bir etiket."
      }
     ],
     "mealResmi": "İman edip salih amel işleyenler, yaratılmışların en hayırlısıdır.",
@@ -999,6 +1204,16 @@
       "kelime": "haşiye",
       "yerine": "haşyet",
       "resim": "Kapıda bir not: 'Rabbinden korkana'."
+     },
+     {
+      "kelime": "tecrî",
+      "yerine": "cari (akan)",
+      "resim": "Cari hesap gibi hiç durmadan akan ırmaklar."
+     },
+     {
+      "kelime": "ebedâ",
+      "yerine": "ebedî",
+      "resim": "Bahçe kapısında da aynı yazı: EBEDÎ."
      }
     ],
     "mealResmi": "Mükâfatları altlarından ırmaklar akan Adn cennetleridir; Allah onlardan razı, onlar da O'ndan razı. Bu, Rabbinden korkana.",
@@ -1048,6 +1263,11 @@
       "kelime": "mâ lehâ",
       "yerine": "maleha? (ona ne?)",
       "resim": "Adam elini kaldırıp soruyor: 'Ne oluyor buna?'"
+     },
+     {
+      "kelime": "insân",
+      "yerine": "insan",
+      "resim": "Aynadaki sen: bu âyet sana söyleniyor."
      }
     ],
     "mealResmi": "ve insan 'Ona ne oluyor?' dediğinde,",
@@ -1064,6 +1284,11 @@
       "kelime": "ahbâr",
       "yerine": "haber",
       "resim": "Toprağın sesi: 'Son dakika haberleri'."
+     },
+     {
+      "kelime": "yevm",
+      "yerine": "yevmiye (gün)",
+      "resim": "Herkes gündeliğini almak için sıraya girmiş; o gün hesap günü."
      }
     ],
     "mealResmi": "O gün yer haberlerini anlatır,",
@@ -1096,6 +1321,11 @@
       "kelime": "a'mâl",
       "yerine": "amel",
       "resim": "Herkesin elinde kendi amel defteri."
+     },
+     {
+      "kelime": "yevm",
+      "yerine": "yevmiye (gün)",
+      "resim": "Herkes gündeliğini almak için sıraya girmiş; o gün hesap günü."
      }
     ],
     "mealResmi": "O gün insanlar amelleri gösterilsin diye bölük bölük çıkarlar.",
@@ -1117,6 +1347,16 @@
       "kelime": "hayr",
       "yerine": "hayır",
       "resim": "Kıvılcım 'HAYIR' diye parlıyor."
+     },
+     {
+      "kelime": "ya'mel",
+      "yerine": "amel",
+      "resim": "Defterine küçük bir iyilik yazılıyor."
+     },
+     {
+      "kelime": "yerah",
+      "yerine": "yer yer görmek",
+      "resim": "O iyiliği her yerde karşında görüyorsun."
      }
     ],
     "mealResmi": "Kim zerre kadar hayır işlerse onu görür.",
@@ -1225,6 +1465,11 @@
       "kelime": "kenûd",
       "yerine": "kanat kırık (nankör)",
       "resim": "Kırık kanatlı, çorak tarla gibi hiç ürün vermeyen biri."
+     },
+     {
+      "kelime": "insân",
+      "yerine": "insan",
+      "resim": "Aynadaki sen: bu âyet sana söyleniyor."
      }
     ],
     "mealResmi": "İnsan Rabbine karşı çok nankördür.",
@@ -1295,6 +1540,11 @@
       "kelime": "habîr",
       "yerine": "haber",
       "resim": "Her şeyin haberi bir dosyada: hiçbir şey eksik değil."
+     },
+     {
+      "kelime": "yevm",
+      "yerine": "yevmiye (gün)",
+      "resim": "Herkes gündeliğini almak için sıraya girmiş; o gün hesap günü."
      }
     ],
     "mealResmi": "O gün Rableri onlardan elbette haberdardır.",
@@ -1350,6 +1600,16 @@
       "kelime": "mebsûs",
       "yerine": "mebsut (yayılmış)",
       "resim": "Her yere dağılmışlar."
+     },
+     {
+      "kelime": "yevm",
+      "yerine": "yevmiye (gün)",
+      "resim": "Herkes gündeliğini almak için sıraya girmiş; o gün hesap günü."
+     },
+     {
+      "kelime": "nâs",
+      "yerine": "nas (insanlar)",
+      "resim": "Kalabalık bir insan seli."
      }
     ],
     "mealResmi": "O gün insanlar yayılmış pervaneler gibi olur,",
@@ -1490,6 +1750,11 @@
       "kelime": "makâbir",
       "yerine": "makber (mezar)",
       "resim": "Sıra sıra mezar taşları."
+     },
+     {
+      "kelime": "hattâ",
+      "yerine": "hatta (-e kadar)",
+      "resim": "Bir ışık çizgisi ta ufka kadar uzanıyor."
      }
     ],
     "mealResmi": "ta ki kabirleri ziyaret edinceye kadar.",
@@ -1528,6 +1793,11 @@
       "kelime": "'ilme-l-yakîn",
       "yerine": "ilim, yakin (kesin)",
       "resim": "Kesin bilgi dosyası: '%100 KESİN'."
+     },
+     {
+      "kelime": "lev",
+      "yerine": "levha (keşke)",
+      "resim": "Bir levha: 'KEŞKE BİLSEYDİNİZ'."
      }
     ],
     "mealResmi": "Hayır! Keşke kesin bir bilgiyle bilseydiniz.",
@@ -1555,6 +1825,11 @@
       "kelime": "'ayne-l-yakîn",
       "yerine": "ayn (göz), yakin",
       "resim": "Gözünün içinde alev yansıması: kesin görüş."
+     },
+     {
+      "kelime": "sümme",
+      "yerine": "sümme (sonra)",
+      "resim": "Saatin yelkovanı bir tur atıyor: 'Sonra…'"
      }
     ],
     "mealResmi": "Sonra onu kesin bir gözle göreceksiniz.",
@@ -1571,6 +1846,16 @@
       "kelime": "ne'îm",
       "yerine": "nimet",
       "resim": "Masada hayatında aldığın her nimet dizili."
+     },
+     {
+      "kelime": "sümme",
+      "yerine": "sümme (sonra)",
+      "resim": "Saatin yelkovanı bir tur atıyor: 'Sonra…'"
+     },
+     {
+      "kelime": "yevm",
+      "yerine": "yevmiye (gün)",
+      "resim": "Herkes gündeliğini almak için sıraya girmiş; o gün hesap günü."
      }
     ],
     "mealResmi": "Sonra o gün nimetlerden elbette sorguya çekileceksiniz.",
@@ -1599,6 +1884,11 @@
       "kelime": "husr",
       "yerine": "hüsran",
       "resim": "Muhasebe defterinde kırmızı 'HÜSRAN' yazısı."
+     },
+     {
+      "kelime": "insân",
+      "yerine": "insan",
+      "resim": "Aynadaki sen: bu âyet sana söyleniyor."
      }
     ],
     "mealResmi": "insan gerçekten hüsrandadır.",
@@ -1620,6 +1910,11 @@
       "kelime": "hakk · sabr",
       "yerine": "hak ve sabır",
       "resim": "Fısıltılar: 'HAK' ve 'SABIR'."
+     },
+     {
+      "kelime": "illâ",
+      "yerine": "illa (ancak)",
+      "resim": "Kapıda liste: 'İLLA BU DÖRT KİŞİ'."
      }
     ],
     "mealResmi": "Ancak iman edenler, salih amel işleyenler, birbirine hakkı ve sabrı tavsiye edenler müstesna.",
@@ -1642,6 +1937,11 @@
       "kelime": "hümeze · lümeze",
       "yerine": "hımm-meze, lüm-meze",
       "resim": "Biri 'hımm' diye arkandan konuşuyor, öbürü kaş göz ediyor."
+     },
+     {
+      "kelime": "küll",
+      "yerine": "külliyen (her)",
+      "resim": "Her birinin boynunda aynı tabela."
      }
     ],
     "mealResmi": "Arkadan çekiştiren, kaş göz eden her birinin vay haline!",
@@ -1658,6 +1958,11 @@
       "kelime": "'addede",
       "yerine": "adet (saymak)",
       "resim": "Tek tek sayıyor: bir, iki, üç…"
+     },
+     {
+      "kelime": "mâl",
+      "yerine": "mal",
+      "resim": "Torbada şıngırdayan mal."
      }
     ],
     "mealResmi": "O ki mal toplayıp onu sayıp durur.",

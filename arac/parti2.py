@@ -431,3 +431,71 @@ PARTI = {
      "uzatılmış direkler içinde.", ""),
 }),
 }
+
+# Ek çağrışımlar: âyette açıkta kalan kelimeler. Tekrar eden kelimeler her sûrede aynı resmi kullanır.
+YEVM = ("yevm", "yevmiye (gün)", "Herkes gündeliğini almak için sıraya girmiş; o gün hesap günü.")
+INSAN = ("insân", "insan", "Aynadaki sen: bu âyet sana söyleniyor.")
+SUMME = ("sümme", "sümme (sonra)", "Saatin yelkovanı bir tur atıyor: 'Sonra…'")
+EMME = ("emme", "amma (öyleyse)", "Bir işaret parmağı kalkıyor: 'Amma…'")
+HATTA = ("hattâ", "hatta (-e kadar)", "Bir ışık çizgisi ta ufka kadar uzanıyor.")
+ILA = ("ilâ", "ila (-e doğru)", "Tek yöne dönük bir yön oku.")
+ELEM = ("elem", "elem (… değil mi?)", "Yüzdeki elem bir soru işaretine dönüşüyor: 'Değil mi?'")
+VECEDE = ("vecede", "vecd (buldu)", "Fenerli biri sevinçle bağırıyor: 'Buldum!'")
+HAYR = ("hayr", "hayır", "Üstünde 'HAYIRLI' yazan parlak bir etiket.")
+EK = {
+93: {2: [("leyl", "Leyla (gece)", "Leyla adında bir kız gece lambasını söndürüyor.")],
+     4: [HAYR],
+     5: [("sevfe", "sefa (yakında)", "Sefa sürerek bekliyorsun: hediye yakında geliyor.")],
+     6: [ELEM, VECEDE], 7: [VECEDE], 8: [VECEDE],
+     9: [EMME], 10: [EMME], 11: [EMME]},
+94: {1: [ELEM],
+     2: [("'anke", "Anka kuşu", "Anka kuşu yükü pençesine alıp uçuruyor.")],
+     4: [("leke", "leke (senin için)", "Adının yanında hiç leke yok; pırıl pırıl.")],
+     5: [("me'a", "mea (beraber)", "Zorluk ve kolaylık kapıları el ele tutuşmuş.")],
+     8: [ILA]},
+95: {3: [("hâzâ", "hazır (bu)", "Parmağınla gösteriyorsun: işte bu, hazır burada.")],
+     4: [("halaknâ", "halk etmek (yaratmak)", "Heykelin kaidesinde tek kelime: YARATILDI."), INSAN],
+     5: [SUMME],
+     6: [("ecr", "ecir", "Bordronun başlığı: ECİR.")]},
+96: {1: [("bismi", "besmele", "Sayfanın en üstünde parlayan besmele.")],
+     2: [INSAN],
+     4: [("'alleme", "allame (öğretmen)", "Kalemi tutan eli bir öğretmen yönlendiriyor.")],
+     5: [("lem ya'lem", "ilim (bilmediği)", "Tahtada daha önce hiç görmediğin bir satır.")],
+     6: [INSAN],
+     7: [("raâhü", "rey (gördü)", "Aynada kendini görüp beğeniyor.")],
+     8: [ILA],
+     12: [("emera", "emir", "Kul fenerini kaldırıp emrediyor: 'Sakının!'")],
+     14: [("ya'lem", "ilim", "Tahtadaki bilgiyi hiç öğrenmemiş gibi.")],
+     15: [("lem yentehi", "intiha (son)", "Adam hiç sona ermeyen yolunda yürüyor; vazgeçmiyor.")],
+     18: [("sened'u", "davet", "Karşı taraftan da bir davet: telefon çalıyor.")]},
+97: {3: [HAYR],
+     4: [("izn", "izin", "Her ışığın üstünde bir izin mührü.")],
+     5: [HATTA]},
+98: {1: [("ehli-l-kitâb", "ehil, kitap", "Ellerinde kitap tutan bir grup."),
+         ("müşrikîn", "şirket (ortak)", "Yanında putlarına ortak arayan bir grup.")],
+     2: [("yetlû", "tilavet", "Elçi sayfaları yüksek sesle tilavet ediyor.")],
+     5: [("ümirû", "emir", "Listenin başlığı: EMİR."),
+         ("dînü-l-kayyime", "kayyum", "3. âyetteki dimdik kitaplar burada da duruyor.")],
+     6: [("hâlidîn", "Halit (ebedî)", "Kuyunun duvarına kazınmış: EBEDÎ.")],
+     7: [HAYR],
+     8: [("tecrî", "cari (akan)", "Cari hesap gibi hiç durmadan akan ırmaklar."),
+         ("ebedâ", "ebedî", "Bahçe kapısında da aynı yazı: EBEDÎ.")]},
+99: {3: [INSAN], 4: [YEVM], 6: [YEVM],
+     7: [("ya'mel", "amel", "Defterine küçük bir iyilik yazılıyor."),
+         ("yerah", "yer yer görmek", "O iyiliği her yerde karşında görüyorsun.")]},
+100: {6: [INSAN], 11: [YEVM]},
+101: {4: [YEVM, ("nâs", "nas (insanlar)", "Kalabalık bir insan seli.")]},
+102: {2: [HATTA],
+      4: [SUMME],
+      5: [("lev", "levha (keşke)", "Bir levha: 'KEŞKE BİLSEYDİNİZ'.")],
+      7: [SUMME],
+      8: [SUMME, YEVM]},
+103: {2: [INSAN],
+      3: [("illâ", "illa (ancak)", "Kapıda liste: 'İLLA BU DÖRT KİŞİ'.")]},
+104: {1: [("küll", "külliyen (her)", "Her birinin boynunda aynı tabela.")],
+      2: [("mâl", "mal", "Torbada şıngırdayan mal.")]},
+}
+for _s, _ek in EK.items():
+    for _a, _yeni in _ek.items():
+        _an = PARTI[_s][2][_a][0]
+        _an += [k for k in _yeni if k[0] not in {x[0] for x in _an}]
