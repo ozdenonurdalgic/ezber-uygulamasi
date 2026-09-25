@@ -9,7 +9,7 @@ import csv, json, os
 
 KOK = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 BURA = os.path.dirname(os.path.abspath(__file__))
-SURELER = [1] + list(range(78, 115))
+SURELER = [1] + list(range(67, 115))
 
 def oku(dosya):
     d = {}

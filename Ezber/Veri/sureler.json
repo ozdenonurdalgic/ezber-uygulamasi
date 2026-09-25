@@ -50,6 +50,2680 @@
   ]
  },
  {
+  "no": 67,
+  "ad": "Mülk",
+  "anlam": "Mülk",
+  "yer": "Mekkî",
+  "ayetler": [
+   {
+    "no": 1,
+    "arapca": "تَبَٰرَكَ ٱلَّذِي بِيَدِهِ ٱلۡمُلۡكُ وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٌ",
+    "okunus": "tebârake-lleẕî biyedihi-lmülk. vehüve `alâ külli şey'in ḳadîr.",
+    "meal": "Mutlak hükümranlık elinde bulunan Allah, yüceler yücesidir ve O'nun her şeye gücü yeter."
+   },
+   {
+    "no": 2,
+    "arapca": "ٱلَّذِي خَلَقَ ٱلۡمَوۡتَ وَٱلۡحَيَوٰةَ لِيَبۡلُوَكُمۡ أَيُّكُمۡ أَحۡسَنُ عَمَلٗاۚ وَهُوَ ٱلۡعَزِيزُ ٱلۡغَفُورُ",
+    "okunus": "elleẕî ḫaleḳa-lmevte velḥayâte liyeblüveküm eyyüküm aḥsenü `amelâ. vehüve-l`azîzü-lgafûr.",
+    "meal": "O, hanginizin daha güzel iş yapacağınızı denemek için ölümü ve hayatı yarattı. O, üstündür, bağışlayandır."
+   },
+   {
+    "no": 3,
+    "arapca": "ٱلَّذِي خَلَقَ سَبۡعَ سَمَٰوَٰتٖ طِبَاقٗاۖ مَّا تَرَىٰ فِي خَلۡقِ ٱلرَّحۡمَٰنِ مِن تَفَٰوُتٖۖ فَٱرۡجِعِ ٱلۡبَصَرَ هَلۡ تَرَىٰ مِن فُطُورٖ",
+    "okunus": "elleẕî ḫaleḳa seb`a semâvâtin ṭibâḳâ. mâ terâ fî ḫalḳi-rraḥmâni min tefâvüt. ferci`i-lbeṣara hel terâ min füṭûr.",
+    "meal": "O, yedi göğü, birbiri üzerine yarattı. Rahmân'ın yaratmasında bir aykırılık, uygunsuzluk görmezsin. Gözünü döndür de bak, bir bozukluk görüyor musun?"
+   },
+   {
+    "no": 4,
+    "arapca": "ثُمَّ ٱرۡجِعِ ٱلۡبَصَرَ كَرَّتَيۡنِ يَنقَلِبۡ إِلَيۡكَ ٱلۡبَصَرُ خَاسِئٗا وَهُوَ حَسِيرٞ",
+    "okunus": "ŝümme-rci`i-lbeṣara kerrateyni yenḳalib ileyke-lbeṣaru ḫâsiev vehüve ḥasîr.",
+    "meal": "Sonra gözünü tekrar tekrar döndür (bak). Göz (aradığı bozukluğu bulmaktan) âciz ve bitkin halde sana dönecektir."
+   },
+   {
+    "no": 5,
+    "arapca": "وَلَقَدۡ زَيَّنَّا ٱلسَّمَآءَ ٱلدُّنۡيَا بِمَصَٰبِيحَ وَجَعَلۡنَٰهَا رُجُومٗا لِّلشَّيَٰطِينِۖ وَأَعۡتَدۡنَا لَهُمۡ عَذَابَ ٱلسَّعِيرِ",
+    "okunus": "veleḳad zeyyenne-ssemâe-ddünyâ bimeṣâbîḥa vece`alnâhâ rucûmel lişşeyâṭîni vea`tednâ lehüm `aẕâbe-sse`îr.",
+    "meal": "Andolsun biz, en yakın göğü kandillerle donattık ve onları, şeytanlar için taşlamalar yaptık. Ve onlar için alevli ateş azabını hazırladık."
+   },
+   {
+    "no": 6,
+    "arapca": "وَلِلَّذِينَ كَفَرُواْ بِرَبِّهِمۡ عَذَابُ جَهَنَّمَۖ وَبِئۡسَ ٱلۡمَصِيرُ",
+    "okunus": "velilleẕîne keferû birabbihim `aẕâbü cehennem. vebi'se-lmeṣîr.",
+    "meal": "Rablerini inkâr edenler için cehennem azabı vardır. Ne kötü gidilecek yerdir o!"
+   },
+   {
+    "no": 7,
+    "arapca": "إِذَآ أُلۡقُواْ فِيهَا سَمِعُواْ لَهَا شَهِيقٗا وَهِيَ تَفُورُ",
+    "okunus": "iẕâ ülḳû fîhâ semi`û lehâ şehîḳav vehiye tefûr.",
+    "meal": "Oraya atıldıklarında, onun kaynarken çıkardığı uğultuyu işitirler."
+   },
+   {
+    "no": 8,
+    "arapca": "تَكَادُ تَمَيَّزُ مِنَ ٱلۡغَيۡظِۖ كُلَّمَآ أُلۡقِيَ فِيهَا فَوۡجٞ سَأَلَهُمۡ خَزَنَتُهَآ أَلَمۡ يَأۡتِكُمۡ نَذِيرٞ",
+    "okunus": "tekâdü temeyyezü mine-lgayż. küllemâ ülḳiye fîhâ fevcün seelehüm ḫazenetühâ elem ye'tiküm neẕîr.",
+    "meal": "Az daha öfkeden çatlayacak. Her ne zaman oraya bir topluluk atılsa, onun bekçileri onlara: \"Size korkutucu bir peygamber gelmemiş miydi?\" diye sorarlar."
+   },
+   {
+    "no": 9,
+    "arapca": "قَالُواْ بَلَىٰ قَدۡ جَآءَنَا نَذِيرٞ فَكَذَّبۡنَا وَقُلۡنَا مَا نَزَّلَ ٱللَّهُ مِن شَيۡءٍ إِنۡ أَنتُمۡ إِلَّا فِي ضَلَٰلٖ كَبِيرٖ",
+    "okunus": "ḳâlû belâ ḳad câenâ neẕîrun fekeẕẕebnâ veḳulnâ mâ nezzele-llâhü min şey'. in entüm illâ fî ḍalâlin kebîr.",
+    "meal": "Derler: \"Evet, bize uyarıcı geldi ama biz yalanladık ve Allah hiçbir şey indirmedi, siz ancak büyük bir sapıklık içindesiniz.\" dedik."
+   },
+   {
+    "no": 10,
+    "arapca": "وَقَالُواْ لَوۡ كُنَّا نَسۡمَعُ أَوۡ نَعۡقِلُ مَا كُنَّا فِيٓ أَصۡحَٰبِ ٱلسَّعِيرِ",
+    "okunus": "veḳâlû lev künnâ nesme`u ev na`ḳilü mâ künnâ fî aṣḥâbi-sse`îr.",
+    "meal": "Ve derler ki: \"Eğer biz dinleseydik, yahut düşünüp anlasaydık şu çılgın ateşin halkı arasında bulunmazdık!\""
+   },
+   {
+    "no": 11,
+    "arapca": "فَٱعۡتَرَفُواْ بِذَنۢبِهِمۡ فَسُحۡقٗا لِّأَصۡحَٰبِ ٱلسَّعِيرِ",
+    "okunus": "fa`terafû biẕembihim. fesuḥḳal liaṣḥâbi-sse`îr.",
+    "meal": "Böylece günahlarını itiraf ederler. (Artık) o çılgın ateş halkı (Allah'ın rahmetinden) uzak olsunlar!"
+   },
+   {
+    "no": 12,
+    "arapca": "إِنَّ ٱلَّذِينَ يَخۡشَوۡنَ رَبَّهُم بِٱلۡغَيۡبِ لَهُم مَّغۡفِرَةٞ وَأَجۡرٞ كَبِيرٞ",
+    "okunus": "inne-lleẕîne yaḫşevne rabbehüm bilgaybi lehüm magfiratüv veecrun kebîr.",
+    "meal": "Fakat daha görmeden Rablerinden korkanlar var ya, işte onlar için bağışlanma ve büyük bir mükâfat vardır."
+   },
+   {
+    "no": 13,
+    "arapca": "وَأَسِرُّواْ قَوۡلَكُمۡ أَوِ ٱجۡهَرُواْ بِهِۦٓۖ إِنَّهُۥ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ",
+    "okunus": "veesirrû ḳavleküm evi-cherû bih. innehû `alîmüm biẕâti-ṣṣudûr.",
+    "meal": "Sözünüzü ister gizleyin, ister açığa vurun; bilin ki, O, göğüslerin özünü bilir."
+   },
+   {
+    "no": 14,
+    "arapca": "أَلَا يَعۡلَمُ مَنۡ خَلَقَ وَهُوَ ٱللَّطِيفُ ٱلۡخَبِيرُ",
+    "okunus": "elâ ya`lemü men ḫaleḳ. vehüve-lleṭîfü-lḫabîr.",
+    "meal": "Hiç yaratan bilmez mi? O, en ince işleri görüp bilmektedir ve her şeyden haberdardır."
+   },
+   {
+    "no": 15,
+    "arapca": "هُوَ ٱلَّذِي جَعَلَ لَكُمُ ٱلۡأَرۡضَ ذَلُولٗا فَٱمۡشُواْ فِي مَنَاكِبِهَا وَكُلُواْ مِن رِّزۡقِهِۦۖ وَإِلَيۡهِ ٱلنُّشُورُ",
+    "okunus": "hüve-lleẕî ce`ale lekümü-l'arḍa ẕelûlen femşû fî menâkibihâ vekülû mir rizḳih. veileyhi-nnüşûr.",
+    "meal": "O size yeri boyun eğer kıldı. Haydi onun omuzlarında (dağlarında, tepelerinde) yürüyün ve Allah'ın rızkından yeyin. Dönüş ancak O'nadır."
+   },
+   {
+    "no": 16,
+    "arapca": "ءَأَمِنتُم مَّن فِي ٱلسَّمَآءِ أَن يَخۡسِفَ بِكُمُ ٱلۡأَرۡضَ فَإِذَا هِيَ تَمُورُ",
+    "okunus": "eemintüm men fi-ssemâi ey yaḫsife bikümü-l'arḍa feiẕâ hiye temûr.",
+    "meal": "Her şeyi kuşatmış olan Allah ın yeri sizinle birlikte göçürüvermesinden emin misiniz? O zaman yer çalkalanıyordur."
+   },
+   {
+    "no": 17,
+    "arapca": "أَمۡ أَمِنتُم مَّن فِي ٱلسَّمَآءِ أَن يُرۡسِلَ عَلَيۡكُمۡ حَاصِبٗاۖ فَسَتَعۡلَمُونَ كَيۡفَ نَذِيرِ",
+    "okunus": "em emintüm men fi-ssemâi ey yürsile `aleyküm ḥâṣibâ. feseta`lemûne keyfe neẕîr.",
+    "meal": "Yoksa siz, gökte olanın üzerinize taş yağdıran bir kasırga göndermeyeceğinden emin misiniz? Tehdidim nasılmış bileceksiniz."
+   },
+   {
+    "no": 18,
+    "arapca": "وَلَقَدۡ كَذَّبَ ٱلَّذِينَ مِن قَبۡلِهِمۡ فَكَيۡفَ كَانَ نَكِيرِ",
+    "okunus": "veleḳad keẕẕebe-lleẕîne min ḳablihim fekeyfe kâne nekîr.",
+    "meal": "Andolsun, onlardan öncekiler de yalanladılar. Ama beni inkâr nasıl oldu?"
+   },
+   {
+    "no": 19,
+    "arapca": "أَوَلَمۡ يَرَوۡاْ إِلَى ٱلطَّيۡرِ فَوۡقَهُمۡ صَـٰٓفَّـٰتٖ وَيَقۡبِضۡنَۚ مَا يُمۡسِكُهُنَّ إِلَّا ٱلرَّحۡمَٰنُۚ إِنَّهُۥ بِكُلِّ شَيۡءِۭ بَصِيرٌ",
+    "okunus": "evelem yerav ile-ṭṭayri fevḳahüm ṣâffâtiv veyaḳbiḍn. mâ yümsikühünne ille-rraḥmân. innehû bikülli şey'im beṣîr.",
+    "meal": "Üstlerinde kanatlarını açıp yumarak uçan kuşları görmüyorlar mı? Onları Rahmân'dan başkası tutmuyor. Doğrusu O, her şeyi görmektedir."
+   },
+   {
+    "no": 20,
+    "arapca": "أَمَّنۡ هَٰذَا ٱلَّذِي هُوَ جُندٞ لَّكُمۡ يَنصُرُكُم مِّن دُونِ ٱلرَّحۡمَٰنِۚ إِنِ ٱلۡكَٰفِرُونَ إِلَّا فِي غُرُورٍ",
+    "okunus": "emmen hâẕe-lleẕî hüve cündül leküm yenṣuruküm min dûni-rraḥmân. ini-lkâfirûne illâ fî gurûr.",
+    "meal": "Rahmân olan Allah'a karşı şu size yardım edecek askerleriniz hani kimlerdir? İnkârcılar, ancak derin bir gaflet içinde bulunmaktadırlar."
+   },
+   {
+    "no": 21,
+    "arapca": "أَمَّنۡ هَٰذَا ٱلَّذِي يَرۡزُقُكُمۡ إِنۡ أَمۡسَكَ رِزۡقَهُۥۚ بَل لَّجُّواْ فِي عُتُوّٖ وَنُفُورٍ",
+    "okunus": "emmen hâẕe-lleẕî yerzüḳuküm in emseke rizḳah. bel leccû fî `utüvviv venüfûr.",
+    "meal": "Allah size verdiği rızkı kesiverse, size rızık verecek olabilen kimdir? Hayır, onlar azgınlık ve nefrette direnip durmaktadırlar."
+   },
+   {
+    "no": 22,
+    "arapca": "أَفَمَن يَمۡشِي مُكِبًّا عَلَىٰ وَجۡهِهِۦٓ أَهۡدَىٰٓ أَمَّن يَمۡشِي سَوِيًّا عَلَىٰ صِرَٰطٖ مُّسۡتَقِيمٖ",
+    "okunus": "efemey yemşî mükibben `alâ vechihî ehdâ emmey yemşî seviyyen `alâ ṣirâṭim müsteḳîm.",
+    "meal": "Şimdi yüz üstü kapanarak yürüyen mi doğru gider, yoksa dosdoğru yolda yürüyen mi?"
+   },
+   {
+    "no": 23,
+    "arapca": "قُلۡ هُوَ ٱلَّذِيٓ أَنشَأَكُمۡ وَجَعَلَ لَكُمُ ٱلسَّمۡعَ وَٱلۡأَبۡصَٰرَ وَٱلۡأَفۡـِٔدَةَۚ قَلِيلٗا مَّا تَشۡكُرُونَ",
+    "okunus": "ḳul hüve-lleẕî enşeeküm vece`ale lekümü-ssem`a vel'ebṣâra vel'ef'ideh. ḳalîlem mâ teşkürûn.",
+    "meal": "De ki: \"Sizi yaratan, size kulaklar gözler ve gönüller veren O'dur. Ne kadar az şükrediyorsunuz!\""
+   },
+   {
+    "no": 24,
+    "arapca": "قُلۡ هُوَ ٱلَّذِي ذَرَأَكُمۡ فِي ٱلۡأَرۡضِ وَإِلَيۡهِ تُحۡشَرُونَ",
+    "okunus": "ḳul hüve-lleẕî ẕera'eküm fi-l'arḍi veileyhi tuḥşerûn.",
+    "meal": "De ki: \"Sizi yerden üreten O'dur ve O'na toplanıp götürüleceksiniz.\""
+   },
+   {
+    "no": 25,
+    "arapca": "وَيَقُولُونَ مَتَىٰ هَٰذَا ٱلۡوَعۡدُ إِن كُنتُمۡ صَٰدِقِينَ",
+    "okunus": "veyeḳûlûne metâ hâẕe-lva`dü in küntüm ṣâdiḳîn.",
+    "meal": "(Onlar): \"Doğru iseniz bu tehdit ne zaman olacak?\" diyorlar"
+   },
+   {
+    "no": 26,
+    "arapca": "قُلۡ إِنَّمَا ٱلۡعِلۡمُ عِندَ ٱللَّهِ وَإِنَّمَآ أَنَا۠ نَذِيرٞ مُّبِينٞ",
+    "okunus": "ḳul inneme-l`ilmü `inde-llâh. veinnemâ ene neẕîrum mübîn.",
+    "meal": "De ki: \"(O'na ait) bilgi, Allah'ın yanındadır. Ben ancak apaçık bir uyarıcıyım.\""
+   },
+   {
+    "no": 27,
+    "arapca": "فَلَمَّا رَأَوۡهُ زُلۡفَةٗ سِيٓـَٔتۡ وُجُوهُ ٱلَّذِينَ كَفَرُواْ وَقِيلَ هَٰذَا ٱلَّذِي كُنتُم بِهِۦ تَدَّعُونَ",
+    "okunus": "felemmâ raevhü zülfeten sîet vucûhü-lleẕîne keferû veḳîle hâẕe-lleẕî küntüm bihî tedde`ûn.",
+    "meal": "Onu yakın görünce inkâr edenlerin yüzleri kötüleşti. Ve: \"İşte çağırıp durduğunuz şey budur!\" dendi."
+   },
+   {
+    "no": 28,
+    "arapca": "قُلۡ أَرَءَيۡتُمۡ إِنۡ أَهۡلَكَنِيَ ٱللَّهُ وَمَن مَّعِيَ أَوۡ رَحِمَنَا فَمَن يُجِيرُ ٱلۡكَٰفِرِينَ مِنۡ عَذَابٍ أَلِيمٖ",
+    "okunus": "ḳul era'eytüm in ehlekeniye-llâhü vemem me`iye ev raḥimenâ femey yücîru-lkâfirîne min `aẕâbin elîm.",
+    "meal": "De ki: \"Baksanıza, eğer Allah beni ve benimle beraber olanları öldürse, yahut bize merhamet etse, kâfirleri acı bir azabdan kim kurtarabilir?"
+   },
+   {
+    "no": 29,
+    "arapca": "قُلۡ هُوَ ٱلرَّحۡمَٰنُ ءَامَنَّا بِهِۦ وَعَلَيۡهِ تَوَكَّلۡنَاۖ فَسَتَعۡلَمُونَ مَنۡ هُوَ فِي ضَلَٰلٖ مُّبِينٖ",
+    "okunus": "ḳul hüve-rraḥmânü âmennâ bihî ve`aleyhi tevekkelnâ. feseta`lemûne men hüve fî ḍalâlim mübîn.",
+    "meal": "De ki: \"O çok merhametlidir. O'na inanmış, O'na dayanmışızdır. Yakında kimin apaçık bir sapıklık içinde olduğunu bileceksiniz.\""
+   },
+   {
+    "no": 30,
+    "arapca": "قُلۡ أَرَءَيۡتُمۡ إِنۡ أَصۡبَحَ مَآؤُكُمۡ غَوۡرٗا فَمَن يَأۡتِيكُم بِمَآءٖ مَّعِينِۭ",
+    "okunus": "ḳul era'eytüm in aṣbeḥa mâüküm gavran femey ye'tîküm bimâim me`în.",
+    "meal": "De ki: \"Baksanıza, eğer suyunuz çekilse, size kim bir akarsu getirebilir?\""
+   }
+  ]
+ },
+ {
+  "no": 68,
+  "ad": "Kalem",
+  "anlam": "Kalem",
+  "yer": "Mekkî",
+  "ayetler": [
+   {
+    "no": 1,
+    "arapca": "نٓۚ وَٱلۡقَلَمِ وَمَا يَسۡطُرُونَ",
+    "okunus": "nûn. velḳalemi vemâ yesṭurûn.",
+    "meal": "Nûn, Kaleme ve yazdıklarına andolsun."
+   },
+   {
+    "no": 2,
+    "arapca": "مَآ أَنتَ بِنِعۡمَةِ رَبِّكَ بِمَجۡنُونٖ",
+    "okunus": "mâ ente bini`meti rabbike bimecnûn.",
+    "meal": "Sen Rabbinin nimetiyle mecnun değilsin."
+   },
+   {
+    "no": 3,
+    "arapca": "وَإِنَّ لَكَ لَأَجۡرًا غَيۡرَ مَمۡنُونٖ",
+    "okunus": "veinne leke leecran gayra memnûn.",
+    "meal": "Kuşkusuz senin için tükenmez bir ecir var."
+   },
+   {
+    "no": 4,
+    "arapca": "وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٖ",
+    "okunus": "veinneke le`alâ ḫulüḳin `ażîm.",
+    "meal": "Sen elbette yüce bir ahlak üzeresin."
+   },
+   {
+    "no": 5,
+    "arapca": "فَسَتُبۡصِرُ وَيُبۡصِرُونَ",
+    "okunus": "fesetübṣiru veyübṣirûn.",
+    "meal": "Sen de göreceksin, onlar da görecek."
+   },
+   {
+    "no": 6,
+    "arapca": "بِأَييِّكُمُ ٱلۡمَفۡتُونُ",
+    "okunus": "bieyyikümü-lmeftûn.",
+    "meal": "Hanginizde imiş o fitne ve cinnet."
+   },
+   {
+    "no": 7,
+    "arapca": "إِنَّ رَبَّكَ هُوَ أَعۡلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ وَهُوَ أَعۡلَمُ بِٱلۡمُهۡتَدِينَ",
+    "okunus": "inne rabbeke hüve a`lemü bimen ḍalle `an sebîlih. vehüve a`lemü bilmühtedîn.",
+    "meal": "Doğrusu Rabbin, yolundan sapanı en iyi bilendir. Hidayete ereni de en iyi bilen O'dur."
+   },
+   {
+    "no": 8,
+    "arapca": "فَلَا تُطِعِ ٱلۡمُكَذِّبِينَ",
+    "okunus": "felâ tüṭi`i-lmükeẕẕibîn.",
+    "meal": "O halde, yalanlayıcılara itaat etme."
+   },
+   {
+    "no": 9,
+    "arapca": "وَدُّواْ لَوۡ تُدۡهِنُ فَيُدۡهِنُونَ",
+    "okunus": "veddû lev tüdhinü feyüdhinûn.",
+    "meal": "Onlar istediler ki yumuşak davranasın da onlar da sana yumuşak davransınlar."
+   },
+   {
+    "no": 10,
+    "arapca": "وَلَا تُطِعۡ كُلَّ حَلَّافٖ مَّهِينٍ",
+    "okunus": "velâ tüṭi` külle ḥallâfim mehîn.",
+    "meal": "Şunların hiçbirine boyun eğme: Yemin edip duran aşağılık,"
+   },
+   {
+    "no": 11,
+    "arapca": "هَمَّازٖ مَّشَّآءِۭ بِنَمِيمٖ",
+    "okunus": "hemmâzim meşşâim binemîm.",
+    "meal": "Daima kusur arayıp kınayan, hep lâf götürüp getiren,"
+   },
+   {
+    "no": 12,
+    "arapca": "مَّنَّاعٖ لِّلۡخَيۡرِ مُعۡتَدٍ أَثِيمٍ",
+    "okunus": "mennâ`il lilḫayri mü`tedin eŝîm.",
+    "meal": "Hayra engel olan, saldırgan, günahkâr,"
+   },
+   {
+    "no": 13,
+    "arapca": "عُتُلِّۭ بَعۡدَ ذَٰلِكَ زَنِيمٍ",
+    "okunus": "`utüllim ba`de ẕâlike zenîm.",
+    "meal": "Kaba ve haşin, sonra da kötülükle damgalı,"
+   },
+   {
+    "no": 14,
+    "arapca": "أَن كَانَ ذَا مَالٖ وَبَنِينَ",
+    "okunus": "en kâne ẕâ mâliv vebenîn.",
+    "meal": "Mal ve oğulları var diye (böyle davranır)."
+   },
+   {
+    "no": 15,
+    "arapca": "إِذَا تُتۡلَىٰ عَلَيۡهِ ءَايَٰتُنَا قَالَ أَسَٰطِيرُ ٱلۡأَوَّلِينَ",
+    "okunus": "iẕâ tütlâ `aleyhi âyâtünâ ḳâle esâṭîru-l'evvelîn.",
+    "meal": "Kendisine âyetlerimiz okunduğunda: \"Eskilerin masalları\" der."
+   },
+   {
+    "no": 16,
+    "arapca": "سَنَسِمُهُۥ عَلَى ٱلۡخُرۡطُومِ",
+    "okunus": "senesimühû `ale-lḫurṭûm.",
+    "meal": "Yakında biz onu hortumunun (burnunun) üzerinden damgalayacağız."
+   },
+   {
+    "no": 17,
+    "arapca": "إِنَّا بَلَوۡنَٰهُمۡ كَمَا بَلَوۡنَآ أَصۡحَٰبَ ٱلۡجَنَّةِ إِذۡ أَقۡسَمُواْ لَيَصۡرِمُنَّهَا مُصۡبِحِينَ",
+    "okunus": "innâ belevnâhüm kemâ belevnâ aṣḥâbe-lcenneh. iẕ aḳsemû leyaṣrimünnehâ muṣbiḥîn.",
+    "meal": "Biz onlara da belâ verdik, bahçe sahiplerine verdiğimiz gibi. Hani onlar sabah olunca bahçeyi mutlaka devşireceklerine yemin etmişlerdi."
+   },
+   {
+    "no": 18,
+    "arapca": "وَلَا يَسۡتَثۡنُونَ",
+    "okunus": "velâ yesteŝnûn.",
+    "meal": "İstisna da etmiyorlardı (\"inşaallah\" demiyorlardı)."
+   },
+   {
+    "no": 19,
+    "arapca": "فَطَافَ عَلَيۡهَا طَآئِفٞ مِّن رَّبِّكَ وَهُمۡ نَآئِمُونَ",
+    "okunus": "feṭâfe `aleyhâ ṭâifüm mir rabbike vehüm nâimûn.",
+    "meal": "Fakat onlar uyurken dolaşıcı bir belâ onu sardı da,"
+   },
+   {
+    "no": 20,
+    "arapca": "فَأَصۡبَحَتۡ كَٱلصَّرِيمِ",
+    "okunus": "feaṣbeḥat keṣṣarîm.",
+    "meal": "Bahçe simsiyah kesiliverdi."
+   },
+   {
+    "no": 21,
+    "arapca": "فَتَنَادَوۡاْ مُصۡبِحِينَ",
+    "okunus": "fetenâdev muṣbiḥîn.",
+    "meal": "Derken sabahleyin birbirlerine seslendiler:"
+   },
+   {
+    "no": 22,
+    "arapca": "أَنِ ٱغۡدُواْ عَلَىٰ حَرۡثِكُمۡ إِن كُنتُمۡ صَٰرِمِينَ",
+    "okunus": "eni-gdû `alâ ḥarŝiküm in küntüm ṣârimîn.",
+    "meal": "\"Haydi, devşirecekseniz erkenden ekininize gidin\" diye."
+   },
+   {
+    "no": 23,
+    "arapca": "فَٱنطَلَقُواْ وَهُمۡ يَتَخَٰفَتُونَ",
+    "okunus": "fenṭaleḳû vehüm yeteḫâfetûn.",
+    "meal": "Derken fırladılar, aralarında fısıldaşıyorlardı."
+   },
+   {
+    "no": 24,
+    "arapca": "أَن لَّا يَدۡخُلَنَّهَا ٱلۡيَوۡمَ عَلَيۡكُم مِّسۡكِينٞ",
+    "okunus": "el lâ yedḫulennehe-lyevme `aleyküm miskîn.",
+    "meal": "\"Sakın bugün hiçbir yoksul bahçeye girip yanınıza sokulmasın\" diyorlardı."
+   },
+   {
+    "no": 25,
+    "arapca": "وَغَدَوۡاْ عَلَىٰ حَرۡدٖ قَٰدِرِينَ",
+    "okunus": "vegadev `alâ ḥardin ḳâdirîn.",
+    "meal": "(Zanlarınca yoksulları) engellemeye güçleri yeterek erkenden gittiler."
+   },
+   {
+    "no": 26,
+    "arapca": "فَلَمَّا رَأَوۡهَا قَالُوٓاْ إِنَّا لَضَآلُّونَ",
+    "okunus": "felemmâ raevhâ ḳâlû innâ leḍâllûn.",
+    "meal": "Fakat bahçeyi gördüklerinde: \"Biz herhalde yanlış gelmişiz\" dediler."
+   },
+   {
+    "no": 27,
+    "arapca": "بَلۡ نَحۡنُ مَحۡرُومُونَ",
+    "okunus": "bel naḥnü maḥrûmûn.",
+    "meal": "\"Yok, biz mahrum edilmişiz.\" (dediler)."
+   },
+   {
+    "no": 28,
+    "arapca": "قَالَ أَوۡسَطُهُمۡ أَلَمۡ أَقُل لَّكُمۡ لَوۡلَا تُسَبِّحُونَ",
+    "okunus": "ḳâle evseṭuhüm elem eḳul leküm levlâ tüsebbiḥûn.",
+    "meal": "İçlerinde en makul olanı şöyle dedi: \"Ben size Rabbinizi tesbih etsenize dememiş miydim?\""
+   },
+   {
+    "no": 29,
+    "arapca": "قَالُواْ سُبۡحَٰنَ رَبِّنَآ إِنَّا كُنَّا ظَٰلِمِينَ",
+    "okunus": "ḳâlû sübḥâne rabbinâ innâ künnâ żâlimîn.",
+    "meal": "\"Rabbimizi tesbih ederiz, doğrusu biz zalimler imişiz.\" (dediler)."
+   },
+   {
+    "no": 30,
+    "arapca": "فَأَقۡبَلَ بَعۡضُهُمۡ عَلَىٰ بَعۡضٖ يَتَلَٰوَمُونَ",
+    "okunus": "feaḳbele ba`ḍuhüm `alâ ba`ḍiy yetelâvemûn.",
+    "meal": "Ardından suçu birbirlerine yüklemeye başladılar."
+   },
+   {
+    "no": 31,
+    "arapca": "قَالُواْ يَٰوَيۡلَنَآ إِنَّا كُنَّا طَٰغِينَ",
+    "okunus": "ḳâlû yâ veylenâ innâ künnâ ṭâgîn.",
+    "meal": "Yazıklar olsun bize, dediler, biz azgınlarmışız."
+   },
+   {
+    "no": 32,
+    "arapca": "عَسَىٰ رَبُّنَآ أَن يُبۡدِلَنَا خَيۡرٗا مِّنۡهَآ إِنَّآ إِلَىٰ رَبِّنَا رَٰغِبُونَ",
+    "okunus": "`asâ rabbünâ ey yübdilenâ ḫayram minhâ innâ ilâ rabbinâ râgibûn.",
+    "meal": "Ola ki Rabbimiz bize onun yerine daha hayırlısını verir. Biz Rabbimize yönelir, ondan umarız."
+   },
+   {
+    "no": 33,
+    "arapca": "كَذَٰلِكَ ٱلۡعَذَابُۖ وَلَعَذَابُ ٱلۡأٓخِرَةِ أَكۡبَرُۚ لَوۡ كَانُواْ يَعۡلَمُونَ",
+    "okunus": "keẕâlike-l`aẕâb. vele`aẕâbü-l'âḫirati ekber. lev kânû ya`lemûn.",
+    "meal": "İşte azap böyledir. Elbette ahiret azabı daha büyüktür. Fakat bilselerdi."
+   },
+   {
+    "no": 34,
+    "arapca": "إِنَّ لِلۡمُتَّقِينَ عِندَ رَبِّهِمۡ جَنَّـٰتِ ٱلنَّعِيمِ",
+    "okunus": "inne lilmütteḳîne `inde rabbihim cennâti-nne`îm.",
+    "meal": "Kuşkusuz korunanlar için de, Rableri katında nimetleri bol bahçeler vardır."
+   },
+   {
+    "no": 35,
+    "arapca": "أَفَنَجۡعَلُ ٱلۡمُسۡلِمِينَ كَٱلۡمُجۡرِمِينَ",
+    "okunus": "efenec`alü-lmüslimîne kelmücrimîn.",
+    "meal": "Öyle ya, teslimiyet gösterenleri suçlular gibi tutar mıyız hiç?"
+   },
+   {
+    "no": 36,
+    "arapca": "مَا لَكُمۡ كَيۡفَ تَحۡكُمُونَ",
+    "okunus": "mâ leküm. keyfe taḥkümûn.",
+    "meal": "Neyiniz var, nasıl hüküm veriyorsunuz?"
+   },
+   {
+    "no": 37,
+    "arapca": "أَمۡ لَكُمۡ كِتَٰبٞ فِيهِ تَدۡرُسُونَ",
+    "okunus": "em leküm kitâbün fîhi tedrusûn.",
+    "meal": "Yoksa size ait bir kitap var da onda mı okuyorsunuz?"
+   },
+   {
+    "no": 38,
+    "arapca": "إِنَّ لَكُمۡ فِيهِ لَمَا تَخَيَّرُونَ",
+    "okunus": "inne leküm fîhi lemâ teḫayyerûn.",
+    "meal": "O kitapta, \"beğendiğiniz her şey sizindir\" diye mi yazılı?"
+   },
+   {
+    "no": 39,
+    "arapca": "أَمۡ لَكُمۡ أَيۡمَٰنٌ عَلَيۡنَا بَٰلِغَةٌ إِلَىٰ يَوۡمِ ٱلۡقِيَٰمَةِ إِنَّ لَكُمۡ لَمَا تَحۡكُمُونَ",
+    "okunus": "em leküm eymânün `aleynâ bâligatün ilâ yevmi-lḳiyâmeti inne leküm lemâ taḥkümûn.",
+    "meal": "Yoksa, \"ne hükmederseniz mutlaka sizindir\" diye sizin lehinize olarak tarafımızdan verilmiş, kıyamet gününe kadar geçerli kesin sözler mi var?"
+   },
+   {
+    "no": 40,
+    "arapca": "سَلۡهُمۡ أَيُّهُم بِذَٰلِكَ زَعِيمٌ",
+    "okunus": "selhüm eyyühüm biẕâlike za`îm.",
+    "meal": "Sor bakalım onlara, içlerinden ona kefil hangisi?"
+   },
+   {
+    "no": 41,
+    "arapca": "أَمۡ لَهُمۡ شُرَكَآءُ فَلۡيَأۡتُواْ بِشُرَكَآئِهِمۡ إِن كَانُواْ صَٰدِقِينَ",
+    "okunus": "em lehüm şürakâ'. felye'tû bişürakâihim in kânû ṣâdiḳîn.",
+    "meal": "Yoksa ortakları mı var onların? Doğru iseler ortaklarını getirsinler."
+   },
+   {
+    "no": 42,
+    "arapca": "يَوۡمَ يُكۡشَفُ عَن سَاقٖ وَيُدۡعَوۡنَ إِلَى ٱلسُّجُودِ فَلَا يَسۡتَطِيعُونَ",
+    "okunus": "yevme yükşefü `an sâḳiv veyüd`avne ile-ssücûdi felâ yesteṭî`ûn.",
+    "meal": "O gün işler zorlaşır ve secdeye davet edilirler. Fakat güç yetiremezler."
+   },
+   {
+    "no": 43,
+    "arapca": "خَٰشِعَةً أَبۡصَٰرُهُمۡ تَرۡهَقُهُمۡ ذِلَّةٞۖ وَقَدۡ كَانُواْ يُدۡعَوۡنَ إِلَى ٱلسُّجُودِ وَهُمۡ سَٰلِمُونَ",
+    "okunus": "ḫâşi`aten ebṣâruhüm terheḳuhüm ẕilleh. veḳad kânû yüd`avne ile-ssücûdi vehüm sâlimûn.",
+    "meal": "Gözleri düşük bir halde kendilerini bir zillet kaplar. Oysa onlar sapasağlam iken de secdeye davet ediliyorlardı."
+   },
+   {
+    "no": 44,
+    "arapca": "فَذَرۡنِي وَمَن يُكَذِّبُ بِهَٰذَا ٱلۡحَدِيثِۖ سَنَسۡتَدۡرِجُهُم مِّنۡ حَيۡثُ لَا يَعۡلَمُونَ",
+    "okunus": "feẕernî vemey yükeẕẕibü bihâẕe-lḥadîŝ. senestedricühüm min ḥayŝü lâ ya`lemûn.",
+    "meal": "Bu sözü yalanlayanı bana bırak. Onları bilmedikleri yönden derece derece azaba yaklaştıracağız."
+   },
+   {
+    "no": 45,
+    "arapca": "وَأُمۡلِي لَهُمۡۚ إِنَّ كَيۡدِي مَتِينٌ",
+    "okunus": "veümlî lehüm. inne keydî metîn.",
+    "meal": "Onlara mühlet veriyorum. Doğrusu benim tuzağım sağlamdır."
+   },
+   {
+    "no": 46,
+    "arapca": "أَمۡ تَسۡـَٔلُهُمۡ أَجۡرٗا فَهُم مِّن مَّغۡرَمٖ مُّثۡقَلُونَ",
+    "okunus": "em tes'elühüm ecran fehüm mim magramim müŝḳalûn.",
+    "meal": "Yoksa onlardan bir ücret istiyorsun da bu yüzden onlar ağır bir borç altında mı kalıyorlar?"
+   },
+   {
+    "no": 47,
+    "arapca": "أَمۡ عِندَهُمُ ٱلۡغَيۡبُ فَهُمۡ يَكۡتُبُونَ",
+    "okunus": "em `indehümü-lgaybü fehüm yektübûn.",
+    "meal": "Yoksa gayb onların yanlarında da onlar mı yazıyorlar?"
+   },
+   {
+    "no": 48,
+    "arapca": "فَٱصۡبِرۡ لِحُكۡمِ رَبِّكَ وَلَا تَكُن كَصَاحِبِ ٱلۡحُوتِ إِذۡ نَادَىٰ وَهُوَ مَكۡظُومٞ",
+    "okunus": "faṣbir liḥukmi rabbike velâ tekün keṣâḥibi-lḥût. iẕ nâdâ vehüve mekżûm.",
+    "meal": "Rabbinin hükmüne sabret, balık sahibi gibi olma. Hani o öfkeye boğulmuş da nida etmişti."
+   },
+   {
+    "no": 49,
+    "arapca": "لَّوۡلَآ أَن تَدَٰرَكَهُۥ نِعۡمَةٞ مِّن رَّبِّهِۦ لَنُبِذَ بِٱلۡعَرَآءِ وَهُوَ مَذۡمُومٞ",
+    "okunus": "levlâ en tedârakehû ni`metüm mir rabbihî lenübiẕe bil`arâi vehüve meẕmûm.",
+    "meal": "Rabbinden bir nimet yetişmiş olmasaydı, elbette kınanacak bir halde ıssız bir diyara atılacaktı."
+   },
+   {
+    "no": 50,
+    "arapca": "فَٱجۡتَبَٰهُ رَبُّهُۥ فَجَعَلَهُۥ مِنَ ٱلصَّـٰلِحِينَ",
+    "okunus": "fectebâhü rabbühû fece`alehû mine-ṣṣâliḥîn.",
+    "meal": "Fakat Rabbi onu seçti de iyilerden kıldı."
+   },
+   {
+    "no": 51,
+    "arapca": "وَإِن يَكَادُ ٱلَّذِينَ كَفَرُواْ لَيُزۡلِقُونَكَ بِأَبۡصَٰرِهِمۡ لَمَّا سَمِعُواْ ٱلذِّكۡرَ وَيَقُولُونَ إِنَّهُۥ لَمَجۡنُونٞ",
+    "okunus": "veiy yekâdü-lleẕîne keferû leyüzliḳûneke biebṣârihim lemmâ semi`ü-ẕẕikra veyeḳûlûne innehû lemecnûn.",
+    "meal": "O kafirler Kur'ân'ı işittikleri zaman neredeyse seni gözleri ile devireceklerdi. Bir de durmuşlar \"o bir deli\" diyorlar."
+   },
+   {
+    "no": 52,
+    "arapca": "وَمَا هُوَ إِلَّا ذِكۡرٞ لِّلۡعَٰلَمِينَ",
+    "okunus": "vemâ hüve illâ ẕikrul lil`âlemîn.",
+    "meal": "Halbuki o âlemler için bir öğüttür."
+   }
+  ]
+ },
+ {
+  "no": 69,
+  "ad": "Hakka",
+  "anlam": "Hakk olan kıyamet",
+  "yer": "Mekkî",
+  "ayetler": [
+   {
+    "no": 1,
+    "arapca": "ٱلۡحَآقَّةُ",
+    "okunus": "elḥâḳḳah.",
+    "meal": "(Gerçekleşecek) Kıyamet!"
+   },
+   {
+    "no": 2,
+    "arapca": "مَا ٱلۡحَآقَّةُ",
+    "okunus": "me-lḥâḳḳah.",
+    "meal": "Nedir, o Kıyamet?"
+   },
+   {
+    "no": 3,
+    "arapca": "وَمَآ أَدۡرَىٰكَ مَا ٱلۡحَآقَّةُ",
+    "okunus": "vemâ edrâke me-lḥâḳḳah.",
+    "meal": "Gerçekleşenin (Kıaymetin) ne olduğunu sen nerden bileceksin?"
+   },
+   {
+    "no": 4,
+    "arapca": "كَذَّبَتۡ ثَمُودُ وَعَادُۢ بِٱلۡقَارِعَةِ",
+    "okunus": "keẕẕebet ŝemûdü ve`âdüm bilḳâri`ah.",
+    "meal": "Semûd ve Âd, kapılarını çalacak olan o felaketi yalan saymışlardı."
+   },
+   {
+    "no": 5,
+    "arapca": "فَأَمَّا ثَمُودُ فَأُهۡلِكُواْ بِٱلطَّاغِيَةِ",
+    "okunus": "feemmâ ŝemûdü feühlikû biṭṭâgiyeh.",
+    "meal": "Semûd kavmi korkunç bir sesle yok edildi."
+   },
+   {
+    "no": 6,
+    "arapca": "وَأَمَّا عَادٞ فَأُهۡلِكُواْ بِرِيحٖ صَرۡصَرٍ عَاتِيَةٖ",
+    "okunus": "veemmâ `âdün feühlikû birîḥin ṣarṣarin `âtiyeh.",
+    "meal": "Âd kavmi ise gürültülü ve azgın bir fırtına ile yok edildiler."
+   },
+   {
+    "no": 7,
+    "arapca": "سَخَّرَهَا عَلَيۡهِمۡ سَبۡعَ لَيَالٖ وَثَمَٰنِيَةَ أَيَّامٍ حُسُومٗاۖ فَتَرَى ٱلۡقَوۡمَ فِيهَا صَرۡعَىٰ كَأَنَّهُمۡ أَعۡجَازُ نَخۡلٍ خَاوِيَةٖ",
+    "okunus": "seḫḫarahâ `aleyhim seb`a leyâliv veŝemâniyete eyyâmin ḥusûmen fetere-lḳavme fîhâ ṣar`â keennehüm a`câzü naḫlin ḫâviyeh.",
+    "meal": "Allah o fırtınayı üzerlerine yedi gece sekiz gündüz musallat etmişti. Öyle ki, o kavmi içi boş hurma kütükleri gibi oracıkta yere serilmiş halde görürdün."
+   },
+   {
+    "no": 8,
+    "arapca": "فَهَلۡ تَرَىٰ لَهُم مِّنۢ بَاقِيَةٖ",
+    "okunus": "fehel terâ lehüm mim bâḳiyeh.",
+    "meal": "Bak şimdi görebilir misin onlardan bir kalıntı?"
+   },
+   {
+    "no": 9,
+    "arapca": "وَجَآءَ فِرۡعَوۡنُ وَمَن قَبۡلَهُۥ وَٱلۡمُؤۡتَفِكَٰتُ بِٱلۡخَاطِئَةِ",
+    "okunus": "vecâe fir`avnü vemen ḳablehû velmü'tefikâtü bilḫâṭieh.",
+    "meal": "Firavun, ondan öncekiler ve altı üstüne getirilen beldeler de hep o hatayı işleyegeldiler."
+   },
+   {
+    "no": 10,
+    "arapca": "فَعَصَوۡاْ رَسُولَ رَبِّهِمۡ فَأَخَذَهُمۡ أَخۡذَةٗ رَّابِيَةً",
+    "okunus": "fe`aṣav rasûle rabbihim feeḫaẕehüm aḫẕeter râbiyetâ.",
+    "meal": "Hep Rablerinin elçilerine karşı geldiler. O da onları pek şiddetli bir şekilde yakalayıverdi."
+   },
+   {
+    "no": 11,
+    "arapca": "إِنَّا لَمَّا طَغَا ٱلۡمَآءُ حَمَلۡنَٰكُمۡ فِي ٱلۡجَارِيَةِ",
+    "okunus": "innâ lemmâ ṭaga-lmâü ḥamelnâküm fi-lcâriyeh.",
+    "meal": "Kuşkusuz, sular kabarınca sizi gemide biz taşıdık."
+   },
+   {
+    "no": 12,
+    "arapca": "لِنَجۡعَلَهَا لَكُمۡ تَذۡكِرَةٗ وَتَعِيَهَآ أُذُنٞ وَٰعِيَةٞ",
+    "okunus": "linec`alehâ leküm teẕkiratev vete`iyehâ üẕünüv vâ`iyeh.",
+    "meal": "Onu size bir ibret yapalım ve belleyici kulaklar bellesin diye."
+   },
+   {
+    "no": 13,
+    "arapca": "فَإِذَا نُفِخَ فِي ٱلصُّورِ نَفۡخَةٞ وَٰحِدَةٞ",
+    "okunus": "feiẕâ nüfiḫa fi-ṣṣûri nefḫatüv vâḥideh.",
+    "meal": "Sûr'a bir tek üfleme üflendiği,"
+   },
+   {
+    "no": 14,
+    "arapca": "وَحُمِلَتِ ٱلۡأَرۡضُ وَٱلۡجِبَالُ فَدُكَّتَا دَكَّةٗ وَٰحِدَةٗ",
+    "okunus": "veḥumileti-l'arḍu velcibâlü fedükketâ dekketev vâḥidetâ.",
+    "meal": "Arz ve dağlar yerlerinden kaldırılıp şiddetle birbirine çarpılarak darmadağın olduğu zaman,"
+   },
+   {
+    "no": 15,
+    "arapca": "فَيَوۡمَئِذٖ وَقَعَتِ ٱلۡوَاقِعَةُ",
+    "okunus": "feyevmeiẕiv veḳa`ati-lvâḳi`ah.",
+    "meal": "İşte o gün olacak olur."
+   },
+   {
+    "no": 16,
+    "arapca": "وَٱنشَقَّتِ ٱلسَّمَآءُ فَهِيَ يَوۡمَئِذٖ وَاهِيَةٞ",
+    "okunus": "venşeḳḳati-ssemâü fehiye yevmeiẕiv vâhiyeh.",
+    "meal": "O gün gök yarılmış, sarkmıştır."
+   },
+   {
+    "no": 17,
+    "arapca": "وَٱلۡمَلَكُ عَلَىٰٓ أَرۡجَآئِهَاۚ وَيَحۡمِلُ عَرۡشَ رَبِّكَ فَوۡقَهُمۡ يَوۡمَئِذٖ ثَمَٰنِيَةٞ",
+    "okunus": "velmelekü `alâ ercâihâ. veyaḥmilü `arşe rabbike fevḳahüm yevmeiẕin ŝemâniyeh.",
+    "meal": "Melekler de onun etrafındadır, O gün Rabbinin Arşını bunların da üstünde sekiz melek yüklenir."
+   },
+   {
+    "no": 18,
+    "arapca": "يَوۡمَئِذٖ تُعۡرَضُونَ لَا تَخۡفَىٰ مِنكُمۡ خَافِيَةٞ",
+    "okunus": "yevmeiẕin tü`raḍûne lâ taḫfâ minküm ḫâfiyeh.",
+    "meal": "O gün (hesap için Allah'a) arz olunursunuz, öyle ki gizli bir haliniz kalmaz."
+   },
+   {
+    "no": 19,
+    "arapca": "فَأَمَّا مَنۡ أُوتِيَ كِتَٰبَهُۥ بِيَمِينِهِۦ فَيَقُولُ هَآؤُمُ ٱقۡرَءُواْ كِتَٰبِيَهۡ",
+    "okunus": "feemmâ men ûtiye kitâbehû biyemînihî feyeḳûlü hâümu-ḳraû kitâbiyeh.",
+    "meal": "Kitabı sağından verilen, \"alın okuyun kitabımı..\""
+   },
+   {
+    "no": 20,
+    "arapca": "إِنِّي ظَنَنتُ أَنِّي مُلَٰقٍ حِسَابِيَهۡ",
+    "okunus": "innî żanentü ennî mülâḳin ḥisâbiyeh.",
+    "meal": "\"Çünkü ben hesabıma kavuşacağımı sezmiştim\" der."
+   },
+   {
+    "no": 21,
+    "arapca": "فَهُوَ فِي عِيشَةٖ رَّاضِيَةٖ",
+    "okunus": "fehüve fî `îşetir râḍiyeh.",
+    "meal": "Artık o hoşnut bir hayattadır."
+   },
+   {
+    "no": 22,
+    "arapca": "فِي جَنَّةٍ عَالِيَةٖ",
+    "okunus": "fî cennetin `âliyeh.",
+    "meal": "Yüksek bir cennettedir."
+   },
+   {
+    "no": 23,
+    "arapca": "قُطُوفُهَا دَانِيَةٞ",
+    "okunus": "ḳuṭûfühâ dâniyeh.",
+    "meal": "Ki o cennetin meyveleri sarkmıştır."
+   },
+   {
+    "no": 24,
+    "arapca": "كُلُواْ وَٱشۡرَبُواْ هَنِيٓـَٔۢا بِمَآ أَسۡلَفۡتُمۡ فِي ٱلۡأَيَّامِ ٱلۡخَالِيَةِ",
+    "okunus": "külû veşrabû henîem bimâ esleftüm fi-l'eyyâmi-lḫâliyeh.",
+    "meal": "\"Geçmiş günlerde yaptığınız işlerden ötürü afiyetle yeyin, için.\" (denir)."
+   },
+   {
+    "no": 25,
+    "arapca": "وَأَمَّا مَنۡ أُوتِيَ كِتَٰبَهُۥ بِشِمَالِهِۦ فَيَقُولُ يَٰلَيۡتَنِي لَمۡ أُوتَ كِتَٰبِيَهۡ",
+    "okunus": "veemmâ men ûtiye kitâbehû bişimâlihî feyeḳûlü yâ leytenî lem ûte kitâbiyeh.",
+    "meal": "Kitabı sol tarafından verilen ise der ki: \"Keşke kitabım verilmeseydi de,"
+   },
+   {
+    "no": 26,
+    "arapca": "وَلَمۡ أَدۡرِ مَا حِسَابِيَهۡ",
+    "okunus": "velem edri mâ ḥisâbiyeh.",
+    "meal": "Hesabımın ne olduğunu bilmeseydim,"
+   },
+   {
+    "no": 27,
+    "arapca": "يَٰلَيۡتَهَا كَانَتِ ٱلۡقَاضِيَةَ",
+    "okunus": "yâ leytehâ kâneti-lḳâḍiyeh.",
+    "meal": "Ne olurdu o ölüm, iş bitirici olsaydı."
+   },
+   {
+    "no": 28,
+    "arapca": "مَآ أَغۡنَىٰ عَنِّي مَالِيَهۡۜ",
+    "okunus": "mâ agnâ `annî mâliyeh.",
+    "meal": "Malım bana hiç fayda vermedi."
+   },
+   {
+    "no": 29,
+    "arapca": "هَلَكَ عَنِّي سُلۡطَٰنِيَهۡ",
+    "okunus": "heleke `annî sülṭâniyeh.",
+    "meal": "Gücüm de benden yok olup gitti.\""
+   },
+   {
+    "no": 30,
+    "arapca": "خُذُوهُ فَغُلُّوهُ",
+    "okunus": "ḫuẕûhü fegullûh.",
+    "meal": "(Zebanilere şöyle denir): \"Onu yakalayın da bağlayın.\""
+   },
+   {
+    "no": 31,
+    "arapca": "ثُمَّ ٱلۡجَحِيمَ صَلُّوهُ",
+    "okunus": "ŝümme-lceḥîme ṣallûh.",
+    "meal": "\"Sonra cehenneme atın onu.\""
+   },
+   {
+    "no": 32,
+    "arapca": "ثُمَّ فِي سِلۡسِلَةٖ ذَرۡعُهَا سَبۡعُونَ ذِرَاعٗا فَٱسۡلُكُوهُ",
+    "okunus": "ŝümme fî silsiletin ẕer`uhâ seb`ûne ẕirâ`an feslükûh.",
+    "meal": "\"Sonra da boyu yetmiş arşın zincir içerisinde onu oraya sokun.\""
+   },
+   {
+    "no": 33,
+    "arapca": "إِنَّهُۥ كَانَ لَا يُؤۡمِنُ بِٱللَّهِ ٱلۡعَظِيمِ",
+    "okunus": "innehû kâne lâ yü'minü billâhi-l`ażîm.",
+    "meal": "Çünkü o, büyük Allah'a inanmıyordu."
+   },
+   {
+    "no": 34,
+    "arapca": "وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلۡمِسۡكِينِ",
+    "okunus": "velâ yeḥuḍḍu `alâ ṭa`âmi-lmiskîn.",
+    "meal": "Yoksula yedirmeye teşvik etmiyordu."
+   },
+   {
+    "no": 35,
+    "arapca": "فَلَيۡسَ لَهُ ٱلۡيَوۡمَ هَٰهُنَا حَمِيمٞ",
+    "okunus": "feleyse lehü-lyevme hâhünâ ḥamîm.",
+    "meal": "Bu sebeple bugün burada onun candan bir dostu yoktur."
+   },
+   {
+    "no": 36,
+    "arapca": "وَلَا طَعَامٌ إِلَّا مِنۡ غِسۡلِينٖ",
+    "okunus": "velâ ṭa`âmün illâ min gislîn.",
+    "meal": "Bir irinden başka yiyecek de yok."
+   },
+   {
+    "no": 37,
+    "arapca": "لَّا يَأۡكُلُهُۥٓ إِلَّا ٱلۡخَٰطِـُٔونَ",
+    "okunus": "lâ ye'külühû ille-lḫâṭiûn.",
+    "meal": "Onu günahkârlardan başkası yemez."
+   },
+   {
+    "no": 38,
+    "arapca": "فَلَآ أُقۡسِمُ بِمَا تُبۡصِرُونَ",
+    "okunus": "felâ uḳsimü bimâ tübṣirûn.",
+    "meal": "Andolsun gördüklerinize,"
+   },
+   {
+    "no": 39,
+    "arapca": "وَمَا لَا تُبۡصِرُونَ",
+    "okunus": "vemâ lâ tübṣirûn.",
+    "meal": "Ve görmediklerinize.."
+   },
+   {
+    "no": 40,
+    "arapca": "إِنَّهُۥ لَقَوۡلُ رَسُولٖ كَرِيمٖ",
+    "okunus": "innehû leḳavlü rasûlin kerîm.",
+    "meal": "Kuşkusuz Kur'ân, şerefli bir peygamberin (Allah'tan) getirdiği sözdür."
+   },
+   {
+    "no": 41,
+    "arapca": "وَمَا هُوَ بِقَوۡلِ شَاعِرٖۚ قَلِيلٗا مَّا تُؤۡمِنُونَ",
+    "okunus": "vemâ hüve biḳavli şâ`ir. ḳalîlem mâ tü'minûn.",
+    "meal": "O bir şair sözü değildir, siz çok az inanıyorsunuz."
+   },
+   {
+    "no": 42,
+    "arapca": "وَلَا بِقَوۡلِ كَاهِنٖۚ قَلِيلٗا مَّا تَذَكَّرُونَ",
+    "okunus": "velâ biḳavli kâhin. ḳalîlem mâ teẕekkerûn.",
+    "meal": "Bir kâhin sözü de değildir, ne de az düşünüyorsunuz!"
+   },
+   {
+    "no": 43,
+    "arapca": "تَنزِيلٞ مِّن رَّبِّ ٱلۡعَٰلَمِينَ",
+    "okunus": "tenzîlüm mir rabbi-l`âlemîn.",
+    "meal": "O, âlemlerin Rabbi tarafından indirilmedir."
+   },
+   {
+    "no": 44,
+    "arapca": "وَلَوۡ تَقَوَّلَ عَلَيۡنَا بَعۡضَ ٱلۡأَقَاوِيلِ",
+    "okunus": "velev teḳavvele `aleynâ ba`ḍa-l'eḳâvîl.",
+    "meal": "O, bize isnâden bazı sözler uydurmaya kalkışsaydı,"
+   },
+   {
+    "no": 45,
+    "arapca": "لَأَخَذۡنَا مِنۡهُ بِٱلۡيَمِينِ",
+    "okunus": "leeḫaẕnâ minhü bilyemîn.",
+    "meal": "Elbette biz onu bundan dolayı kuvvetle yakalardık."
+   },
+   {
+    "no": 46,
+    "arapca": "ثُمَّ لَقَطَعۡنَا مِنۡهُ ٱلۡوَتِينَ",
+    "okunus": "ŝümme leḳaṭa`nâ minhü-lvetîn.",
+    "meal": "Sonra da onun şah damarını keser atardık."
+   },
+   {
+    "no": 47,
+    "arapca": "فَمَا مِنكُم مِّنۡ أَحَدٍ عَنۡهُ حَٰجِزِينَ",
+    "okunus": "femâ minküm min eḥadin `anhü ḥâcizîn.",
+    "meal": "O vakit sizden hiçbiriniz ona siper de olamazdınız."
+   },
+   {
+    "no": 48,
+    "arapca": "وَإِنَّهُۥ لَتَذۡكِرَةٞ لِّلۡمُتَّقِينَ",
+    "okunus": "veinnehû leteẕkiratül lilmütteḳîn.",
+    "meal": "O hiç kuşkusuz, takva sahipleri için unutulmayacak bir öğüttür."
+   },
+   {
+    "no": 49,
+    "arapca": "وَإِنَّا لَنَعۡلَمُ أَنَّ مِنكُم مُّكَذِّبِينَ",
+    "okunus": "veinnâ lena`lemü enne minküm mükeẕẕibîn.",
+    "meal": "Bununla beraber biz biliyoruz ki sizden inanmayanlar var."
+   },
+   {
+    "no": 50,
+    "arapca": "وَإِنَّهُۥ لَحَسۡرَةٌ عَلَى ٱلۡكَٰفِرِينَ",
+    "okunus": "veinnehû leḥasratün `ale-lkâfirîn.",
+    "meal": "Kuşkusuz bu Kur'ân kafirler için bir pişmanlık vesilesidir."
+   },
+   {
+    "no": 51,
+    "arapca": "وَإِنَّهُۥ لَحَقُّ ٱلۡيَقِينِ",
+    "okunus": "veinnehû leḥaḳḳu-lyeḳîn.",
+    "meal": "Gerçekten o, şüphe götürmez bir bilgidir."
+   },
+   {
+    "no": 52,
+    "arapca": "فَسَبِّحۡ بِٱسۡمِ رَبِّكَ ٱلۡعَظِيمِ",
+    "okunus": "fesebbiḥ bismi rabbike-l`ażîm.",
+    "meal": "O halde, haydi tesbih et Rabbinin yüce ismiyle"
+   }
+  ]
+ },
+ {
+  "no": 70,
+  "ad": "Mearic",
+  "anlam": "Yükselme yolları",
+  "yer": "Mekkî",
+  "ayetler": [
+   {
+    "no": 1,
+    "arapca": "سَأَلَ سَآئِلُۢ بِعَذَابٖ وَاقِعٖ",
+    "okunus": "seele sâilüm bi`aẕâbiv vâḳi`.",
+    "meal": "Bir isteyen, olacak azabı istedi."
+   },
+   {
+    "no": 2,
+    "arapca": "لِّلۡكَٰفِرِينَ لَيۡسَ لَهُۥ دَافِعٞ",
+    "okunus": "lilkâfirîne leyse lehû dâfi`.",
+    "meal": "Kâfirler için onu savacak yok."
+   },
+   {
+    "no": 3,
+    "arapca": "مِّنَ ٱللَّهِ ذِي ٱلۡمَعَارِجِ",
+    "okunus": "mine-llâhi ẕi-lme`âric.",
+    "meal": "O, derece ve makamların sahibi Allah'tandır."
+   },
+   {
+    "no": 4,
+    "arapca": "تَعۡرُجُ ٱلۡمَلَـٰٓئِكَةُ وَٱلرُّوحُ إِلَيۡهِ فِي يَوۡمٖ كَانَ مِقۡدَارُهُۥ خَمۡسِينَ أَلۡفَ سَنَةٖ",
+    "okunus": "ta`rucü-lmelâiketü verrûḥu ileyhi fî yevmin kâne miḳdâruhû ḫamsîne elfe seneh.",
+    "meal": "Melekler ve Ruh miktarı ellibin yıl süren bir gün içinde ona çıkar."
+   },
+   {
+    "no": 5,
+    "arapca": "فَٱصۡبِرۡ صَبۡرٗا جَمِيلًا",
+    "okunus": "faṣbir ṣabran cemîlâ.",
+    "meal": "O halde güzel bir sabır ile sabret."
+   },
+   {
+    "no": 6,
+    "arapca": "إِنَّهُمۡ يَرَوۡنَهُۥ بَعِيدٗا",
+    "okunus": "innehüm yeravnehû be`îdâ.",
+    "meal": "Çünkü onlar onu uzak görürler."
+   },
+   {
+    "no": 7,
+    "arapca": "وَنَرَىٰهُ قَرِيبٗا",
+    "okunus": "venerâhü ḳarîbâ.",
+    "meal": "Biz ise onu yakın görüyoruz."
+   },
+   {
+    "no": 8,
+    "arapca": "يَوۡمَ تَكُونُ ٱلسَّمَآءُ كَٱلۡمُهۡلِ",
+    "okunus": "yevme tekûnü-ssemâü kelmühl.",
+    "meal": "O gün gök erimiş bir maden gibi olur."
+   },
+   {
+    "no": 9,
+    "arapca": "وَتَكُونُ ٱلۡجِبَالُ كَٱلۡعِهۡنِ",
+    "okunus": "vetekûnü-lcibâlü kel`ihn.",
+    "meal": "Dağlar da atılmış renkli yün gibi olur."
+   },
+   {
+    "no": 10,
+    "arapca": "وَلَا يَسۡـَٔلُ حَمِيمٌ حَمِيمٗا",
+    "okunus": "velâ yes'elü ḥamîmün ḥamîmâ.",
+    "meal": "Dost dostun halini soramaz."
+   },
+   {
+    "no": 11,
+    "arapca": "يُبَصَّرُونَهُمۡۚ يَوَدُّ ٱلۡمُجۡرِمُ لَوۡ يَفۡتَدِي مِنۡ عَذَابِ يَوۡمِئِذِۭ بِبَنِيهِ",
+    "okunus": "yübeṣṣarûnehüm. yeveddü-lmücrimü lev yeftedî min `aẕâbi yevmiiẕim bibenîh.",
+    "meal": "Birbirlerine gösterilirler. Suçlu o günün azabından kurtulmak için fidye vermek ister; oğullarını,"
+   },
+   {
+    "no": 12,
+    "arapca": "وَصَٰحِبَتِهِۦ وَأَخِيهِ",
+    "okunus": "veṣâḥibetihî veeḫîh.",
+    "meal": "Eşini ve kardeşini,"
+   },
+   {
+    "no": 13,
+    "arapca": "وَفَصِيلَتِهِ ٱلَّتِي تُـٔۡوِيهِ",
+    "okunus": "vefeṣîletihi-lletî tü'vîh.",
+    "meal": "Kendisini barındıran, içinde yetiştiği tüm ailesini,"
+   },
+   {
+    "no": 14,
+    "arapca": "وَمَن فِي ٱلۡأَرۡضِ جَمِيعٗا ثُمَّ يُنجِيهِ",
+    "okunus": "vemen fi-l'arḍi cemî`an ŝümme yüncîh.",
+    "meal": "Ve yeryüzünde bulunanların hepsini ki, tek kendini kurtarabilsin."
+   },
+   {
+    "no": 15,
+    "arapca": "كَلَّآۖ إِنَّهَا لَظَىٰ",
+    "okunus": "kellâ. innehâ leżâ.",
+    "meal": "Hayır, o alevlenen bir ateştir."
+   },
+   {
+    "no": 16,
+    "arapca": "نَزَّاعَةٗ لِّلشَّوَىٰ",
+    "okunus": "nezzâ`atel lişşevâ.",
+    "meal": "Derileri kavurur, soyar."
+   },
+   {
+    "no": 17,
+    "arapca": "تَدۡعُواْ مَنۡ أَدۡبَرَ وَتَوَلَّىٰ",
+    "okunus": "ted`û men edbera vetevellâ.",
+    "meal": "Çağırır, sırtını dönüp gideni,"
+   },
+   {
+    "no": 18,
+    "arapca": "وَجَمَعَ فَأَوۡعَىٰٓ",
+    "okunus": "veceme`a feev`â.",
+    "meal": "Mal toplayıp kasada yığanı,"
+   },
+   {
+    "no": 19,
+    "arapca": "۞إِنَّ ٱلۡإِنسَٰنَ خُلِقَ هَلُوعًا",
+    "okunus": "inne-l'insâne ḫuliḳa helû`â.",
+    "meal": "Doğrusu insan dayanıksız ve huysuz yaratılmıştır."
+   },
+   {
+    "no": 20,
+    "arapca": "إِذَا مَسَّهُ ٱلشَّرُّ جَزُوعٗا",
+    "okunus": "iẕâ messehü-şşerru cezû`â.",
+    "meal": "Kendisine kötülük dokundu mu sızlanır."
+   },
+   {
+    "no": 21,
+    "arapca": "وَإِذَا مَسَّهُ ٱلۡخَيۡرُ مَنُوعًا",
+    "okunus": "veiẕâ messehü-lḫayru menû`â.",
+    "meal": "Kendisine hayır dokundu mu cimrilik eder."
+   },
+   {
+    "no": 22,
+    "arapca": "إِلَّا ٱلۡمُصَلِّينَ",
+    "okunus": "ille-lmüṣallîn.",
+    "meal": "Ancak namaz kılanlar bunun dışındadır."
+   },
+   {
+    "no": 23,
+    "arapca": "ٱلَّذِينَ هُمۡ عَلَىٰ صَلَاتِهِمۡ دَآئِمُونَ",
+    "okunus": "elleẕîne hüm `alâ ṣalâtihim dâimûn.",
+    "meal": "Onlar ki namazlarını sürekli kılarlar."
+   },
+   {
+    "no": 24,
+    "arapca": "وَٱلَّذِينَ فِيٓ أَمۡوَٰلِهِمۡ حَقّٞ مَّعۡلُومٞ",
+    "okunus": "velleẕîne fî emvâlihim ḥaḳḳum ma`lûm.",
+    "meal": "Onların mallarında belli bir hak vardır,"
+   },
+   {
+    "no": 25,
+    "arapca": "لِّلسَّآئِلِ وَٱلۡمَحۡرُومِ",
+    "okunus": "lissâili velmaḥrûm.",
+    "meal": "Hem isteyen için, hem de istemekten utanan yoksul için."
+   },
+   {
+    "no": 26,
+    "arapca": "وَٱلَّذِينَ يُصَدِّقُونَ بِيَوۡمِ ٱلدِّينِ",
+    "okunus": "velleẕîne yüṣaddiḳûne biyevmi-ddîn.",
+    "meal": "Onlar ki ceza gününü tasdik ederler."
+   },
+   {
+    "no": 27,
+    "arapca": "وَٱلَّذِينَ هُم مِّنۡ عَذَابِ رَبِّهِم مُّشۡفِقُونَ",
+    "okunus": "velleẕîne hüm min `aẕâbi rabbihim müşfiḳûn.",
+    "meal": "Rablerinin azabından korkarlar."
+   },
+   {
+    "no": 28,
+    "arapca": "إِنَّ عَذَابَ رَبِّهِمۡ غَيۡرُ مَأۡمُونٖ",
+    "okunus": "inne `aẕâbe rabbihim gayru me'mûn.",
+    "meal": "Çünkü Rablerinin azabından emin olunmaz."
+   },
+   {
+    "no": 29,
+    "arapca": "وَٱلَّذِينَ هُمۡ لِفُرُوجِهِمۡ حَٰفِظُونَ",
+    "okunus": "velleẕîne hüm lifürûcihim ḥâfiżûn.",
+    "meal": "Onlar ki ırzlarını korurlar."
+   },
+   {
+    "no": 30,
+    "arapca": "إِلَّا عَلَىٰٓ أَزۡوَٰجِهِمۡ أَوۡ مَا مَلَكَتۡ أَيۡمَٰنُهُمۡ فَإِنَّهُمۡ غَيۡرُ مَلُومِينَ",
+    "okunus": "illâ `alâ ezvâcihim ev mâ meleket eymânühüm feinnehüm gayru melûmîn.",
+    "meal": "Ancak zevcelerine ve cariyelerine karşı hariç. Çünkü onlara yaklaştıklarında kınanmazlar."
+   },
+   {
+    "no": 31,
+    "arapca": "فَمَنِ ٱبۡتَغَىٰ وَرَآءَ ذَٰلِكَ فَأُوْلَـٰٓئِكَ هُمُ ٱلۡعَادُونَ",
+    "okunus": "femeni-btegâ verâe ẕâlike feülâike hümü-l`âdûn.",
+    "meal": "Bundan ötesini isteyenler, var ya işte onlar haddi aşanlardır."
+   },
+   {
+    "no": 32,
+    "arapca": "وَٱلَّذِينَ هُمۡ لِأَمَٰنَٰتِهِمۡ وَعَهۡدِهِمۡ رَٰعُونَ",
+    "okunus": "velleẕîne hüm liemânâtihim ve`ahdihim râ`ûn.",
+    "meal": "Onlar emanetlerini ve ahitlerini gözetirler."
+   },
+   {
+    "no": 33,
+    "arapca": "وَٱلَّذِينَ هُم بِشَهَٰدَٰتِهِمۡ قَآئِمُونَ",
+    "okunus": "velleẕîne hüm bişehâdetihim ḳâimûn.",
+    "meal": "Şahitliklerinde dürüsttürler."
+   },
+   {
+    "no": 34,
+    "arapca": "وَٱلَّذِينَ هُمۡ عَلَىٰ صَلَاتِهِمۡ يُحَافِظُونَ",
+    "okunus": "velleẕîne hüm `alâ ṣalâtihim yüḥâfiżûn.",
+    "meal": "Namazlarına devam ederler."
+   },
+   {
+    "no": 35,
+    "arapca": "أُوْلَـٰٓئِكَ فِي جَنَّـٰتٖ مُّكۡرَمُونَ",
+    "okunus": "ülâike fî cennâtim mükramûn.",
+    "meal": "İşte bunlar cennetlerde ağırlanırlar."
+   },
+   {
+    "no": 36,
+    "arapca": "فَمَالِ ٱلَّذِينَ كَفَرُواْ قِبَلَكَ مُهۡطِعِينَ",
+    "okunus": "femâ lilleẕîne keferû ḳibeleke mühti`în.",
+    "meal": "Şimdi ne oluyor o inkâr edenlere ki, sana doğru boyunlarını uzatarak koşuyorlar:"
+   },
+   {
+    "no": 37,
+    "arapca": "عَنِ ٱلۡيَمِينِ وَعَنِ ٱلشِّمَالِ عِزِينَ",
+    "okunus": "`ani-lyemîni ve`ani-şşimâli `izîn.",
+    "meal": "Sağdan ve soldan bölük bölük."
+   },
+   {
+    "no": 38,
+    "arapca": "أَيَطۡمَعُ كُلُّ ٱمۡرِيٕٖ مِّنۡهُمۡ أَن يُدۡخَلَ جَنَّةَ نَعِيمٖ",
+    "okunus": "eyaṭme`u küllü-mriim minhüm ey yüdḫale cennete ne`îm.",
+    "meal": "Onlardan herbiri, bir nimet cennetine sokulacağını mı umuyor?"
+   },
+   {
+    "no": 39,
+    "arapca": "كَلَّآۖ إِنَّا خَلَقۡنَٰهُم مِّمَّا يَعۡلَمُونَ",
+    "okunus": "kellâ. innâ ḫalaḳnâhüm mimmâ ya`lemûn.",
+    "meal": "Hayır, biz onları bildikleri şeyden yarattık."
+   },
+   {
+    "no": 40,
+    "arapca": "فَلَآ أُقۡسِمُ بِرَبِّ ٱلۡمَشَٰرِقِ وَٱلۡمَغَٰرِبِ إِنَّا لَقَٰدِرُونَ",
+    "okunus": "felâ uḳsimü birabbi-lmeşâriḳi velmegâribi innâ leḳâdirûn.",
+    "meal": "Artık o doğuların ve batıların Rabbine yemine ne gerek, elbette bizim gücümüz yeter."
+   },
+   {
+    "no": 41,
+    "arapca": "عَلَىٰٓ أَن نُّبَدِّلَ خَيۡرٗا مِّنۡهُمۡ وَمَا نَحۡنُ بِمَسۡبُوقِينَ",
+    "okunus": "`alâ en nübeddile ḫayram minhüm vemâ naḥnü bimesbûḳîn.",
+    "meal": "Onları kendilerinden daha hayırlı olanlarla değiştirebiliriz ve bizim önümüze geçilmez."
+   },
+   {
+    "no": 42,
+    "arapca": "فَذَرۡهُمۡ يَخُوضُواْ وَيَلۡعَبُواْ حَتَّىٰ يُلَٰقُواْ يَوۡمَهُمُ ٱلَّذِي يُوعَدُونَ",
+    "okunus": "feẕerhüm yeḫûḍû veyel`abû ḥattâ yülâḳû yevmehümü-lleẕî yû`adûn.",
+    "meal": "O halde bırak onları, kendilerine vaad edilen günlerine kavuşuncaya kadar dalıp oynayadursunlar."
+   },
+   {
+    "no": 43,
+    "arapca": "يَوۡمَ يَخۡرُجُونَ مِنَ ٱلۡأَجۡدَاثِ سِرَاعٗا كَأَنَّهُمۡ إِلَىٰ نُصُبٖ يُوفِضُونَ",
+    "okunus": "yevme yaḫrucûne mine-l'ecdâŝi sirâ`an keennehüm ilâ nüṣubiy yûfiḍûn.",
+    "meal": "O gün kabirlerden hızlı hızlı çıkacaklar, sanki putlara gidiyorlarmış gibi fırlayacaklar."
+   },
+   {
+    "no": 44,
+    "arapca": "خَٰشِعَةً أَبۡصَٰرُهُمۡ تَرۡهَقُهُمۡ ذِلَّةٞۚ ذَٰلِكَ ٱلۡيَوۡمُ ٱلَّذِي كَانُواْ يُوعَدُونَ",
+    "okunus": "ḫâşi`aten ebṣâruhüm terheḳuhüm ẕilleh. ẕâlike-lyevmü-lleẕî kânû yû`adûn.",
+    "meal": "Gözleri düşük, kendilerini bir alçaklık saracak da saracak. İşte onlara vaad edilen gün, o gündür."
+   }
+  ]
+ },
+ {
+  "no": 71,
+  "ad": "Nuh",
+  "anlam": "Peygamber Nuh",
+  "yer": "Mekkî",
+  "ayetler": [
+   {
+    "no": 1,
+    "arapca": "إِنَّآ أَرۡسَلۡنَا نُوحًا إِلَىٰ قَوۡمِهِۦٓ أَنۡ أَنذِرۡ قَوۡمَكَ مِن قَبۡلِ أَن يَأۡتِيَهُمۡ عَذَابٌ أَلِيمٞ",
+    "okunus": "innâ erselnâ nûḥan ilâ ḳavmihî en enẕir ḳavmeke min ḳabli ey ye'tiyehüm `aẕâbün elîm.",
+    "meal": "Gerçekten biz Nûh'u kavmine gönderdik, \"kavmine acı bir azap gelmezden önce onları uyar\" diye."
+   },
+   {
+    "no": 2,
+    "arapca": "قَالَ يَٰقَوۡمِ إِنِّي لَكُمۡ نَذِيرٞ مُّبِينٌ",
+    "okunus": "ḳâle yâ ḳavmi innî leküm neẕîrum mübîn.",
+    "meal": "Dedi ki, \"ey kavmim! Gerçekten ben size açık bir uyarıcıyım\"."
+   },
+   {
+    "no": 3,
+    "arapca": "أَنِ ٱعۡبُدُواْ ٱللَّهَ وَٱتَّقُوهُ وَأَطِيعُونِ",
+    "okunus": "eni-`büdü-llâhe vetteḳûhü veeṭî`ûn.",
+    "meal": "Şöyle ki, \"Allah'a kulluk edin, ondan korkun ve bana itaat edin.\""
+   },
+   {
+    "no": 4,
+    "arapca": "يَغۡفِرۡ لَكُم مِّن ذُنُوبِكُمۡ وَيُؤَخِّرۡكُمۡ إِلَىٰٓ أَجَلٖ مُّسَمًّىۚ إِنَّ أَجَلَ ٱللَّهِ إِذَا جَآءَ لَا يُؤَخَّرُۚ لَوۡ كُنتُمۡ تَعۡلَمُونَ",
+    "okunus": "yagfir leküm min ẕünûbiküm veyüeḫḫirküm ilâ ecelim müsemmâ. inne ecele-llâhi iẕâ câe lâ yü'eḫḫar. lev küntüm ta`lemûn.",
+    "meal": "\"Günahlarınızı bağışlasın ve sizi belli bir süreye kadar ertelesin. Kuşkusuz Allah'ın takdir ettiği süre gelince ertelenmez. Eğer bilseydiniz..\" (inanırdınız)."
+   },
+   {
+    "no": 5,
+    "arapca": "قَالَ رَبِّ إِنِّي دَعَوۡتُ قَوۡمِي لَيۡلٗا وَنَهَارٗا",
+    "okunus": "ḳâle rabbi innî de`avtü ḳavmî leylev venehârâ.",
+    "meal": "Nûh dedi ki: \"Ey Rabbim! Ben kavmimi gece gündüz davet ettim.\""
+   },
+   {
+    "no": 6,
+    "arapca": "فَلَمۡ يَزِدۡهُمۡ دُعَآءِيٓ إِلَّا فِرَارٗا",
+    "okunus": "felem yezidhüm dü`âî illâ firârâ.",
+    "meal": "\"Fakat benim çağırmam, onların sadece kaçmalarını artırdı.\""
+   },
+   {
+    "no": 7,
+    "arapca": "وَإِنِّي كُلَّمَا دَعَوۡتُهُمۡ لِتَغۡفِرَ لَهُمۡ جَعَلُوٓاْ أَصَٰبِعَهُمۡ فِيٓ ءَاذَانِهِمۡ وَٱسۡتَغۡشَوۡاْ ثِيَابَهُمۡ وَأَصَرُّواْ وَٱسۡتَكۡبَرُواْ ٱسۡتِكۡبَارٗا",
+    "okunus": "veinnî küllemâ de`avtühüm litagfira lehüm ce`alû eṣâbi`ahüm fî âẕânihim vestagşev ŝiyâbehüm veeṣarru vestekberü-stikbârâ.",
+    "meal": "\"Ben onları senin bağışlaman için her davet ettiğimde, onlar parmaklarını kulaklarına tıkadılar, elbiselerine büründüler, ısrar ettiler, kibirlendikçe kibirlendiler.\""
+   },
+   {
+    "no": 8,
+    "arapca": "ثُمَّ إِنِّي دَعَوۡتُهُمۡ جِهَارٗا",
+    "okunus": "ŝümme innî de`avtühüm cihârâ.",
+    "meal": "\"Sonra ben onları açık açık çağırdım.\""
+   },
+   {
+    "no": 9,
+    "arapca": "ثُمَّ إِنِّيٓ أَعۡلَنتُ لَهُمۡ وَأَسۡرَرۡتُ لَهُمۡ إِسۡرَارٗا",
+    "okunus": "ŝümme innî a`lentü lehüm veesrartü lehüm isrârâ.",
+    "meal": "\"Sonra hem ilan ederek söyledim onlara, hem gizli gizli. \""
+   },
+   {
+    "no": 10,
+    "arapca": "فَقُلۡتُ ٱسۡتَغۡفِرُواْ رَبَّكُمۡ إِنَّهُۥ كَانَ غَفَّارٗا",
+    "okunus": "feḳultü-stagfirû rabbeküm innehû kâne gaffârâ.",
+    "meal": "\"Gelin, dedim, Rabbinizin sizi bağışlamasını isteyin. Çünkü o çok bağışlayıcıdır.\""
+   },
+   {
+    "no": 11,
+    "arapca": "يُرۡسِلِ ٱلسَّمَآءَ عَلَيۡكُم مِّدۡرَارٗا",
+    "okunus": "yürsili-ssemâe `aleyküm midrârâ.",
+    "meal": "\"Üzerinize gökten bol yağmur yağdırsın.\""
+   },
+   {
+    "no": 12,
+    "arapca": "وَيُمۡدِدۡكُم بِأَمۡوَٰلٖ وَبَنِينَ وَيَجۡعَل لَّكُمۡ جَنَّـٰتٖ وَيَجۡعَل لَّكُمۡ أَنۡهَٰرٗا",
+    "okunus": "veyümdidküm biemvâliv vebenîne veyec`al leküm cennâtiv veyec`al leküm enhârâ.",
+    "meal": "\"Mallar ve oğullar vererek sizin imdadınıza koşsun. Sizin için bahçeler yapsın, ırmaklar yapsın.\""
+   },
+   {
+    "no": 13,
+    "arapca": "مَّا لَكُمۡ لَا تَرۡجُونَ لِلَّهِ وَقَارٗا",
+    "okunus": "mâ leküm lâ tercûne lillâhi veḳârâ.",
+    "meal": "\"Niçin siz Allah'a bir vakar yakıştıramıyorsunuz?\""
+   },
+   {
+    "no": 14,
+    "arapca": "وَقَدۡ خَلَقَكُمۡ أَطۡوَارًا",
+    "okunus": "veḳad ḫaleḳaküm aṭvârâ.",
+    "meal": "\"Oysa o sizi aşama aşama yaratmıştır.\""
+   },
+   {
+    "no": 15,
+    "arapca": "أَلَمۡ تَرَوۡاْ كَيۡفَ خَلَقَ ٱللَّهُ سَبۡعَ سَمَٰوَٰتٖ طِبَاقٗا",
+    "okunus": "elem terav keyfe ḫaleḳa-llâhü seb`a semâvâtin ṭibâḳâ.",
+    "meal": "\"Görmediniz mi Allah yedi göğü uygun tabakalar halinde nasıl yaratmış?\""
+   },
+   {
+    "no": 16,
+    "arapca": "وَجَعَلَ ٱلۡقَمَرَ فِيهِنَّ نُورٗا وَجَعَلَ ٱلشَّمۡسَ سِرَاجٗا",
+    "okunus": "vece`ale-lḳamera fîhinne nûrav vece`ale-şşemse sirâcâ.",
+    "meal": "Ve Ay'ı bunların içinde bir nur yapmış, güneşi de bir lamba kılmış."
+   },
+   {
+    "no": 17,
+    "arapca": "وَٱللَّهُ أَنۢبَتَكُم مِّنَ ٱلۡأَرۡضِ نَبَاتٗا",
+    "okunus": "vellâhü embeteküm mine-l'arḍi nebâtâ.",
+    "meal": "Allah sizi yerden bir bitki bitirir gibi bitirdi."
+   },
+   {
+    "no": 18,
+    "arapca": "ثُمَّ يُعِيدُكُمۡ فِيهَا وَيُخۡرِجُكُمۡ إِخۡرَاجٗا",
+    "okunus": "ŝümme yü`îdüküm fîhâ veyuḫricüküm iḫrâcâ.",
+    "meal": "Sonra sizi tekrar oraya geri çevirecek ve tekrar çıkaracaktır."
+   },
+   {
+    "no": 19,
+    "arapca": "وَٱللَّهُ جَعَلَ لَكُمُ ٱلۡأَرۡضَ بِسَاطٗا",
+    "okunus": "vellâhü ce`ale lekümü-l'arḍa bisâṭâ.",
+    "meal": "Allah sizin için yeri bir yaygı yapmıştır."
+   },
+   {
+    "no": 20,
+    "arapca": "لِّتَسۡلُكُواْ مِنۡهَا سُبُلٗا فِجَاجٗا",
+    "okunus": "liteslükû minhâ sübülen ficâcâ.",
+    "meal": "Ki, ondan açılan geniş geniş yollarda gidesiniz."
+   },
+   {
+    "no": 21,
+    "arapca": "قَالَ نُوحٞ رَّبِّ إِنَّهُمۡ عَصَوۡنِي وَٱتَّبَعُواْ مَن لَّمۡ يَزِدۡهُ مَالُهُۥ وَوَلَدُهُۥٓ إِلَّا خَسَارٗا",
+    "okunus": "ḳâle nûḥur rabbi innehüm `aṣavnî vettebe`û mel lem yezidhü mâlühû veveledühû illâ ḫasârâ.",
+    "meal": "Nûh dedi ki: \"Ey Rabbim! Onlar bana isyan ettiler; malı ve çocuğu hüsrandan başka bir şeyini artırmayan kimsenin ardına düştüler.\""
+   },
+   {
+    "no": 22,
+    "arapca": "وَمَكَرُواْ مَكۡرٗا كُبَّارٗا",
+    "okunus": "vemekerû mekran kübbârâ.",
+    "meal": "\"Büyük büyük tuzaklar kurdular.\""
+   },
+   {
+    "no": 23,
+    "arapca": "وَقَالُواْ لَا تَذَرُنَّ ءَالِهَتَكُمۡ وَلَا تَذَرُنَّ وَدّٗا وَلَا سُوَاعٗا وَلَا يَغُوثَ وَيَعُوقَ وَنَسۡرٗا",
+    "okunus": "veḳâlû lâ teẕerunne âliheteküm velâ teẕerunne veddev velâ süvâ`av velâ yegûŝe veye`ûḳa venesrâ.",
+    "meal": "Dediler ki: \"Sakın tanrılarınızı bırakmayın, ne Vedd'i, ne Suva'ı ve ne de Yeğus'u, Yeûk'u ve Nesr'i.\""
+   },
+   {
+    "no": 24,
+    "arapca": "وَقَدۡ أَضَلُّواْ كَثِيرٗاۖ وَلَا تَزِدِ ٱلظَّـٰلِمِينَ إِلَّا ضَلَٰلٗا",
+    "okunus": "veḳad eḍallû keŝîrâ. velâ tezidi-żżâlimîne illâ ḍalâlâ.",
+    "meal": "Çok kişiyi yoldan saptırdılar. Sen de o zalimlerin sadece şaşkınlıklarını artır."
+   },
+   {
+    "no": 25,
+    "arapca": "مِّمَّا خَطِيٓـَٰٔتِهِمۡ أُغۡرِقُواْ فَأُدۡخِلُواْ نَارٗا فَلَمۡ يَجِدُواْ لَهُم مِّن دُونِ ٱللَّهِ أَنصَارٗا",
+    "okunus": "mimmâ ḫaṭîâtihim ugriḳû feüdḫilû nâran felem yecidû lehüm min dûni-llâhi enṣârâ.",
+    "meal": "Hatalarından dolayı boğuldular, ateşe sokuldular, kendilerine Allah'a karşı yardımcılar da bulamadılar."
+   },
+   {
+    "no": 26,
+    "arapca": "وَقَالَ نُوحٞ رَّبِّ لَا تَذَرۡ عَلَى ٱلۡأَرۡضِ مِنَ ٱلۡكَٰفِرِينَ دَيَّارًا",
+    "okunus": "veḳâle nûḥur rabbi lâ teẕer `ale-l'arḍi mine-lkâfirîne deyyârâ.",
+    "meal": "Nûh dedi ki: \"Yeryüzünde kafirlerden bir tek kişi bırakma.\""
+   },
+   {
+    "no": 27,
+    "arapca": "إِنَّكَ إِن تَذَرۡهُمۡ يُضِلُّواْ عِبَادَكَ وَلَا يَلِدُوٓاْ إِلَّا فَاجِرٗا كَفَّارٗا",
+    "okunus": "inneke in teẕerhüm yüḍillû `ibâdeke velâ yelidû illâ fâciran keffârâ.",
+    "meal": "\"Zira sen onları bırakırsan kullarını yoldan çıkarırlar ve sadece ahlâksız ve kâfir çocuklar doğururlar.\""
+   },
+   {
+    "no": 28,
+    "arapca": "رَّبِّ ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِمَن دَخَلَ بَيۡتِيَ مُؤۡمِنٗا وَلِلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِۖ وَلَا تَزِدِ ٱلظَّـٰلِمِينَ إِلَّا تَبَارَۢا",
+    "okunus": "rabbi-gfir lî velivâlideyye velimen deḫale beytiye mü'minev velilmü'minîne velmü'minât. velâ tezidi-żżâlimîne illâ tebârâ.",
+    "meal": "\"Ey Rabbim! Bana, babama, anama, mümin olarak evime girene ve bütün inanmış erkek ve kadınlara mağfiret buyur. Zalimlerin de sadece helakini artır.\""
+   }
+  ]
+ },
+ {
+  "no": 72,
+  "ad": "Cin",
+  "anlam": "Cin",
+  "yer": "Mekkî",
+  "ayetler": [
+   {
+    "no": 1,
+    "arapca": "قُلۡ أُوحِيَ إِلَيَّ أَنَّهُ ٱسۡتَمَعَ نَفَرٞ مِّنَ ٱلۡجِنِّ فَقَالُوٓاْ إِنَّا سَمِعۡنَا قُرۡءَانًا عَجَبٗا",
+    "okunus": "ḳul ûḥiye ileyye ennehü-steme`a neferum mine-lcinni feḳâlû innâ semi`nâ ḳur'ânen `acebâ.",
+    "meal": "Deki: Hakikat bir takım cinnin Kur'ân dinleyip de şöyle dedikleri bana vahyedildi. Şüphesiz biz, hayret verici bir Kur'ân dinledik."
+   },
+   {
+    "no": 2,
+    "arapca": "يَهۡدِيٓ إِلَى ٱلرُّشۡدِ فَـَٔامَنَّا بِهِۦۖ وَلَن نُّشۡرِكَ بِرَبِّنَآ أَحَدٗا",
+    "okunus": "yehdî ile-rruşdi feâmennâ bih. velen nüşrike birabbinâ eḥadâ.",
+    "meal": "O Kur'ân hidayete erdiriyor, biz de ona iman ettik. Rabbimize hiçbir şeyi ortak koşmayacağız."
+   },
+   {
+    "no": 3,
+    "arapca": "وَأَنَّهُۥ تَعَٰلَىٰ جَدُّ رَبِّنَا مَا ٱتَّخَذَ صَٰحِبَةٗ وَلَا وَلَدٗا",
+    "okunus": "veennehû te`âlâ ceddü rabbinâ me-tteḫaẕe ṣâḥibetev velâ veledâ.",
+    "meal": "Doğrusu, Rabbimizin şanı çok yüksektir. Ne bir arkadaş edinmiştir, ne de bir çocuk."
+   },
+   {
+    "no": 4,
+    "arapca": "وَأَنَّهُۥ كَانَ يَقُولُ سَفِيهُنَا عَلَى ٱللَّهِ شَطَطٗا",
+    "okunus": "veennehû kâne yeḳûlü sefîhünâ `ale-llâhi şeṭaṭâ.",
+    "meal": "Meğer bizim beyinsiz (İblis), Allah hakkında saçma şeyler söylüyormuş."
+   },
+   {
+    "no": 5,
+    "arapca": "وَأَنَّا ظَنَنَّآ أَن لَّن تَقُولَ ٱلۡإِنسُ وَٱلۡجِنُّ عَلَى ٱللَّهِ كَذِبٗا",
+    "okunus": "veennâ żanennâ el len teḳûle-l'insü velcinnü `ale-llâhi keẕibâ.",
+    "meal": "Doğrusu biz insanları ve cinleri Allah'a karşı asla yalan söylemez sanmışız."
+   },
+   {
+    "no": 6,
+    "arapca": "وَأَنَّهُۥ كَانَ رِجَالٞ مِّنَ ٱلۡإِنسِ يَعُوذُونَ بِرِجَالٖ مِّنَ ٱلۡجِنِّ فَزَادُوهُمۡ رَهَقٗا",
+    "okunus": "veennehû kâne ricâlüm mine-l'insi ye`ûẕûne biricâlim mine-lcinni fezâdûhüm raheḳâ.",
+    "meal": "Doğrusu insanlardan bazı erkekler, cinlerden bazı erkeklere sığınırlardı da onların şımarıklıklarını artırırlardı."
+   },
+   {
+    "no": 7,
+    "arapca": "وَأَنَّهُمۡ ظَنُّواْ كَمَا ظَنَنتُمۡ أَن لَّن يَبۡعَثَ ٱللَّهُ أَحَدٗا",
+    "okunus": "veennehüm żannû kemâ żanentüm el ley yeb`aŝe-llâhü eḥadâ.",
+    "meal": "Doğrusu onlar sizin zannettiğiniz gibi, zannetmişlerdi ki, Allah asla kimseyi Peygamber göndermeyecek."
+   },
+   {
+    "no": 8,
+    "arapca": "وَأَنَّا لَمَسۡنَا ٱلسَّمَآءَ فَوَجَدۡنَٰهَا مُلِئَتۡ حَرَسٗا شَدِيدٗا وَشُهُبٗا",
+    "okunus": "veennâ lemesne-ssemâe fevecednâhâ müliet ḥarasen şedîdev veşühübâ.",
+    "meal": "(Cinler, dediler ki): \"Biz göğe dokunduk, onu kuvvetli bekçiler ve alevlerle dolu bulduk.\""
+   },
+   {
+    "no": 9,
+    "arapca": "وَأَنَّا كُنَّا نَقۡعُدُ مِنۡهَا مَقَٰعِدَ لِلسَّمۡعِۖ فَمَن يَسۡتَمِعِ ٱلۡأٓنَ يَجِدۡ لَهُۥ شِهَابٗا رَّصَدٗا",
+    "okunus": "veennâ künnâ naḳ`udü minhâ meḳâ`ide lissem`. femey yestemi`i-l'âne yecid lehû şihâber raṣadâ.",
+    "meal": "\"Doğrusu biz göğün bazı mevkilerinde dinlemek için otururduk. Fakat şimdi her kim dinleyecek olursa kendini gözetleyen parlak bir alev buluyor.\""
+   },
+   {
+    "no": 10,
+    "arapca": "وَأَنَّا لَا نَدۡرِيٓ أَشَرٌّ أُرِيدَ بِمَن فِي ٱلۡأَرۡضِ أَمۡ أَرَادَ بِهِمۡ رَبُّهُمۡ رَشَدٗا",
+    "okunus": "veennâ lâ nedrî eşerrun ürîde bimen fi-l'arḍi em erâde bihim rabbühüm raşedâ.",
+    "meal": "\"Doğrusu biz bilmiyoruz, yeryüzündekilere kötülük mü murat edildi, yoksa Rableri onlara bir hayır mı diledi?\""
+   },
+   {
+    "no": 11,
+    "arapca": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَۖ كُنَّا طَرَآئِقَ قِدَدٗا",
+    "okunus": "veennâ minne-ṣṣâliḥûne veminnâ dûne ẕâlik. künnâ ṭarâiḳa ḳidedâ.",
+    "meal": "Doğrusu bizler; bizden iyi olanlar da var, olmayanlar da var. Biz çeşitli yollara ayrılmışız."
+   },
+   {
+    "no": 12,
+    "arapca": "وَأَنَّا ظَنَنَّآ أَن لَّن نُّعۡجِزَ ٱللَّهَ فِي ٱلۡأَرۡضِ وَلَن نُّعۡجِزَهُۥ هَرَبٗا",
+    "okunus": "veennâ żanennâ el len nü`cize-llâhe fi-l'arḍi velen nü`cizehû herabâ.",
+    "meal": "\"Doğrusu biz anladık ki, Allah'ı yerde acze düşürmemize imkân yok. Kaçmakla da O'nu asla âciz bırakamayacağız.\""
+   },
+   {
+    "no": 13,
+    "arapca": "وَأَنَّا لَمَّا سَمِعۡنَا ٱلۡهُدَىٰٓ ءَامَنَّا بِهِۦۖ فَمَن يُؤۡمِنۢ بِرَبِّهِۦ فَلَا يَخَافُ بَخۡسٗا وَلَا رَهَقٗا",
+    "okunus": "veennâ lemmâ semi`ne-lhüdâ âmennâ bih. femey yü'mim birabbihî felâ yeḫâfü baḫsev velâ raheḳâ.",
+    "meal": "\"Doğrusu biz o hidayet rehberini dinlediğimizde ona iman ettik. Kim Rabbine inanırsa, ne hakkının eksik verilmesinden korkar, ne de kendisine kötülük edilmesinden.\""
+   },
+   {
+    "no": 14,
+    "arapca": "وَأَنَّا مِنَّا ٱلۡمُسۡلِمُونَ وَمِنَّا ٱلۡقَٰسِطُونَۖ فَمَنۡ أَسۡلَمَ فَأُوْلَـٰٓئِكَ تَحَرَّوۡاْ رَشَدٗا",
+    "okunus": "veennâ minne-lmüslimûne veminne-lḳâsiṭûn. femen esleme feülâike teḥarrav raşedâ.",
+    "meal": "\"Ve biz, bizlerden müslümanlar da var, hak yoldan sapanlar da var. Müslüman olanlar, işte onlar doğru yolu arayanlardır.\""
+   },
+   {
+    "no": 15,
+    "arapca": "وَأَمَّا ٱلۡقَٰسِطُونَ فَكَانُواْ لِجَهَنَّمَ حَطَبٗا",
+    "okunus": "veemme-lḳâsiṭûne fekânû licehenneme ḥaṭabâ.",
+    "meal": "Ama yoldan çıkanlar, işte onlar cehenneme odun olmuşlardır."
+   },
+   {
+    "no": 16,
+    "arapca": "وَأَلَّوِ ٱسۡتَقَٰمُواْ عَلَى ٱلطَّرِيقَةِ لَأَسۡقَيۡنَٰهُم مَّآءً غَدَقٗا",
+    "okunus": "veel levi-steḳâmû `ale-ṭṭarîḳati leesḳaynâhüm mâen gadeḳâ.",
+    "meal": "Onlar gerçekten o yol üzere dosdoğru gitselerdi, elbette kendilerine bol bir su verirdik."
+   },
+   {
+    "no": 17,
+    "arapca": "لِّنَفۡتِنَهُمۡ فِيهِۚ وَمَن يُعۡرِضۡ عَن ذِكۡرِ رَبِّهِۦ يَسۡلُكۡهُ عَذَابٗا صَعَدٗا",
+    "okunus": "lineftinehüm fîh. vemey yü`riḍ `an ẕikri rabbihî yeslükhü `aẕâben ṣa`adâ.",
+    "meal": "Ki onları onunla sınayalım. Kim Rabbini anmaktan yüz çevirirse, Rabbi onu gittikçe yükselen bir azaba sokar."
+   },
+   {
+    "no": 18,
+    "arapca": "وَأَنَّ ٱلۡمَسَٰجِدَ لِلَّهِ فَلَا تَدۡعُواْ مَعَ ٱللَّهِ أَحَدٗا",
+    "okunus": "veenne-lmesâcide lillâhi felâ ted`û me`a-llâhi eḥadâ.",
+    "meal": "Mescitler kuşkusuz Allah'ındır. O halde Allah ile birlikte kimseye yalvarmayın."
+   },
+   {
+    "no": 19,
+    "arapca": "وَأَنَّهُۥ لَمَّا قَامَ عَبۡدُ ٱللَّهِ يَدۡعُوهُ كَادُواْ يَكُونُونَ عَلَيۡهِ لِبَدٗا",
+    "okunus": "veennehû lemmâ ḳâme `abdü-llâhi yed`ûhü kâdû yekûnûne `aleyhi libedâ.",
+    "meal": "Allah'ın kulu (Hz. Peygamber) kalkmış O'na dua ederken, neredeyse (cinler) onun etrafında keçe gibi birbirlerine geçeceklerdi."
+   },
+   {
+    "no": 20,
+    "arapca": "قُلۡ إِنَّمَآ أَدۡعُواْ رَبِّي وَلَآ أُشۡرِكُ بِهِۦٓ أَحَدٗا",
+    "okunus": "ḳul innemâ ed`û rabbî velâ üşrikü bihî eḥadâ.",
+    "meal": "De ki: \"Ben ancak Rabbime dua eder ve O'na hiçbir şeyi ortak koşmam\""
+   },
+   {
+    "no": 21,
+    "arapca": "قُلۡ إِنِّي لَآ أَمۡلِكُ لَكُمۡ ضَرّٗا وَلَا رَشَدٗا",
+    "okunus": "ḳul innî lâ emlikü leküm ḍarrav velâ raşedâ.",
+    "meal": "De ki, \"Haberiniz olsun, ben size kendiliğimden ne bir zarar verebilirim, ne de bir yol gösterebilirim.\""
+   },
+   {
+    "no": 22,
+    "arapca": "قُلۡ إِنِّي لَن يُجِيرَنِي مِنَ ٱللَّهِ أَحَدٞ وَلَنۡ أَجِدَ مِن دُونِهِۦ مُلۡتَحَدًا",
+    "okunus": "ḳul innî ley yücîranî mine-llâhi eḥadüv velen ecide min dûnihî mülteḥadâ.",
+    "meal": "De ki, \"Allah'tan beni kimse kurtaramaz ve ben O'ndan başka bir sığınacak bulamam.\""
+   },
+   {
+    "no": 23,
+    "arapca": "إِلَّا بَلَٰغٗا مِّنَ ٱللَّهِ وَرِسَٰلَٰتِهِۦۚ وَمَن يَعۡصِ ٱللَّهَ وَرَسُولَهُۥ فَإِنَّ لَهُۥ نَارَ جَهَنَّمَ خَٰلِدِينَ فِيهَآ أَبَدًا",
+    "okunus": "illâ belâgam mine-llâhi verisâlâtih. vemey ya`ṣi-llâhe verasûlehû feinne lehû nâra cehenneme ḫâlidîne fîhâ ebedâ.",
+    "meal": "\"Benim yapabileceğim, sadece Allah'tan size duyuru yapmak ve O'nun elçilik görevlerini yerine getirmektir.\" Artık kim Allah'a ve onun elçisine baş kaldırırsa, ona içinde ebedi kalacakları cehennem ateşi vardır."
+   },
+   {
+    "no": 24,
+    "arapca": "حَتَّىٰٓ إِذَا رَأَوۡاْ مَا يُوعَدُونَ فَسَيَعۡلَمُونَ مَنۡ أَضۡعَفُ نَاصِرٗا وَأَقَلُّ عَدَدٗا",
+    "okunus": "ḥattâ iẕâ raev mâ yû`adûne feseya`lemûne men aḍ`afü nâṣirav veeḳallü `adedâ.",
+    "meal": "Kendilerine vaad edilen şeyi gördükleri zaman, kimin yardımcısının en zayıf ve en az olduğunu bileceklerdir."
+   },
+   {
+    "no": 25,
+    "arapca": "قُلۡ إِنۡ أَدۡرِيٓ أَقَرِيبٞ مَّا تُوعَدُونَ أَمۡ يَجۡعَلُ لَهُۥ رَبِّيٓ أَمَدًا",
+    "okunus": "ḳul in edrî eḳarîbüm mâ tû`adûne em yec`alü lehû rabbî emedâ.",
+    "meal": "De ki: \"Ben bilmem, o size vaad edilen şey yakın mı, yoksa Rabbim onun için uzun bir süre mi koyar..\""
+   },
+   {
+    "no": 26,
+    "arapca": "عَٰلِمُ ٱلۡغَيۡبِ فَلَا يُظۡهِرُ عَلَىٰ غَيۡبِهِۦٓ أَحَدًا",
+    "okunus": "`âlimü-lgaybi felâ yużhiru `alâ gaybihî eḥadâ.",
+    "meal": "O bütün gaybı bilir. Fakat gaybını hiç kimseye açmaz."
+   },
+   {
+    "no": 27,
+    "arapca": "إِلَّا مَنِ ٱرۡتَضَىٰ مِن رَّسُولٖ فَإِنَّهُۥ يَسۡلُكُ مِنۢ بَيۡنِ يَدَيۡهِ وَمِنۡ خَلۡفِهِۦ رَصَدٗا",
+    "okunus": "illâ meni-rteḍâ mir rasûlin feinnehû yeslükü mim beyni yedeyhi vemin ḫalfihî raṣadâ.",
+    "meal": "Ancak seçtiği elçiye açar. Çünkü onun önünden ve ardından gözetleyiciler salar."
+   },
+   {
+    "no": 28,
+    "arapca": "لِّيَعۡلَمَ أَن قَدۡ أَبۡلَغُواْ رِسَٰلَٰتِ رَبِّهِمۡ وَأَحَاطَ بِمَا لَدَيۡهِمۡ وَأَحۡصَىٰ كُلَّ شَيۡءٍ عَدَدَۢا",
+    "okunus": "liya`leme en ḳad eblegû risâlâti rabbihim veeḥâṭa bimâ ledeyhim veaḥṣâ külle şey'in `adedâ.",
+    "meal": "Bilsin diye ki, onlar Rablerinin elçiliklerini yerine getirmişlerdir. Allah onlarda bulunan her şeyi kuşatmış ve her şeyi bir bir saymıştır"
+   }
+  ]
+ },
+ {
+  "no": 73,
+  "ad": "Müzzemmil",
+  "anlam": "Örtünüp bürünen",
+  "yer": "Mekkî",
+  "ayetler": [
+   {
+    "no": 1,
+    "arapca": "يَـٰٓأَيُّهَا ٱلۡمُزَّمِّلُ",
+    "okunus": "yâ eyyühe-lmüzzemmil.",
+    "meal": "Ey örtünen! (Peygamber)"
+   },
+   {
+    "no": 2,
+    "arapca": "قُمِ ٱلَّيۡلَ إِلَّا قَلِيلٗا",
+    "okunus": "ḳumi-lleyle illâ ḳalîlâ.",
+    "meal": "Gecenin birazı hariç olmak üzere geceleyin kalk (namaz kıl)."
+   },
+   {
+    "no": 3,
+    "arapca": "نِّصۡفَهُۥٓ أَوِ ٱنقُصۡ مِنۡهُ قَلِيلًا",
+    "okunus": "niṣfehû evi-nḳuṣ minhü ḳalîlâ.",
+    "meal": "Gecenin yarısında kalk, yahut yarısından biraz eksilt."
+   },
+   {
+    "no": 4,
+    "arapca": "أَوۡ زِدۡ عَلَيۡهِ وَرَتِّلِ ٱلۡقُرۡءَانَ تَرۡتِيلًا",
+    "okunus": "ev zid `aleyhi verattili-lḳur'âne tertîlâ.",
+    "meal": "Veya bunu artır ve ağır ağır Kur'ân oku."
+   },
+   {
+    "no": 5,
+    "arapca": "إِنَّا سَنُلۡقِي عَلَيۡكَ قَوۡلٗا ثَقِيلًا",
+    "okunus": "innâ senülḳî `aleyke ḳavlen ŝeḳîlâ.",
+    "meal": "Doğrusu biz, senin üzerine ağır bir söz bırakacağız (Kur'an vahyedeceğiz)."
+   },
+   {
+    "no": 6,
+    "arapca": "إِنَّ نَاشِئَةَ ٱلَّيۡلِ هِيَ أَشَدُّ وَطۡـٔٗا وَأَقۡوَمُ قِيلًا",
+    "okunus": "inne nâşiete-lleyli hiye eşeddü vaṭ'ev veaḳvemü ḳîlâ.",
+    "meal": "Çünkü gece kalkışı hem daha etkili, hem de söz bakımından daha sağlamdır."
+   },
+   {
+    "no": 7,
+    "arapca": "إِنَّ لَكَ فِي ٱلنَّهَارِ سَبۡحٗا طَوِيلٗا",
+    "okunus": "inne leke fi-nnehâri sebḥan ṭavîlâ.",
+    "meal": "Çünkü gündüz senin için uzun bir meşguliyet vardır."
+   },
+   {
+    "no": 8,
+    "arapca": "وَٱذۡكُرِ ٱسۡمَ رَبِّكَ وَتَبَتَّلۡ إِلَيۡهِ تَبۡتِيلٗا",
+    "okunus": "veẕküri-sme rabbike vetebettel ileyhi tebtîlâ.",
+    "meal": "Rabbinin adını an ve bütün gönlünle ona yönel."
+   },
+   {
+    "no": 9,
+    "arapca": "رَّبُّ ٱلۡمَشۡرِقِ وَٱلۡمَغۡرِبِ لَآ إِلَٰهَ إِلَّا هُوَ فَٱتَّخِذۡهُ وَكِيلٗا",
+    "okunus": "rabbü-lmeşriḳi velmagribi lâ ilâhe illâ hüve fetteḫiẕhü vekîlâ.",
+    "meal": "O, doğunun ve batının Rabbidir. Ondan başka tanrı yoktur. O halde yalnız O'nu vekil tut."
+   },
+   {
+    "no": 10,
+    "arapca": "وَٱصۡبِرۡ عَلَىٰ مَا يَقُولُونَ وَٱهۡجُرۡهُمۡ هَجۡرٗا جَمِيلٗا",
+    "okunus": "vaṣbir `alâ mâ yeḳûlûne vehcürhüm hecran cemîlâ.",
+    "meal": "Başkalarının diyeceklerine sabret, güzellikle onlardan ayrıl."
+   },
+   {
+    "no": 11,
+    "arapca": "وَذَرۡنِي وَٱلۡمُكَذِّبِينَ أُوْلِي ٱلنَّعۡمَةِ وَمَهِّلۡهُمۡ قَلِيلًا",
+    "okunus": "veẕernî velmükeẕẕibîne üli-nna`meti vemehhilhüm ḳalîlâ.",
+    "meal": "O yalanlayıcı zevk ve refah sahiplerini bana bırak, onlara biraz mühlet ver."
+   },
+   {
+    "no": 12,
+    "arapca": "إِنَّ لَدَيۡنَآ أَنكَالٗا وَجَحِيمٗا",
+    "okunus": "inne ledeynâ enkâlev veceḥîmâ.",
+    "meal": "Zira bizim yanımızda bukağılar var, bir cehennem var."
+   },
+   {
+    "no": 13,
+    "arapca": "وَطَعَامٗا ذَا غُصَّةٖ وَعَذَابًا أَلِيمٗا",
+    "okunus": "veṭa`âmen ẕâ guṣṣativ ve`aẕâben elîmâ.",
+    "meal": "Boğaza duran bir yiyecek, elem verici bir azap var."
+   },
+   {
+    "no": 14,
+    "arapca": "يَوۡمَ تَرۡجُفُ ٱلۡأَرۡضُ وَٱلۡجِبَالُ وَكَانَتِ ٱلۡجِبَالُ كَثِيبٗا مَّهِيلًا",
+    "okunus": "yevme tercüfü-l'arḍu velcibâlü vekâneti-lcibâlü keŝîbem mehîlâ.",
+    "meal": "O gün yer ve dağlar sarsılacak, dağlar erimiş bir kum yığınına dönecek."
+   },
+   {
+    "no": 15,
+    "arapca": "إِنَّآ أَرۡسَلۡنَآ إِلَيۡكُمۡ رَسُولٗا شَٰهِدًا عَلَيۡكُمۡ كَمَآ أَرۡسَلۡنَآ إِلَىٰ فِرۡعَوۡنَ رَسُولٗا",
+    "okunus": "innâ erselnâ ileyküm rasûlen şâhiden `aleyküm kemâ erselnâ ilâ fir`avne rasûlâ.",
+    "meal": "Doğrusu biz size tanıklık edecek bir elçi gönderdik. Nitekim Firavun'a da bir elçi göndermiştik."
+   },
+   {
+    "no": 16,
+    "arapca": "فَعَصَىٰ فِرۡعَوۡنُ ٱلرَّسُولَ فَأَخَذۡنَٰهُ أَخۡذٗا وَبِيلٗا",
+    "okunus": "fe`aṣâ fir`avnü-rrasûle feeḫaẕnâhü aḫẕev vebîlâ.",
+    "meal": "Firavun o elçiye isyan etmişti. Biz de onu ağır bir yakalayışla yakaladık."
+   },
+   {
+    "no": 17,
+    "arapca": "فَكَيۡفَ تَتَّقُونَ إِن كَفَرۡتُمۡ يَوۡمٗا يَجۡعَلُ ٱلۡوِلۡدَٰنَ شِيبًا",
+    "okunus": "fekeyfe tetteḳûne in kefertüm yevmey yec`alü-lvildâne şîbâ.",
+    "meal": "Peki inkâr ederseniz, çocukları ihtiyarlatacak o günden (kıyamet gününden) kendinizi nasıl kurtaracaksınız?"
+   },
+   {
+    "no": 18,
+    "arapca": "ٱلسَّمَآءُ مُنفَطِرُۢ بِهِۦۚ كَانَ وَعۡدُهُۥ مَفۡعُولًا",
+    "okunus": "essemâü münfeṭirum bih. kâne va`dühû mef`ûlâ.",
+    "meal": "O günün dehşetinden gök yarılır. Allah'ın sözü kesinlikle gerçekleşmiştir."
+   },
+   {
+    "no": 19,
+    "arapca": "إِنَّ هَٰذِهِۦ تَذۡكِرَةٞۖ فَمَن شَآءَ ٱتَّخَذَ إِلَىٰ رَبِّهِۦ سَبِيلًا",
+    "okunus": "inne hâẕihî teẕkirah. femen şâe-tteḫaẕe ilâ rabbihî sebîlâ.",
+    "meal": "İşte bu bir öğüttür. Artık dileyen Rabbine bir yol tutar."
+   },
+   {
+    "no": 20,
+    "arapca": "۞إِنَّ رَبَّكَ يَعۡلَمُ أَنَّكَ تَقُومُ أَدۡنَىٰ مِن ثُلُثَيِ ٱلَّيۡلِ وَنِصۡفَهُۥ وَثُلُثَهُۥ وَطَآئِفَةٞ مِّنَ ٱلَّذِينَ مَعَكَۚ وَٱللَّهُ يُقَدِّرُ ٱلَّيۡلَ وَٱلنَّهَارَۚ عَلِمَ أَن لَّن تُحۡصُوهُ فَتَابَ عَلَيۡكُمۡۖ فَٱقۡرَءُواْ مَا تَيَسَّرَ مِنَ ٱلۡقُرۡءَانِۚ عَلِمَ أَن سَيَكُونُ مِنكُم مَّرۡضَىٰ وَءَاخَرُونَ يَضۡرِبُونَ فِي ٱلۡأَرۡضِ يَبۡتَغُونَ مِن فَضۡلِ ٱللَّهِ وَءَاخَرُونَ يُقَٰتِلُونَ فِي سَبِيلِ ٱللَّهِۖ فَٱقۡرَءُواْ مَا تَيَسَّرَ مِنۡهُۚ وَأَقِيمُواْ ٱلصَّلَوٰةَ وَءَاتُواْ ٱلزَّكَوٰةَ وَأَقۡرِضُواْ ٱللَّهَ قَرۡضًا حَسَنٗاۚ وَمَا تُقَدِّمُواْ لِأَنفُسِكُم مِّنۡ خَيۡرٖ تَجِدُوهُ عِندَ ٱللَّهِ هُوَ خَيۡرٗا وَأَعۡظَمَ أَجۡرٗاۚ وَٱسۡتَغۡفِرُواْ ٱللَّهَۖ إِنَّ ٱللَّهَ غَفُورٞ رَّحِيمُۢ",
+    "okunus": "inne rabbeke ya`lemü enneke teḳûmü ednâ min ŝülüŝeyi-lleyli veniṣfehû veŝülüŝehû veṭâifetüm mine-lleẕîne me`ak. vellâhü yüḳaddiru-lleyle vennehâr. `alime el len tuḥṣûhü fetâbe `aleyküm faḳraû mâ teyessera mine-lḳur'ân. `alime en seyekûnü minküm merḍâ veâḫarûne yaḍribûne fi-l'arḍi yebtegûne min faḍli-llâhi veâḫarûne yüḳâtilûne fî sebîli-llâh. faḳraû mâ teyessera minhü veeḳîmu-ṣṣalâte veâtü-zzekâte veaḳriḍü-llâhe ḳarḍan ḥasenâ. vemâ tüḳaddimû lienfüsiküm min ḫayrin tecidûhü `inde-llâhi hüve ḫayrav vea`żame ecrâ. vestagfirü-llâh. inne-llâhe gafûrur raḥîm.",
+    "meal": "Rabbin, senin gecenin üçte ikisinden daha azında, yarısında ve üçte birinde kalktığını, seninle beraber bulunanlardan bir topluluğun da böyle yaptığını biliyor. Gece ve gündüzü Allah takdir eder. O, sizin onu sayamayacağınızı bildi de sizi affetti. Bundan böyle Kur'ân'dan size ne kolay gelirse okuyun. Allah, içinizden hastalar, yeryüzünde gezip Allah'ın lütfunu arayan başka kimseler ve Allah yolunda savaşan daha başka insanlar olacağını bilmiştir. Onun için Kur'ân'dan kolayınıza geldiği kadar okuyun, namazı kılın, zekatı verin ve Allah'a güzel bir borç verin (Hayırlı işlere mal sarfedin). Kendiniz için gönderdiğiniz her iyiliği, Allah katında daha hayırlı ve sevapça daha büyük olarak bulacaksınız. Allah'tan bağış dileyin. Kuşkusuz Allah bağışlayandır, merhamet edendir."
+   }
+  ]
+ },
+ {
+  "no": 74,
+  "ad": "Müddessir",
+  "anlam": "Bürünüp sarınan",
+  "yer": "Mekkî",
+  "ayetler": [
+   {
+    "no": 1,
+    "arapca": "يَـٰٓأَيُّهَا ٱلۡمُدَّثِّرُ",
+    "okunus": "yâ eyyühe-lmüddeŝŝir.",
+    "meal": "Ey örtüsüne bürünen (Peygamber)!"
+   },
+   {
+    "no": 2,
+    "arapca": "قُمۡ فَأَنذِرۡ",
+    "okunus": "ḳum feenẕir.",
+    "meal": "Kalk artık uyar."
+   },
+   {
+    "no": 3,
+    "arapca": "وَرَبَّكَ فَكَبِّرۡ",
+    "okunus": "verabbeke fekebbir.",
+    "meal": "Sadece Rabbini yücelt."
+   },
+   {
+    "no": 4,
+    "arapca": "وَثِيَابَكَ فَطَهِّرۡ",
+    "okunus": "veŝiyâbeke feṭahhir.",
+    "meal": "Elbiseni temizle."
+   },
+   {
+    "no": 5,
+    "arapca": "وَٱلرُّجۡزَ فَٱهۡجُرۡ",
+    "okunus": "verrucze fehcür.",
+    "meal": "Pislikten sakın."
+   },
+   {
+    "no": 6,
+    "arapca": "وَلَا تَمۡنُن تَسۡتَكۡثِرُ",
+    "okunus": "velâ temnün testekŝir.",
+    "meal": "Yaptığını çok görerek başa kakma."
+   },
+   {
+    "no": 7,
+    "arapca": "وَلِرَبِّكَ فَٱصۡبِرۡ",
+    "okunus": "velirabbike faṣbir.",
+    "meal": "Rabbin için sabret."
+   },
+   {
+    "no": 8,
+    "arapca": "فَإِذَا نُقِرَ فِي ٱلنَّاقُورِ",
+    "okunus": "feiẕâ nüḳira fi-nnâḳûr.",
+    "meal": "O sûra üflendiği zaman,"
+   },
+   {
+    "no": 9,
+    "arapca": "فَذَٰلِكَ يَوۡمَئِذٖ يَوۡمٌ عَسِيرٌ",
+    "okunus": "feẕâlike yevmeiẕiy yevmün `asîr.",
+    "meal": "İşte o gün pek zorlu bir gündür."
+   },
+   {
+    "no": 10,
+    "arapca": "عَلَى ٱلۡكَٰفِرِينَ غَيۡرُ يَسِيرٖ",
+    "okunus": "`ale-lkâfirîne gayru yesîr.",
+    "meal": "Kâfirler için hiç kolay değildir."
+   },
+   {
+    "no": 11,
+    "arapca": "ذَرۡنِي وَمَنۡ خَلَقۡتُ وَحِيدٗا",
+    "okunus": "ẕernî vemen ḫalaḳtü veḥîdâ.",
+    "meal": "Tek olarak yarattığım o kimseyi bana bırak."
+   },
+   {
+    "no": 12,
+    "arapca": "وَجَعَلۡتُ لَهُۥ مَالٗا مَّمۡدُودٗا",
+    "okunus": "vece`altü lehû mâlem memdûdâ.",
+    "meal": "Hem ona bol servet verdim."
+   },
+   {
+    "no": 13,
+    "arapca": "وَبَنِينَ شُهُودٗا",
+    "okunus": "vebenîne şühûdâ.",
+    "meal": "Hem göz önünde oğullar verdim."
+   },
+   {
+    "no": 14,
+    "arapca": "وَمَهَّدتُّ لَهُۥ تَمۡهِيدٗا",
+    "okunus": "vemehhettü lehû temhîdâ.",
+    "meal": "Hem ona büyük imkânlar sağladım."
+   },
+   {
+    "no": 15,
+    "arapca": "ثُمَّ يَطۡمَعُ أَنۡ أَزِيدَ",
+    "okunus": "ŝümme yaṭme`u en ezîd.",
+    "meal": "Sonra da şiddetle arzu eder ki daha da artırayım."
+   },
+   {
+    "no": 16,
+    "arapca": "كَلَّآۖ إِنَّهُۥ كَانَ لِأٓيَٰتِنَا عَنِيدٗا",
+    "okunus": "kellâ. innehû kâne liâyâtinâ `anîdâ.",
+    "meal": "Hayır, çünkü o bizim âyetlerimize karşı bir inatçı kesildi."
+   },
+   {
+    "no": 17,
+    "arapca": "سَأُرۡهِقُهُۥ صَعُودًا",
+    "okunus": "seürhiḳuhû ṣa`ûdâ.",
+    "meal": "Ben onu dimdik bir yokuşa sardıracağım."
+   },
+   {
+    "no": 18,
+    "arapca": "إِنَّهُۥ فَكَّرَ وَقَدَّرَ",
+    "okunus": "innehû fekkera veḳaddera.",
+    "meal": "Çünkü o bir düşündü, ölçtü, biçti."
+   },
+   {
+    "no": 19,
+    "arapca": "فَقُتِلَ كَيۡفَ قَدَّرَ",
+    "okunus": "feḳutile keyfe ḳaddera.",
+    "meal": "Kahrolası nasıl da ölçtü, biçti."
+   },
+   {
+    "no": 20,
+    "arapca": "ثُمَّ قُتِلَ كَيۡفَ قَدَّرَ",
+    "okunus": "ŝümme ḳutile keyfe ḳaddera.",
+    "meal": "Yine kahrolası, nasıl ölçtü biçti."
+   },
+   {
+    "no": 21,
+    "arapca": "ثُمَّ نَظَرَ",
+    "okunus": "ŝümme neżara.",
+    "meal": "Sonra baktı."
+   },
+   {
+    "no": 22,
+    "arapca": "ثُمَّ عَبَسَ وَبَسَرَ",
+    "okunus": "ŝümme `abese vebesera.",
+    "meal": "Sonra kaşını çattı, surat astı."
+   },
+   {
+    "no": 23,
+    "arapca": "ثُمَّ أَدۡبَرَ وَٱسۡتَكۡبَرَ",
+    "okunus": "ŝümme edbera vestekbera.",
+    "meal": "Sonra arkasını döndü ve büyüklük tasladı."
+   },
+   {
+    "no": 24,
+    "arapca": "فَقَالَ إِنۡ هَٰذَآ إِلَّا سِحۡرٞ يُؤۡثَرُ",
+    "okunus": "feḳâle in hâẕâ illâ siḥruy yü'ŝer.",
+    "meal": "\"Bu, dedi, başka değil öğretilegelen bir sihirdir.\""
+   },
+   {
+    "no": 25,
+    "arapca": "إِنۡ هَٰذَآ إِلَّا قَوۡلُ ٱلۡبَشَرِ",
+    "okunus": "in hâẕâ illâ ḳavlü-lbeşer.",
+    "meal": "\"Bu, sadece bir insan sözüdür.\""
+   },
+   {
+    "no": 26,
+    "arapca": "سَأُصۡلِيهِ سَقَرَ",
+    "okunus": "seuṣlîhi seḳara.",
+    "meal": "Ben onu Sekar'a (cehenneme) sokacağım."
+   },
+   {
+    "no": 27,
+    "arapca": "وَمَآ أَدۡرَىٰكَ مَا سَقَرُ",
+    "okunus": "vemâ edrâke mâ seḳar.",
+    "meal": "Bilir misin sen, nedir o sekar?"
+   },
+   {
+    "no": 28,
+    "arapca": "لَا تُبۡقِي وَلَا تَذَرُ",
+    "okunus": "lâ tübḳî velâ teẕer.",
+    "meal": "Ne geriye bir şey kor, ne bırakır."
+   },
+   {
+    "no": 29,
+    "arapca": "لَوَّاحَةٞ لِّلۡبَشَرِ",
+    "okunus": "levvâḥatül lilbeşer.",
+    "meal": "Durmadan derileri kavurur."
+   },
+   {
+    "no": 30,
+    "arapca": "عَلَيۡهَا تِسۡعَةَ عَشَرَ",
+    "okunus": "`aleyhâ tis`ate `aşer.",
+    "meal": "Üzerinde ondokuz (melek) vardır."
+   },
+   {
+    "no": 31,
+    "arapca": "وَمَا جَعَلۡنَآ أَصۡحَٰبَ ٱلنَّارِ إِلَّا مَلَـٰٓئِكَةٗۖ وَمَا جَعَلۡنَا عِدَّتَهُمۡ إِلَّا فِتۡنَةٗ لِّلَّذِينَ كَفَرُواْ لِيَسۡتَيۡقِنَ ٱلَّذِينَ أُوتُواْ ٱلۡكِتَٰبَ وَيَزۡدَادَ ٱلَّذِينَ ءَامَنُوٓاْ إِيمَٰنٗا وَلَا يَرۡتَابَ ٱلَّذِينَ أُوتُواْ ٱلۡكِتَٰبَ وَٱلۡمُؤۡمِنُونَ وَلِيَقُولَ ٱلَّذِينَ فِي قُلُوبِهِم مَّرَضٞ وَٱلۡكَٰفِرُونَ مَاذَآ أَرَادَ ٱللَّهُ بِهَٰذَا مَثَلٗاۚ كَذَٰلِكَ يُضِلُّ ٱللَّهُ مَن يَشَآءُ وَيَهۡدِي مَن يَشَآءُۚ وَمَا يَعۡلَمُ جُنُودَ رَبِّكَ إِلَّا هُوَۚ وَمَا هِيَ إِلَّا ذِكۡرَىٰ لِلۡبَشَرِ",
+    "okunus": "vemâ ce`alnâ aṣḥâbe-nnâri illâ melâikeh. vemâ ce`alnâ `iddetehüm illâ fitnetel lilleẕîne keferû liyesteyḳine-lleẕîne ûtü-lkitâbe veyezdâde-lleẕîne âmenû îmânev velâ yertâbe-lleẕîne ûtü-lkitâbe velmü'minûne veliyeḳûle-lleẕîne fî ḳulûbihim meraḍuv velkâfirûne mâẕâ erâde-llâhü bihâẕâ meŝelâ. keẕâlike yüḍillü-llâhü mey yeşâü veyehdî mey yeşâ'. vemâ ya`lemü cünûde rabbike illâ hû. vemâ hiye illâ ẕikrâ lilbeşer.",
+    "meal": "Biz o ateşin muhafızlarını hep melekler yaptık. Bunların sayılarını da ancak kâfirler için bir imtihan kıldık ki, kendilerine kitap verilenler kesin bilgi edinsinler, iman edenlerin de imanı artsın. Kendilerine kitap verilenler ve müminler şüpheye düşmesinler. Kalplerinde hastalık bulunanlarla kâfirler de: \"Allah bu misalle ne demek istedi?\" desinler. İşte böyle, Allah dilediğini şaşırtır, dilediğini de yola getirir. Rabbinin ordularını ancak Rabbin bilir. Bu, insanlar için uyarıdan başka bir şey değildir."
+   },
+   {
+    "no": 32,
+    "arapca": "كَلَّا وَٱلۡقَمَرِ",
+    "okunus": "kellâ velḳamer.",
+    "meal": "Hayır, andolsun aya,"
+   },
+   {
+    "no": 33,
+    "arapca": "وَٱلَّيۡلِ إِذۡ أَدۡبَرَ",
+    "okunus": "velleyli iẕ edbera.",
+    "meal": "Döndüğü an o geceye,"
+   },
+   {
+    "no": 34,
+    "arapca": "وَٱلصُّبۡحِ إِذَآ أَسۡفَرَ",
+    "okunus": "veṣṣubḥi iẕâ esfera.",
+    "meal": "Ve açtığı sıra o sabaha."
+   },
+   {
+    "no": 35,
+    "arapca": "إِنَّهَا لَإِحۡدَى ٱلۡكُبَرِ",
+    "okunus": "innehâ leiḥde-lküber.",
+    "meal": "Kuşkusuz o Sekar, büyük belalardan biridir."
+   },
+   {
+    "no": 36,
+    "arapca": "نَذِيرٗا لِّلۡبَشَرِ",
+    "okunus": "neẕîral lilbeşer.",
+    "meal": "Uyarmak için insanları.."
+   },
+   {
+    "no": 37,
+    "arapca": "لِمَن شَآءَ مِنكُمۡ أَن يَتَقَدَّمَ أَوۡ يَتَأَخَّرَ",
+    "okunus": "limen şâe minküm ey yeteḳaddeme ev yeteeḫḫar.",
+    "meal": "İçinizden ileri gitmek veya geri kalmak isteyen kimseleri.."
+   },
+   {
+    "no": 38,
+    "arapca": "كُلُّ نَفۡسِۭ بِمَا كَسَبَتۡ رَهِينَةٌ",
+    "okunus": "küllü nefsim bimâ kesebet rahîneh.",
+    "meal": "Her nefis kendi kazancına bağlıdır."
+   },
+   {
+    "no": 39,
+    "arapca": "إِلَّآ أَصۡحَٰبَ ٱلۡيَمِينِ",
+    "okunus": "illâ aṣḥâbe-lyemîn.",
+    "meal": "Ancak amel defterleri sağından verilenler hariç."
+   },
+   {
+    "no": 40,
+    "arapca": "فِي جَنَّـٰتٖ يَتَسَآءَلُونَ",
+    "okunus": "fî cennâtin. yetesâelûn.",
+    "meal": "Onlar cennettedirler, sorup dururlar."
+   },
+   {
+    "no": 41,
+    "arapca": "عَنِ ٱلۡمُجۡرِمِينَ",
+    "okunus": "`ani-lmücrimîn.",
+    "meal": "Suçluların durumunu."
+   },
+   {
+    "no": 42,
+    "arapca": "مَا سَلَكَكُمۡ فِي سَقَرَ",
+    "okunus": "mâ selekeküm fî seḳara.",
+    "meal": "\"Nedir sizi Sekar'a sokan?\" diye."
+   },
+   {
+    "no": 43,
+    "arapca": "قَالُواْ لَمۡ نَكُ مِنَ ٱلۡمُصَلِّينَ",
+    "okunus": "ḳâlû lem nekü mine-lmüṣallîn.",
+    "meal": "Suçlular der ki: \"Biz namaz kılanlardan değildik.\""
+   },
+   {
+    "no": 44,
+    "arapca": "وَلَمۡ نَكُ نُطۡعِمُ ٱلۡمِسۡكِينَ",
+    "okunus": "velem nekü nuṭ`imü-lmiskîn.",
+    "meal": "\"Yoksula da yedirmezdik.\""
+   },
+   {
+    "no": 45,
+    "arapca": "وَكُنَّا نَخُوضُ مَعَ ٱلۡخَآئِضِينَ",
+    "okunus": "vekünnâ neḫûḍu me`a-lḫâiḍîn.",
+    "meal": "\"Boş şeylere dalanlarla dalar giderdik.\""
+   },
+   {
+    "no": 46,
+    "arapca": "وَكُنَّا نُكَذِّبُ بِيَوۡمِ ٱلدِّينِ",
+    "okunus": "vekünnâ nükeẕẕibü biyevmi-ddîn.",
+    "meal": "\"Ceza gününü yalanlardık.\""
+   },
+   {
+    "no": 47,
+    "arapca": "حَتَّىٰٓ أَتَىٰنَا ٱلۡيَقِينُ",
+    "okunus": "ḥattâ etâne-lyeḳîn.",
+    "meal": "\"Nihayet bize ölüm gelip çattı.\""
+   },
+   {
+    "no": 48,
+    "arapca": "فَمَا تَنفَعُهُمۡ شَفَٰعَةُ ٱلشَّـٰفِعِينَ",
+    "okunus": "femâ tenfe`uhüm şefâ`atü-şşâfi`în.",
+    "meal": "Artık onlara şefaatçilerin şefaatı fayda vermez."
+   },
+   {
+    "no": 49,
+    "arapca": "فَمَا لَهُمۡ عَنِ ٱلتَّذۡكِرَةِ مُعۡرِضِينَ",
+    "okunus": "femâ lehüm `ani-tteẕkirati mü`riḍîn.",
+    "meal": "Şimdi o Kur'ân'dan yüz çevirirlerken ne mazeretleri var?"
+   },
+   {
+    "no": 50,
+    "arapca": "كَأَنَّهُمۡ حُمُرٞ مُّسۡتَنفِرَةٞ",
+    "okunus": "keennehüm ḥumürum müstenfirah.",
+    "meal": "Sanki onlar ürkmüş yaban eşekleri."
+   },
+   {
+    "no": 51,
+    "arapca": "فَرَّتۡ مِن قَسۡوَرَةِۭ",
+    "okunus": "ferrat min ḳasverah.",
+    "meal": "Arslandan kaçmaktalar."
+   },
+   {
+    "no": 52,
+    "arapca": "بَلۡ يُرِيدُ كُلُّ ٱمۡرِيٕٖ مِّنۡهُمۡ أَن يُؤۡتَىٰ صُحُفٗا مُّنَشَّرَةٗ",
+    "okunus": "bel yürîdü küllü-mriim minhüm ey yü'tâ ṣuḥufem müneşşerah.",
+    "meal": "Hayır, onlardan her kişi kendisine açılmış sayfalar verilmesini istiyor."
+   },
+   {
+    "no": 53,
+    "arapca": "كَلَّاۖ بَل لَّا يَخَافُونَ ٱلۡأٓخِرَةَ",
+    "okunus": "kellâ. bel lâ yeḫâfûne-l'âḫirah.",
+    "meal": "Yok, yok onlar ahiretten korkmuyorlar."
+   },
+   {
+    "no": 54,
+    "arapca": "كَلَّآ إِنَّهُۥ تَذۡكِرَةٞ",
+    "okunus": "kellâ innehû teẕkirah.",
+    "meal": "Hayır, hayır, O kur'ân kuşkusuz bir öğüttür."
+   },
+   {
+    "no": 55,
+    "arapca": "فَمَن شَآءَ ذَكَرَهُۥ",
+    "okunus": "femen şâe ẕekerah.",
+    "meal": "Dileyen onu düşünür."
+   },
+   {
+    "no": 56,
+    "arapca": "وَمَا يَذۡكُرُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُۚ هُوَ أَهۡلُ ٱلتَّقۡوَىٰ وَأَهۡلُ ٱلۡمَغۡفِرَةِ",
+    "okunus": "vemâ yeẕkürûne illâ ey yeşâe-llâh. hüve ehlü-ttaḳvâ veehlü-lmagfirah.",
+    "meal": "Bununla beraber Allah dilemedikçe onlar öğüt alamazlar. Koruyacak da O'dur, bağışlayacak da."
+   }
+  ]
+ },
+ {
+  "no": 75,
+  "ad": "Kıyame",
+  "anlam": "Kıyamet",
+  "yer": "Mekkî",
+  "ayetler": [
+   {
+    "no": 1,
+    "arapca": "لَآ أُقۡسِمُ بِيَوۡمِ ٱلۡقِيَٰمَةِ",
+    "okunus": "lâ uḳsimü biyevmi-lḳiyâmeh.",
+    "meal": "Hayır, yemin ederim o kıyamet gününe."
+   },
+   {
+    "no": 2,
+    "arapca": "وَلَآ أُقۡسِمُ بِٱلنَّفۡسِ ٱللَّوَّامَةِ",
+    "okunus": "velâ uḳsimü binnefsi-llevvâmeh.",
+    "meal": "Yine hayır, yemin ederim o sürekli kendini kınayan nefse."
+   },
+   {
+    "no": 3,
+    "arapca": "أَيَحۡسَبُ ٱلۡإِنسَٰنُ أَلَّن نَّجۡمَعَ عِظَامَهُۥ",
+    "okunus": "eyaḥsebü-l'insânü ellen necme`a `iżâmeh.",
+    "meal": "İnsan, kendisinin kemiklerini bir araya toplayamayacağımızı mı sanıyor?"
+   },
+   {
+    "no": 4,
+    "arapca": "بَلَىٰ قَٰدِرِينَ عَلَىٰٓ أَن نُّسَوِّيَ بَنَانَهُۥ",
+    "okunus": "belâ ḳâdirîne `alâ en nüsevviye benâneh.",
+    "meal": "Evet, bizim onun parmak uçlarını bile aynen eski haline getirmeye gücümüz yeter."
+   },
+   {
+    "no": 5,
+    "arapca": "بَلۡ يُرِيدُ ٱلۡإِنسَٰنُ لِيَفۡجُرَ أَمَامَهُۥ",
+    "okunus": "bel yürîdü-l'insânü liyefcüra emâmeh.",
+    "meal": "Fakat insan günahı devam ettirmek ister."
+   },
+   {
+    "no": 6,
+    "arapca": "يَسۡـَٔلُ أَيَّانَ يَوۡمُ ٱلۡقِيَٰمَةِ",
+    "okunus": "yes'elü eyyâne yevmü-lḳiyâmeh.",
+    "meal": "O kıyamet günü ne zaman? diye sorar."
+   },
+   {
+    "no": 7,
+    "arapca": "فَإِذَا بَرِقَ ٱلۡبَصَرُ",
+    "okunus": "feiẕâ beriḳa-lbeṣar.",
+    "meal": "Ne zaman ki o göz şimşek çakar,"
+   },
+   {
+    "no": 8,
+    "arapca": "وَخَسَفَ ٱلۡقَمَرُ",
+    "okunus": "veḫasefe-lḳamer.",
+    "meal": "Ay tutulur,"
+   },
+   {
+    "no": 9,
+    "arapca": "وَجُمِعَ ٱلشَّمۡسُ وَٱلۡقَمَرُ",
+    "okunus": "vecümi`a-şşemsü velḳamer.",
+    "meal": "Güneş ve ay toplanır,"
+   },
+   {
+    "no": 10,
+    "arapca": "يَقُولُ ٱلۡإِنسَٰنُ يَوۡمَئِذٍ أَيۡنَ ٱلۡمَفَرُّ",
+    "okunus": "yeḳûlü-l'insânü yevmeiẕin eyne-lmeferr.",
+    "meal": "İşte o gün insan, \"kaçacak yer neresi?\" der."
+   },
+   {
+    "no": 11,
+    "arapca": "كَلَّا لَا وَزَرَ",
+    "okunus": "kellâ lâ vezer.",
+    "meal": "Hayır, hayır, yok bir siper."
+   },
+   {
+    "no": 12,
+    "arapca": "إِلَىٰ رَبِّكَ يَوۡمَئِذٍ ٱلۡمُسۡتَقَرُّ",
+    "okunus": "ilâ rabbike yevmeiẕin-lmüsteḳarr.",
+    "meal": "O gün varılıp durulacak yer, ancak Rabbinin huzurudur."
+   },
+   {
+    "no": 13,
+    "arapca": "يُنَبَّؤُاْ ٱلۡإِنسَٰنُ يَوۡمَئِذِۭ بِمَا قَدَّمَ وَأَخَّرَ",
+    "okunus": "yünebbeü-l'insânü yevmeiẕim bimâ ḳaddeme veeḫḫar.",
+    "meal": "O gün insana, yapıp öne sürdüğü ve geri bıraktığı ne varsa bildirilir."
+   },
+   {
+    "no": 14,
+    "arapca": "بَلِ ٱلۡإِنسَٰنُ عَلَىٰ نَفۡسِهِۦ بَصِيرَةٞ",
+    "okunus": "beli-l'insânü `alâ nefsihî beṣîrah.",
+    "meal": "Doğrusu insan kendi nefsini görür,"
+   },
+   {
+    "no": 15,
+    "arapca": "وَلَوۡ أَلۡقَىٰ مَعَاذِيرَهُۥ",
+    "okunus": "velev elḳâ me`âẕîrah.",
+    "meal": "Bir takım özürler ortaya atsa da."
+   },
+   {
+    "no": 16,
+    "arapca": "لَا تُحَرِّكۡ بِهِۦ لِسَانَكَ لِتَعۡجَلَ بِهِۦٓ",
+    "okunus": "lâ tüḥarrik bihî lisâneke lita`cele bih.",
+    "meal": "Onu hemen okumak için dilini depretme."
+   },
+   {
+    "no": 17,
+    "arapca": "إِنَّ عَلَيۡنَا جَمۡعَهُۥ وَقُرۡءَانَهُۥ",
+    "okunus": "inne `aleynâ cem`ahû veḳur'âneh.",
+    "meal": "Kuşkusuz onu toplamak ve okumak bize aittir."
+   },
+   {
+    "no": 18,
+    "arapca": "فَإِذَا قَرَأۡنَٰهُ فَٱتَّبِعۡ قُرۡءَانَهُۥ",
+    "okunus": "feiẕâ ḳara'nâhü fettebi` ḳur'âneh.",
+    "meal": "O halde biz onu okuduğumuz zaman sen onun okunuşunu takip et."
+   },
+   {
+    "no": 19,
+    "arapca": "ثُمَّ إِنَّ عَلَيۡنَا بَيَانَهُۥ",
+    "okunus": "ŝümme inne `aleynâ beyâneh.",
+    "meal": "Sonra onu açıklamak da bize aittir."
+   },
+   {
+    "no": 20,
+    "arapca": "كَلَّا بَلۡ تُحِبُّونَ ٱلۡعَاجِلَةَ",
+    "okunus": "kellâ bel tüḥibbûne-l`âcileh.",
+    "meal": "Hayır, siz peşin olanı (dünyayı) seviyorsunuz da"
+   },
+   {
+    "no": 21,
+    "arapca": "وَتَذَرُونَ ٱلۡأٓخِرَةَ",
+    "okunus": "veteẕerûne-l'âḫirah.",
+    "meal": "Ahireti bırakıyorsunuz."
+   },
+   {
+    "no": 22,
+    "arapca": "وُجُوهٞ يَوۡمَئِذٖ نَّاضِرَةٌ",
+    "okunus": "vucûhüy yevmeiẕin nâḍirah.",
+    "meal": "Yüzler var ki o gün ışıl ışıl parlar."
+   },
+   {
+    "no": 23,
+    "arapca": "إِلَىٰ رَبِّهَا نَاظِرَةٞ",
+    "okunus": "ilâ rabbihâ nâżirah.",
+    "meal": "Rabbine bakar."
+   },
+   {
+    "no": 24,
+    "arapca": "وَوُجُوهٞ يَوۡمَئِذِۭ بَاسِرَةٞ",
+    "okunus": "vevucûhüy yevmeiẕim bâsirah.",
+    "meal": "Yüzler de var ki o gün asıktır."
+   },
+   {
+    "no": 25,
+    "arapca": "تَظُنُّ أَن يُفۡعَلَ بِهَا فَاقِرَةٞ",
+    "okunus": "teżunnü ey yüf`ale bihâ fâḳirah.",
+    "meal": "Anlar ki kendisine belkıran (bel kemiklerini kıran belalı bir iş) yapılır."
+   },
+   {
+    "no": 26,
+    "arapca": "كَلَّآ إِذَا بَلَغَتِ ٱلتَّرَاقِيَ",
+    "okunus": "kellâ iẕâ belegati-tterâḳiy.",
+    "meal": "Hayır hayır, ne zaman ki can köprücük kemiklerine dayanır,"
+   },
+   {
+    "no": 27,
+    "arapca": "وَقِيلَ مَنۡۜ رَاقٖ",
+    "okunus": "veḳîle men râḳ.",
+    "meal": "\"Tedavi edebilecek kimdir?\" denilir."
+   },
+   {
+    "no": 28,
+    "arapca": "وَظَنَّ أَنَّهُ ٱلۡفِرَاقُ",
+    "okunus": "veżanne ennehü-lfirâḳ.",
+    "meal": "Can çekişen bunun o ayrılık anı olduğunu anlar."
+   },
+   {
+    "no": 29,
+    "arapca": "وَٱلۡتَفَّتِ ٱلسَّاقُ بِٱلسَّاقِ",
+    "okunus": "velteffeti-ssâḳu bissâḳ.",
+    "meal": "Bacak bacağa dolaşır.."
+   },
+   {
+    "no": 30,
+    "arapca": "إِلَىٰ رَبِّكَ يَوۡمَئِذٍ ٱلۡمَسَاقُ",
+    "okunus": "ilâ rabbike yevmeiẕin-lmesâḳ.",
+    "meal": "İşte o gün sevk, ancak Rabbinedir."
+   },
+   {
+    "no": 31,
+    "arapca": "فَلَا صَدَّقَ وَلَا صَلَّىٰ",
+    "okunus": "felâ ṣaddeḳa velâ ṣallâ.",
+    "meal": "Fakat o, ne sadaka verdi, ne namaz kıldı."
+   },
+   {
+    "no": 32,
+    "arapca": "وَلَٰكِن كَذَّبَ وَتَوَلَّىٰ",
+    "okunus": "velâkin keẕẕebe vetevellâ.",
+    "meal": "Fakat yalanladı ve döndü."
+   },
+   {
+    "no": 33,
+    "arapca": "ثُمَّ ذَهَبَ إِلَىٰٓ أَهۡلِهِۦ يَتَمَطَّىٰٓ",
+    "okunus": "ŝümme ẕehebe ilâ ehlihî yetemeṭṭâ.",
+    "meal": "Sonra da çalım sata sata ailesine gitti."
+   },
+   {
+    "no": 34,
+    "arapca": "أَوۡلَىٰ لَكَ فَأَوۡلَىٰ",
+    "okunus": "evlâ leke feevlâ.",
+    "meal": "Gerektir o bela sana, gerek."
+   },
+   {
+    "no": 35,
+    "arapca": "ثُمَّ أَوۡلَىٰ لَكَ فَأَوۡلَىٰٓ",
+    "okunus": "ŝümme evlâ leke feevlâ.",
+    "meal": "Evet, gerektir o bela sana gerek."
+   },
+   {
+    "no": 36,
+    "arapca": "أَيَحۡسَبُ ٱلۡإِنسَٰنُ أَن يُتۡرَكَ سُدًى",
+    "okunus": "eyaḥsebü-l'insânü ey yütrake südâ.",
+    "meal": "İnsan başıboş bırakılacağını mı sanır?"
+   },
+   {
+    "no": 37,
+    "arapca": "أَلَمۡ يَكُ نُطۡفَةٗ مِّن مَّنِيّٖ يُمۡنَىٰ",
+    "okunus": "elem yekü nuṭfetem mim meniyyiy yümnâ.",
+    "meal": "O, dökülen erlik suyundan bir damla (sperm) değil miydi?"
+   },
+   {
+    "no": 38,
+    "arapca": "ثُمَّ كَانَ عَلَقَةٗ فَخَلَقَ فَسَوَّىٰ",
+    "okunus": "ŝümme kâne `aleḳaten feḫaleḳa fesevvâ.",
+    "meal": "Sonra bir aleka (embriyon) oldu da Rabbi onu biçime koydu, sonra şekil verdi."
+   },
+   {
+    "no": 39,
+    "arapca": "فَجَعَلَ مِنۡهُ ٱلزَّوۡجَيۡنِ ٱلذَّكَرَ وَٱلۡأُنثَىٰٓ",
+    "okunus": "fece`ale minhü-zzevceyni-ẕẕekera vel'ünŝâ.",
+    "meal": "Ondan da iki cinsi; erkek ve dişiyi var etti."
+   },
+   {
+    "no": 40,
+    "arapca": "أَلَيۡسَ ذَٰلِكَ بِقَٰدِرٍ عَلَىٰٓ أَن يُحۡـِۧيَ ٱلۡمَوۡتَىٰ",
+    "okunus": "eleyse ẕâlike biḳâdirin `alâ ey yuḥyiye-lmevtâ.",
+    "meal": "Peki, bunu yapanın ölüleri diriltmeye gücü yetmez mi?"
+   }
+  ]
+ },
+ {
+  "no": 76,
+  "ad": "İnsan",
+  "anlam": "İnsan",
+  "yer": "Medenî",
+  "ayetler": [
+   {
+    "no": 1,
+    "arapca": "هَلۡ أَتَىٰ عَلَى ٱلۡإِنسَٰنِ حِينٞ مِّنَ ٱلدَّهۡرِ لَمۡ يَكُن شَيۡـٔٗا مَّذۡكُورًا",
+    "okunus": "hel etâ `ale-l'insâni ḥînüm mine-ddehri lem yekün şey'em meẕkûrâ.",
+    "meal": "Gerçekten insan üzerine dehirden (zamandan) öyle bir müddet geldi ki o zaman o, anılmaya değer bir şey değildi."
+   },
+   {
+    "no": 2,
+    "arapca": "إِنَّا خَلَقۡنَا ٱلۡإِنسَٰنَ مِن نُّطۡفَةٍ أَمۡشَاجٖ نَّبۡتَلِيهِ فَجَعَلۡنَٰهُ سَمِيعَۢا بَصِيرًا",
+    "okunus": "innâ ḫalaḳne-l'insâne min nuṭfetin emşâc. nebtelîhi fece`alnâhü semî`am beṣîrâ.",
+    "meal": "Doğrusu biz insanı, imtihan etmek için karışık bir nutfeden (erkek ve kadın sularından) yarattık da onu işitici, görücü yaptık."
+   },
+   {
+    "no": 3,
+    "arapca": "إِنَّا هَدَيۡنَٰهُ ٱلسَّبِيلَ إِمَّا شَاكِرٗا وَإِمَّا كَفُورًا",
+    "okunus": "innâ hedeynâhü-ssebîle immâ şâkirav veimmâ kefûrâ.",
+    "meal": "Kuşkusuz biz ona yolu gösterdik; ister şükredici olsun, ister nankör."
+   },
+   {
+    "no": 4,
+    "arapca": "إِنَّآ أَعۡتَدۡنَا لِلۡكَٰفِرِينَ سَلَٰسِلَاْ وَأَغۡلَٰلٗا وَسَعِيرًا",
+    "okunus": "innâ a`tednâ lilkâfirîne selâsile veaglâlev vese`îrâ.",
+    "meal": "Çünkü biz, kâfirler için zincirler, demir halkalar ve alevli bir ateş hazırlamışızdır."
+   },
+   {
+    "no": 5,
+    "arapca": "إِنَّ ٱلۡأَبۡرَارَ يَشۡرَبُونَ مِن كَأۡسٖ كَانَ مِزَاجُهَا كَافُورًا",
+    "okunus": "inne-l'ebrâra yeşrabûne min ke'sin kâne mizâcühâ kâfûrâ.",
+    "meal": "Kuşkusuz iyiler de karışımı kâfûr olan dolgun bir kadehten içerler."
+   },
+   {
+    "no": 6,
+    "arapca": "عَيۡنٗا يَشۡرَبُ بِهَا عِبَادُ ٱللَّهِ يُفَجِّرُونَهَا تَفۡجِيرٗا",
+    "okunus": "`ayney yeşrabü bihâ `ibâdü-llâhi yüfeccirûnehâ tefcîrâ.",
+    "meal": "Bir kaynak ki ondan Allah'ın kulları içerler, güzel yollar açarak akıtırlar onu."
+   },
+   {
+    "no": 7,
+    "arapca": "يُوفُونَ بِٱلنَّذۡرِ وَيَخَافُونَ يَوۡمٗا كَانَ شَرُّهُۥ مُسۡتَطِيرٗا",
+    "okunus": "yûfûne binneẕri veyeḫâfûne yevmen kâne şerruhû müsteṭîrâ.",
+    "meal": "O kullar adaklarını yerine getirirler ve fenalığı salgın (olan) bir günden korkarlar."
+   },
+   {
+    "no": 8,
+    "arapca": "وَيُطۡعِمُونَ ٱلطَّعَامَ عَلَىٰ حُبِّهِۦ مِسۡكِينٗا وَيَتِيمٗا وَأَسِيرًا",
+    "okunus": "veyuṭ`imûne-ṭṭa`âme `alâ ḥubbihî miskînev veyetîmev veesîrâ.",
+    "meal": "Düşküne, yetime ve esire seve seve yemek yedirirler."
+   },
+   {
+    "no": 9,
+    "arapca": "إِنَّمَا نُطۡعِمُكُمۡ لِوَجۡهِ ٱللَّهِ لَا نُرِيدُ مِنكُمۡ جَزَآءٗ وَلَا شُكُورًا",
+    "okunus": "innemâ nuṭ`imüküm livechi-llâhi lâ nürîdü minküm cezâev velâ şükûrâ.",
+    "meal": "\"Size sırf Allah rızası için yemek yediriyoruz. Sizden ne bir karşılık, ne de bir teşekkür bekliyoruz.\""
+   },
+   {
+    "no": 10,
+    "arapca": "إِنَّا نَخَافُ مِن رَّبِّنَا يَوۡمًا عَبُوسٗا قَمۡطَرِيرٗا",
+    "okunus": "innâ neḫâfü mir rabbinâ yevmen `abûsen ḳamṭarîrâ.",
+    "meal": "\"Biz sert ve belalı bir günde Rabbimizden korkarız.\" derler."
+   },
+   {
+    "no": 11,
+    "arapca": "فَوَقَىٰهُمُ ٱللَّهُ شَرَّ ذَٰلِكَ ٱلۡيَوۡمِ وَلَقَّىٰهُمۡ نَضۡرَةٗ وَسُرُورٗا",
+    "okunus": "feveḳâhümü-llâhü şerra ẕâlike-lyevmi veleḳḳâhüm naḍratev vesürûrâ.",
+    "meal": "Allah da onları o günün fenalığından korur, yüzlerine parlaklık, gönüllerine sevinç verir."
+   },
+   {
+    "no": 12,
+    "arapca": "وَجَزَىٰهُم بِمَا صَبَرُواْ جَنَّةٗ وَحَرِيرٗا",
+    "okunus": "vecezâhüm bimâ ṣaberû cennetev veḥarîrâ.",
+    "meal": "Sabırlarına karşılık onlara bir cennet ve ipekten elbiseler verir."
+   },
+   {
+    "no": 13,
+    "arapca": "مُّتَّكِـِٔينَ فِيهَا عَلَى ٱلۡأَرَآئِكِۖ لَا يَرَوۡنَ فِيهَا شَمۡسٗا وَلَا زَمۡهَرِيرٗا",
+    "okunus": "müttekiîne fîhâ `ale-l'erâik. lâ yeravne fîhâ şemsev velâ zemherîrâ.",
+    "meal": "Orada donatılmış koltuklar üzerine dayanmışlardır: Orada ne yakıcı güneş görürler, ne de şiddetli soğuk."
+   },
+   {
+    "no": 14,
+    "arapca": "وَدَانِيَةً عَلَيۡهِمۡ ظِلَٰلُهَا وَذُلِّلَتۡ قُطُوفُهَا تَذۡلِيلٗا",
+    "okunus": "vedâniyeten `aleyhim żilâlühâ veẕüllilet ḳuṭûfühâ teẕlîlâ.",
+    "meal": "Üzerlerine cennet gölgeleri sarkmış, meyveleri bol bol önlerine konmuştur."
+   },
+   {
+    "no": 15,
+    "arapca": "وَيُطَافُ عَلَيۡهِم بِـَٔانِيَةٖ مِّن فِضَّةٖ وَأَكۡوَابٖ كَانَتۡ قَوَارِيرَا۠",
+    "okunus": "veyüṭâfü `aleyhim biâniyetim min fiḍḍativ veekvâbin kânet ḳavârîrâ.",
+    "meal": "Yanlarında gümüşten kaplar, billur kupalar dolaştırılır."
+   },
+   {
+    "no": 16,
+    "arapca": "قَوَارِيرَاْ مِن فِضَّةٖ قَدَّرُوهَا تَقۡدِيرٗا",
+    "okunus": "ḳavârîrae min fiḍḍatin ḳadderûhâ taḳdîrâ.",
+    "meal": "Gümüşten öyle kadehler ki onları türlü türlü biçimlere koymuşlardır."
+   },
+   {
+    "no": 17,
+    "arapca": "وَيُسۡقَوۡنَ فِيهَا كَأۡسٗا كَانَ مِزَاجُهَا زَنجَبِيلًا",
+    "okunus": "veyüsḳavne fîhâ ke'sen kâne mizâcühâ zencebîlâ.",
+    "meal": "Onlara orada bir dolu kadeh sunulur ki, karışımı zencefildir."
+   },
+   {
+    "no": 18,
+    "arapca": "عَيۡنٗا فِيهَا تُسَمَّىٰ سَلۡسَبِيلٗا",
+    "okunus": "`aynen fîhâ tüsemmâ selsebîlâ.",
+    "meal": "Bu orada bir pınardır ki, adına \"selsebil\" derler."
+   },
+   {
+    "no": 19,
+    "arapca": "۞وَيَطُوفُ عَلَيۡهِمۡ وِلۡدَٰنٞ مُّخَلَّدُونَ إِذَا رَأَيۡتَهُمۡ حَسِبۡتَهُمۡ لُؤۡلُؤٗا مَّنثُورٗا",
+    "okunus": "veyeṭûfü `aleyhim vildânüm müḫalledûn. iẕâ raeytehüm ḥasibtehüm lü'lüem menŝûrâ.",
+    "meal": "Etraflarında ölümsüz hizmetçiler dolaşır, onları görünce saçılmış inciler sanırsın."
+   },
+   {
+    "no": 20,
+    "arapca": "وَإِذَا رَأَيۡتَ ثَمَّ رَأَيۡتَ نَعِيمٗا وَمُلۡكٗا كَبِيرًا",
+    "okunus": "veiẕâ raeyte ŝemme raeyte ne`îmev vemülken kebîrâ.",
+    "meal": "Orada nereye baksan bir nimet ve pek büyük bir mülk görürsün."
+   },
+   {
+    "no": 21,
+    "arapca": "عَٰلِيَهُمۡ ثِيَابُ سُندُسٍ خُضۡرٞ وَإِسۡتَبۡرَقٞۖ وَحُلُّوٓاْ أَسَاوِرَ مِن فِضَّةٖ وَسَقَىٰهُمۡ رَبُّهُمۡ شَرَابٗا طَهُورًا",
+    "okunus": "`âliyehüm ŝiyâbü sündüsin ḫuḍruv veistebraḳ. veḥullû esâvira min fiḍḍah. veseḳâhüm rabbühüm şerâben ṭahûrâ.",
+    "meal": "Üstlerinde zarif ve yeşil, kalın ipekten bir elbise vardır. Gümüş bileziklerle süslenmişlerdir. Rableri onlara temiz bir içecek içirmiştir."
+   },
+   {
+    "no": 22,
+    "arapca": "إِنَّ هَٰذَا كَانَ لَكُمۡ جَزَآءٗ وَكَانَ سَعۡيُكُم مَّشۡكُورًا",
+    "okunus": "inne hâẕâ kâne leküm cezâev vekâne sa`yüküm meşkûrâ.",
+    "meal": "(Onlara şöyle denir): \"İşte bu sizin bir mükâfatınızdı. Gayretiniz karşılığını bulmuştur.\""
+   },
+   {
+    "no": 23,
+    "arapca": "إِنَّا نَحۡنُ نَزَّلۡنَا عَلَيۡكَ ٱلۡقُرۡءَانَ تَنزِيلٗا",
+    "okunus": "innâ naḥnü nezzelnâ `aleyke-lḳur'âne tenzîlâ.",
+    "meal": "Kur'ân'ı sana kısım kısım biz indirdik biz."
+   },
+   {
+    "no": 24,
+    "arapca": "فَٱصۡبِرۡ لِحُكۡمِ رَبِّكَ وَلَا تُطِعۡ مِنۡهُمۡ ءَاثِمًا أَوۡ كَفُورٗا",
+    "okunus": "faṣbir liḥukmi rabbike velâ tüṭi` minhüm âŝimen ev kefûrâ.",
+    "meal": "O halde Rabbinin hüküm vermesi için sabret. Onlardan hiçbir günahkâra yahut nanköre itaat etme."
+   },
+   {
+    "no": 25,
+    "arapca": "وَٱذۡكُرِ ٱسۡمَ رَبِّكَ بُكۡرَةٗ وَأَصِيلٗا",
+    "okunus": "veẕküri-sme rabbike bükratev veeṣîlâ.",
+    "meal": "Sabahakşam Rabbinin ismini an."
+   },
+   {
+    "no": 26,
+    "arapca": "وَمِنَ ٱلَّيۡلِ فَٱسۡجُدۡ لَهُۥ وَسَبِّحۡهُ لَيۡلٗا طَوِيلًا",
+    "okunus": "vemine-lleyli fescüd lehû vesebbiḥhü leylen ṭavîlâ.",
+    "meal": "Gecenin bir bölümünde de O'na secde et (akşam ve yatsı namazlarını kıl). Hem de O'nu uzun bir gece tesbih et (teheccüd namazı kıl)."
+   },
+   {
+    "no": 27,
+    "arapca": "إِنَّ هَـٰٓؤُلَآءِ يُحِبُّونَ ٱلۡعَاجِلَةَ وَيَذَرُونَ وَرَآءَهُمۡ يَوۡمٗا ثَقِيلٗا",
+    "okunus": "inne hâülâi yüḥibbûne-l`âcilete veyeẕerûne verâehüm yevmen ŝeḳîlâ.",
+    "meal": "Çünkü onlar bu dünyayı seviyorlar ve önlerindeki ağır bir günü arkaya atıyorlar."
+   },
+   {
+    "no": 28,
+    "arapca": "نَّحۡنُ خَلَقۡنَٰهُمۡ وَشَدَدۡنَآ أَسۡرَهُمۡۖ وَإِذَا شِئۡنَا بَدَّلۡنَآ أَمۡثَٰلَهُمۡ تَبۡدِيلًا",
+    "okunus": "naḥnü ḫalaḳnâhüm veşedednâ esrahüm. veiẕâ şi'nâ beddelnâ emŝâlehüm tebdîlâ.",
+    "meal": "Onları biz yarattık ve mafsallarını sımsıkı bağladık. Dilediğimiz vakit de kılıklarını değiştiririz."
+   },
+   {
+    "no": 29,
+    "arapca": "إِنَّ هَٰذِهِۦ تَذۡكِرَةٞۖ فَمَن شَآءَ ٱتَّخَذَ إِلَىٰ رَبِّهِۦ سَبِيلٗا",
+    "okunus": "inne hâẕihî teẕkirah. femen şâe-tteḫaẕe ilâ rabbihî sebîlâ.",
+    "meal": "İşte bu bir öğüttür. Dileyen Rabbine giden yolu tutar."
+   },
+   {
+    "no": 30,
+    "arapca": "وَمَا تَشَآءُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُۚ إِنَّ ٱللَّهَ كَانَ عَلِيمًا حَكِيمٗا",
+    "okunus": "vemâ teşâûne illâ ey yeşâe-llâh. inne-llâhe kâne `alîmen ḥakîmâ.",
+    "meal": "Allah dilemedikçe siz dileyemezsiniz. Kuşkusuz Allah, bilendir, hüküm ve hikmet sahibidir."
+   },
+   {
+    "no": 31,
+    "arapca": "يُدۡخِلُ مَن يَشَآءُ فِي رَحۡمَتِهِۦۚ وَٱلظَّـٰلِمِينَ أَعَدَّ لَهُمۡ عَذَابًا أَلِيمَۢا",
+    "okunus": "yüdḫilü mey yeşâü fî raḥmetih. veżżâlimîne e`adde lehüm `aẕâben elîmâ.",
+    "meal": "Allah dilediğini rahmetine sokar. Zalimlere ise, acıklı bir azap hazırlamıştır."
+   }
+  ]
+ },
+ {
+  "no": 77,
+  "ad": "Mürselat",
+  "anlam": "Gönderilenler",
+  "yer": "Mekkî",
+  "ayetler": [
+   {
+    "no": 1,
+    "arapca": "وَٱلۡمُرۡسَلَٰتِ عُرۡفٗا",
+    "okunus": "velmürselâti `urfâ.",
+    "meal": "Andolsun birbiri ardınca gönderilenlere,"
+   },
+   {
+    "no": 2,
+    "arapca": "فَٱلۡعَٰصِفَٰتِ عَصۡفٗا",
+    "okunus": "fel`âṣifâti `aṣfâ.",
+    "meal": "Büküp devirenlere,"
+   },
+   {
+    "no": 3,
+    "arapca": "وَٱلنَّـٰشِرَٰتِ نَشۡرٗا",
+    "okunus": "vennâşirâti neşrâ.",
+    "meal": "Yaydıkça yayanlara,"
+   },
+   {
+    "no": 4,
+    "arapca": "فَٱلۡفَٰرِقَٰتِ فَرۡقٗا",
+    "okunus": "felfâriḳâti ferḳâ.",
+    "meal": "Seçip ayıranlara,"
+   },
+   {
+    "no": 5,
+    "arapca": "فَٱلۡمُلۡقِيَٰتِ ذِكۡرًا",
+    "okunus": "felmülḳiyâti ẕikrâ.",
+    "meal": "Bir öğüt bırakanlara,"
+   },
+   {
+    "no": 6,
+    "arapca": "عُذۡرًا أَوۡ نُذۡرًا",
+    "okunus": "`uẕran ev nüẕrâ.",
+    "meal": "Gerek özür için olsun, gerek uyarı için,"
+   },
+   {
+    "no": 7,
+    "arapca": "إِنَّمَا تُوعَدُونَ لَوَٰقِعٞ",
+    "okunus": "innemâ tû`adûne levâḳi`.",
+    "meal": "Herhalde size vaad olunan kesinlikle olacaktır."
+   },
+   {
+    "no": 8,
+    "arapca": "فَإِذَا ٱلنُّجُومُ طُمِسَتۡ",
+    "okunus": "feiẕe-nnücûmü ṭumiset.",
+    "meal": "Hani o yıldızlar silindiği zaman,"
+   },
+   {
+    "no": 9,
+    "arapca": "وَإِذَا ٱلسَّمَآءُ فُرِجَتۡ",
+    "okunus": "veiẕe-ssemâü füricet.",
+    "meal": "Gök yarıldığı zaman,"
+   },
+   {
+    "no": 10,
+    "arapca": "وَإِذَا ٱلۡجِبَالُ نُسِفَتۡ",
+    "okunus": "veiẕe-lcibâlü nüsifet.",
+    "meal": "Dağlar savrulduğu zaman,"
+   },
+   {
+    "no": 11,
+    "arapca": "وَإِذَا ٱلرُّسُلُ أُقِّتَتۡ",
+    "okunus": "veiẕe-rrusülü üḳḳitet.",
+    "meal": "Elçiler, tayin edilen vakitlerine erdirildikleri zaman,"
+   },
+   {
+    "no": 12,
+    "arapca": "لِأَيِّ يَوۡمٍ أُجِّلَتۡ",
+    "okunus": "lieyyi yevmin üccilet.",
+    "meal": "Bunlar hangi güne ertelendiler?"
+   },
+   {
+    "no": 13,
+    "arapca": "لِيَوۡمِ ٱلۡفَصۡلِ",
+    "okunus": "liyevmi-lfaṣl.",
+    "meal": "Hüküm gününe.."
+   },
+   {
+    "no": 14,
+    "arapca": "وَمَآ أَدۡرَىٰكَ مَا يَوۡمُ ٱلۡفَصۡلِ",
+    "okunus": "vemâ edrâke mâ yevmü-lfaṣl.",
+    "meal": "Bildin mi, nedir o hüküm günü?"
+   },
+   {
+    "no": 15,
+    "arapca": "وَيۡلٞ يَوۡمَئِذٖ لِّلۡمُكَذِّبِينَ",
+    "okunus": "veylüy yevmeiẕil lilmükeẕẕibîn.",
+    "meal": "O gün yalanlayanların vay haline!"
+   },
+   {
+    "no": 16,
+    "arapca": "أَلَمۡ نُهۡلِكِ ٱلۡأَوَّلِينَ",
+    "okunus": "elem nühliki-l'evvelîn.",
+    "meal": "Biz, öncekileri helak etmedik mi?"
+   },
+   {
+    "no": 17,
+    "arapca": "ثُمَّ نُتۡبِعُهُمُ ٱلۡأٓخِرِينَ",
+    "okunus": "ŝümme nütbi`uhümü-l'âḫirîn.",
+    "meal": "Sonra geridekileri de onlara katarız."
+   },
+   {
+    "no": 18,
+    "arapca": "كَذَٰلِكَ نَفۡعَلُ بِٱلۡمُجۡرِمِينَ",
+    "okunus": "keẕâlike nef`alü bilmücrimîn.",
+    "meal": "Biz suçlulara böyle yaparız."
+   },
+   {
+    "no": 19,
+    "arapca": "وَيۡلٞ يَوۡمَئِذٖ لِّلۡمُكَذِّبِينَ",
+    "okunus": "veylüy yevmeiẕil lilmükeẕẕibîn.",
+    "meal": "O gün yalanlayanların vah haline!"
+   },
+   {
+    "no": 20,
+    "arapca": "أَلَمۡ نَخۡلُقكُّم مِّن مَّآءٖ مَّهِينٖ",
+    "okunus": "elem naḫlukküm mim mâim mehîn.",
+    "meal": "Biz sizi âdi bir sudan yaratmadık mı?"
+   },
+   {
+    "no": 21,
+    "arapca": "فَجَعَلۡنَٰهُ فِي قَرَارٖ مَّكِينٍ",
+    "okunus": "fece`alnâhü fî ḳarârim mekîn.",
+    "meal": "Onu sağlam bir yerde oturttuk."
+   },
+   {
+    "no": 22,
+    "arapca": "إِلَىٰ قَدَرٖ مَّعۡلُومٖ",
+    "okunus": "ilâ ḳaderim ma`lûm.",
+    "meal": "Belli bir süreye kadar."
+   },
+   {
+    "no": 23,
+    "arapca": "فَقَدَرۡنَا فَنِعۡمَ ٱلۡقَٰدِرُونَ",
+    "okunus": "feḳadernâ. feni`me-lḳâdirûn.",
+    "meal": "Demek ki biçimlendirmişiz. Ne güzel biçimlendireniz biz."
+   },
+   {
+    "no": 24,
+    "arapca": "وَيۡلٞ يَوۡمَئِذٖ لِّلۡمُكَذِّبِينَ",
+    "okunus": "veylüy yevmeiẕil lilmükeẕẕibîn.",
+    "meal": "O gün yalanlayanların vay haline!"
+   },
+   {
+    "no": 25,
+    "arapca": "أَلَمۡ نَجۡعَلِ ٱلۡأَرۡضَ كِفَاتًا",
+    "okunus": "elem nec`ali-l'arḍa kifâtâ.",
+    "meal": "Yeryüzünü bir tokat (toplanma yeri) yapmadık mı?"
+   },
+   {
+    "no": 26,
+    "arapca": "أَحۡيَآءٗ وَأَمۡوَٰتٗا",
+    "okunus": "aḥyâev veemvâtâ.",
+    "meal": "Gerek diriler, gerekse ölüler için."
+   },
+   {
+    "no": 27,
+    "arapca": "وَجَعَلۡنَا فِيهَا رَوَٰسِيَ شَٰمِخَٰتٖ وَأَسۡقَيۡنَٰكُم مَّآءٗ فُرَاتٗا",
+    "okunus": "vece`alnâ fîhâ ravâsiye şâmiḫâtiv veesḳaynâküm mâen fürâtâ.",
+    "meal": "Orada yüksek yüksek dağlar oturtup da size bir tatlı su sunmadık mı?"
+   },
+   {
+    "no": 28,
+    "arapca": "وَيۡلٞ يَوۡمَئِذٖ لِّلۡمُكَذِّبِينَ",
+    "okunus": "veylüy yevmeiẕil lilmükeẕẕibîn.",
+    "meal": "O gün yalanlayanların vay haline!"
+   },
+   {
+    "no": 29,
+    "arapca": "ٱنطَلِقُوٓاْ إِلَىٰ مَا كُنتُم بِهِۦ تُكَذِّبُونَ",
+    "okunus": "inṭaliḳû ilâ mâ küntüm bihî tükeẕẕibûn.",
+    "meal": "(Kıyameti yalanlayanlara şöyle denir): \"Haydin gidin o yalanladığınız şeye doğru.\""
+   },
+   {
+    "no": 30,
+    "arapca": "ٱنطَلِقُوٓاْ إِلَىٰ ظِلّٖ ذِي ثَلَٰثِ شُعَبٖ",
+    "okunus": "inṭaliḳû ilâ żillin ẕî ŝelâŝi şu`ab.",
+    "meal": "\"Haydi gidin o üç çatallı gölgeye (cehenneme).\""
+   },
+   {
+    "no": 31,
+    "arapca": "لَّا ظَلِيلٖ وَلَا يُغۡنِي مِنَ ٱللَّهَبِ",
+    "okunus": "lâ żalîliv velâ yugnî mine-lleheb.",
+    "meal": "O, ne gölgelendirir, ne alevden korur."
+   },
+   {
+    "no": 32,
+    "arapca": "إِنَّهَا تَرۡمِي بِشَرَرٖ كَٱلۡقَصۡرِ",
+    "okunus": "innehâ termî bişerarin kelḳaṣr.",
+    "meal": "O, saray gibi kıvılcımlar atar."
+   },
+   {
+    "no": 33,
+    "arapca": "كَأَنَّهُۥ جِمَٰلَتٞ صُفۡرٞ",
+    "okunus": "keennehû cimâlâtün ṣufr.",
+    "meal": "Sanki o kıvılcımlar, sarı sarı (erkek deve sürüleridir)."
+   },
+   {
+    "no": 34,
+    "arapca": "وَيۡلٞ يَوۡمَئِذٖ لِّلۡمُكَذِّبِينَ",
+    "okunus": "veylüy yevmeiẕil lilmükeẕẕibîn.",
+    "meal": "O gün yalanlayanların vay haline!"
+   },
+   {
+    "no": 35,
+    "arapca": "هَٰذَا يَوۡمُ لَا يَنطِقُونَ",
+    "okunus": "hâẕâ yevmü lâ yenṭiḳûn.",
+    "meal": "Bugün, konuşamıyacakları gündür."
+   },
+   {
+    "no": 36,
+    "arapca": "وَلَا يُؤۡذَنُ لَهُمۡ فَيَعۡتَذِرُونَ",
+    "okunus": "velâ yü'ẕenü lehüm feya`teẕirûn.",
+    "meal": "Kendilerine izin de verilmez ki, özür beyan etsinler."
+   },
+   {
+    "no": 37,
+    "arapca": "وَيۡلٞ يَوۡمَئِذٖ لِّلۡمُكَذِّبِينَ",
+    "okunus": "veylüy yevmeiẕil lilmükeẕẕibîn.",
+    "meal": "O gün yalanlayanların vay haline!"
+   },
+   {
+    "no": 38,
+    "arapca": "هَٰذَا يَوۡمُ ٱلۡفَصۡلِۖ جَمَعۡنَٰكُمۡ وَٱلۡأَوَّلِينَ",
+    "okunus": "hâẕâ yevmü-lfaṣl. cema`nâküm vel'evvelîn.",
+    "meal": "Bu, işte o hüküm günüdür. Sizi ve öncekileri bir araya topladık."
+   },
+   {
+    "no": 39,
+    "arapca": "فَإِن كَانَ لَكُمۡ كَيۡدٞ فَكِيدُونِ",
+    "okunus": "fein kâne leküm keydün fekîdûn.",
+    "meal": "Bir hileniz varsa beni atlatın."
+   },
+   {
+    "no": 40,
+    "arapca": "وَيۡلٞ يَوۡمَئِذٖ لِّلۡمُكَذِّبِينَ",
+    "okunus": "veylüy yevmeiẕil lilmükeẕẕibîn.",
+    "meal": "O gün yalanlayanların vay haline!"
+   },
+   {
+    "no": 41,
+    "arapca": "إِنَّ ٱلۡمُتَّقِينَ فِي ظِلَٰلٖ وَعُيُونٖ",
+    "okunus": "inne-lmütteḳîne fî żilâliv ve`uyûn.",
+    "meal": "Kuşkusuz takva sahipleri gölgeler altında ve pınar başlarındadır."
+   },
+   {
+    "no": 42,
+    "arapca": "وَفَوَٰكِهَ مِمَّا يَشۡتَهُونَ",
+    "okunus": "vefevâkihe mimmâ yeştehûn.",
+    "meal": "Canlarının çektiğinden türlü meyveler arasındadırlar."
+   },
+   {
+    "no": 43,
+    "arapca": "كُلُواْ وَٱشۡرَبُواْ هَنِيٓـَٔۢا بِمَا كُنتُمۡ تَعۡمَلُونَ",
+    "okunus": "külû veşrabû henîem bimâ küntüm ta`melûn.",
+    "meal": "(Onlara): \"Yaptıklarınıza karşılık afiyetle yiyin, için\" (denir)."
+   },
+   {
+    "no": 44,
+    "arapca": "إِنَّا كَذَٰلِكَ نَجۡزِي ٱلۡمُحۡسِنِينَ",
+    "okunus": "innâ keẕâlike neczi-lmuḥsinîn.",
+    "meal": "İşte biz güzel amel işleyenleri böyle mükafatlandırırız."
+   },
+   {
+    "no": 45,
+    "arapca": "وَيۡلٞ يَوۡمَئِذٖ لِّلۡمُكَذِّبِينَ",
+    "okunus": "veylüy yevmeiẕil lilmükeẕẕibîn.",
+    "meal": "O gün yalanlayanların vay haline!"
+   },
+   {
+    "no": 46,
+    "arapca": "كُلُواْ وَتَمَتَّعُواْ قَلِيلًا إِنَّكُم مُّجۡرِمُونَ",
+    "okunus": "külû vetemette`û ḳalîlen inneküm mücrimûn.",
+    "meal": "Yiyin, zevklenin biraz, çünkü siz suçlularsınız."
+   },
+   {
+    "no": 47,
+    "arapca": "وَيۡلٞ يَوۡمَئِذٖ لِّلۡمُكَذِّبِينَ",
+    "okunus": "veylüy yevmeiẕil lilmükeẕẕibîn.",
+    "meal": "O gün yalanlayanların vay haline!"
+   },
+   {
+    "no": 48,
+    "arapca": "وَإِذَا قِيلَ لَهُمُ ٱرۡكَعُواْ لَا يَرۡكَعُونَ",
+    "okunus": "veiẕâ ḳîle lehümü-rke`û lâ yerke`ûn.",
+    "meal": "Onlara: \"Rüku edin\" denildiği zaman etmezler."
+   },
+   {
+    "no": 49,
+    "arapca": "وَيۡلٞ يَوۡمَئِذٖ لِّلۡمُكَذِّبِينَ",
+    "okunus": "veylüy yevmeiẕil lilmükeẕẕibîn.",
+    "meal": "Vay haline o gün yalanlayanların!"
+   },
+   {
+    "no": 50,
+    "arapca": "فَبِأَيِّ حَدِيثِۭ بَعۡدَهُۥ يُؤۡمِنُونَ",
+    "okunus": "febieyyi ḥadîŝim ba`dehû yü'minûn.",
+    "meal": "Artık bundan (Kur'an'dan) sonra hangi söze inanacaklar?"
+   }
+  ]
+ },
+ {
   "no": 78,
   "ad": "Nebe",
   "anlam": "Haber",
