@@ -30,5 +30,4 @@ def ekle(parti, ek):
         for a, yeni in ayetler.items():
             an = parti[s][2][a][0]
             an += [k for k in yeni if k[0] not in {x[0] for x in an}]
-KELLA = ("kellâ", "kel ala (hayır!)", "Kel bir hakem kırmızı kart kaldırıyor: 'HAYIR!'")
 MAEDRAKE = ("mâ edrâke", "ne dersin, ne bildin", "Omuzlarını kaldırıyorsun: 'Nereden bileyim?'")
