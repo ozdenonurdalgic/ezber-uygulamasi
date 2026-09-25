@@ -482,3 +482,15 @@ PARTI = {
       "İbrâhîm'in ve Mûsâ'nın sayfalarında.", ""),
 }),
 }
+
+
+# Ortak resimler (sabitler.py): tekrar eden kelimeler bütün partilerde aynı resimle.
+from sabitler import *
+EK = {
+83: {2: [NAS], 5: [YEVM], 6: [YEVM, NAS], 10: [YEVM], 11: [YEVM], 15: [YEVM], 16: [SUMME], 17: [SUMME], 31: [ILA]},
+84: {6: [INSAN, ILA], 7: [EMME], 9: [ILA], 10: [EMME]},
+85: {2: [YEVM], 10: [SUMME]},
+86: {5: [INSAN], 9: [YEVM]},
+87: {13: [SUMME]},
+}
+ekle(PARTI, EK)

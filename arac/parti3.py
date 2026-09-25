@@ -681,3 +681,14 @@ PARTI = {
       "O gün kimse kimse için bir şeye sahip olamaz; o gün buyruk yalnız Allah'ındır.", ""),
 }),
 }
+
+
+# Ortak resimler (sabitler.py): tekrar eden kelimeler bütün partilerde aynı resimle.
+from sabitler import *
+EK = {
+78: {5: [KELLA], 6: [ELEM], 17: [YEVM], 18: [YEVM], 38: [YEVM], 39: [YEVM, ILA], 40: [YEVM]},
+79: {6: [YEVM], 8: [YEVM], 17: [ILA], 18: [ILA], 19: [ILA], 22: [SUMME], 35: [YEVM, INSAN], 37: [EMME], 40: [EMME], 44: [ILA], 46: [YEVM]},
+80: {5: [EMME], 8: [EMME], 17: [INSAN], 20: [SUMME], 21: [SUMME], 22: [SUMME], 24: [INSAN, ILA], 26: [SUMME], 34: [YEVM], 37: [YEVM], 38: [YEVM], 40: [YEVM]},
+82: {6: [INSAN], 9: [DIN], 15: [YEVM], 18: [YEVM, DIN, MAEDRAKE], 19: [YEVM]},
+}
+ekle(PARTI, EK)

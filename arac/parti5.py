@@ -456,3 +456,14 @@ PARTI = {
       "Ve o elbette hoşnut olacaktır.", ""),
 }),
 }
+
+
+# Ortak resimler (sabitler.py): tekrar eden kelimeler bütün partilerde aynı resimle.
+from sabitler import *
+EK = {
+88: {2: [YEVM], 8: [YEVM]},
+89: {6: [ELEM], 15: [INSAN, EMME], 16: [EMME], 23: [YEVM, INSAN], 25: [YEVM], 28: [ILA]},
+90: {4: [INSAN], 8: [ELEM], 14: [YEVM], 17: [SUMME]},
+92: {5: [EMME], 8: [EMME]},
+}
+ekle(PARTI, EK)
