@@ -147,6 +147,3168 @@
    }
   }
  },
+ "67": {
+  "adResmi": "Mülk 'hükümranlık' demek: bütün evrenin tapusu.",
+  "giris": "Bir UÇAK (67) gökyüzüne 'MÜLK' yazıyor; altındaki her şeyin tapusu tek elde.",
+  "ayetler": {
+   "1": {
+    "anahtarlar": [
+     {
+      "kelime": "tebârake",
+      "yerine": "bereket",
+      "resim": "Her şeyin üstüne bereket yağıyor."
+     },
+     {
+      "kelime": "mülk",
+      "yerine": "mülk",
+      "resim": "Bütün evrenin tapusu tek bir mühürle."
+     },
+     {
+      "kelime": "kadîr",
+      "yerine": "kadir (gücü yeten)",
+      "resim": "Tapunun altında: 'HER ŞEYE KADİR'."
+     }
+    ],
+    "mealResmi": "Mülk elinde olan ne yücedir; O her şeye güç yetirendir.",
+    "bag": "Tapunun arkasında iki kapı: ölüm ve hayat."
+   },
+   "2": {
+    "anahtarlar": [
+     {
+      "kelime": "mevt · hayât",
+      "yerine": "memat ve hayat",
+      "resim": "İki kapı: 'MEMAT' ve 'HAYAT'."
+     },
+     {
+      "kelime": "yeblüveküm",
+      "yerine": "bela → imtihan",
+      "resim": "Kapıların arasında bir imtihan salonu."
+     },
+     {
+      "kelime": "ahsenü 'amelâ",
+      "yerine": "ahsen amel (en güzel iş)",
+      "resim": "Sıralarda herkes en güzel işini yapmaya çalışıyor."
+     }
+    ],
+    "mealResmi": "Hanginizin daha güzel iş yapacağını sınamak için ölümü ve hayatı yarattı; O Azîz'dir, Gafûr'dur.",
+    "bag": "Salonun tavanı kat kat yedi göğe açılıyor."
+   },
+   "3": {
+    "anahtarlar": [
+     {
+      "kelime": "seb' semâvât",
+      "yerine": "seb (yedi), sema",
+      "resim": "Yedi kat gök, üst üste."
+     },
+     {
+      "kelime": "tıbâk",
+      "yerine": "tabaka",
+      "resim": "Tabaka tabaka, kusursuz oturmuş."
+     },
+     {
+      "kelime": "tefâvüt",
+      "yerine": "tefavüt → farklı (aykırılık)",
+      "resim": "Büyüteçle arıyorsun: hiçbir aykırılık yok."
+     },
+     {
+      "kelime": "futûr",
+      "yerine": "fütur → çatlak",
+      "resim": "Çatlak arıyorsun, bulamıyorsun."
+     }
+    ],
+    "mealResmi": "Yedi göğü tabaka tabaka yarattı; Rahmân'ın yaratışında bir aykırılık göremezsin. Gözünü çevir: bir çatlak görüyor musun?",
+    "bag": "Büyüteci tekrar tekrar gökyüzünde gezdiriyorsun."
+   },
+   "4": {
+    "anahtarlar": [
+     {
+      "kelime": "sümme",
+      "yerine": "sümme (sonra)",
+      "resim": "Saatin yelkovanı bir tur atıyor: 'Sonra…'"
+     },
+     {
+      "kelime": "kerrateyn",
+      "yerine": "kere (iki kere)",
+      "resim": "İki kere, üç kere bakıyorsun."
+     },
+     {
+      "kelime": "hâsi' · hasîr",
+      "yerine": "hasar, hasret (yorgun, bitkin)",
+      "resim": "Gözün hasar görmüş, bitkin geri dönüyor."
+     }
+    ],
+    "mealResmi": "Sonra gözünü tekrar tekrar çevir; göz bitkin ve yorgun olarak sana döner.",
+    "bag": "Yorgun gözünü kapayınca gece göğündeki kandilleri görüyorsun."
+   },
+   "5": {
+    "anahtarlar": [
+     {
+      "kelime": "zeyyennâ",
+      "yerine": "ziynet (süs)",
+      "resim": "Göğe ziynet kandilleri asılmış."
+     },
+     {
+      "kelime": "mesâbîh",
+      "yerine": "misbah → kandil",
+      "resim": "Sıra sıra kandil gibi yıldızlar."
+     },
+     {
+      "kelime": "rucûm",
+      "yerine": "recm (taşlamak)",
+      "resim": "Yıldızlardan kaçan gölgelere taş fırlıyor."
+     }
+    ],
+    "mealResmi": "En yakın göğü kandillerle süsledik, onları şeytanlara taş yaptık; onlara alevli ateş azabı hazırladık.",
+    "bag": "Taşlanan gölgelerin düştüğü yerde bir cehennem kapısı."
+   },
+   "6": {
+    "anahtarlar": [
+     {
+      "kelime": "keferû",
+      "yerine": "küfür",
+      "resim": "İnkârcılar kapıda."
+     },
+     {
+      "kelime": "bi'se-l-masîr",
+      "yerine": "bis → kötü mesir (gidilecek yer)",
+      "resim": "Tabela: 'KÖTÜ MESİR YERİ'."
+     }
+    ],
+    "mealResmi": "Rablerini inkâr edenlere cehennem azabı var; ne kötü bir varış yeri!",
+    "bag": "Kapıdan atılanlar bir uğultu duyuyor."
+   },
+   "7": {
+    "anahtarlar": [
+     {
+      "kelime": "ülkû",
+      "yerine": "ilka (atılmak)",
+      "resim": "İçeri atılıyorlar."
+     },
+     {
+      "kelime": "şehîk",
+      "yerine": "şahika → hırıltı",
+      "resim": "Ateşten korkunç bir hırıltı."
+     },
+     {
+      "kelime": "tefûr",
+      "yerine": "fıkır fıkır, fûr (kaynamak)",
+      "resim": "Ateş fıkır fıkır kaynıyor."
+     }
+    ],
+    "mealResmi": "Oraya atıldıklarında onun uğultusunu işitirler; o kaynayıp durur.",
+    "bag": "Kaynayan ateş öfkeden çatlayacak gibi."
+   },
+   "8": {
+    "anahtarlar": [
+     {
+      "kelime": "ğayz",
+      "yerine": "gayz (öfke)",
+      "resim": "Ateş gayzdan çatlayacak."
+     },
+     {
+      "kelime": "fevc",
+      "yerine": "fevç (bölük)",
+      "resim": "Bir bölük daha atılıyor."
+     },
+     {
+      "kelime": "hazene",
+      "yerine": "hazine → bekçiler",
+      "resim": "Hazine bekçileri gibi kapıdaki bekçiler soruyor."
+     },
+     {
+      "kelime": "nezîr",
+      "yerine": "nezir, inzar (uyarıcı)",
+      "resim": "'Size uyarıcı gelmedi mi?'"
+     }
+    ],
+    "mealResmi": "Neredeyse öfkeden çatlayacak; her bölük atıldıkça bekçiler sorar: 'Size bir uyarıcı gelmedi mi?'",
+    "bag": "Atılanlar başlarını sallıyor: 'Evet, geldi.'"
+   },
+   "9": {
+    "anahtarlar": [
+     {
+      "kelime": "belâ",
+      "yerine": "belâ (evet)",
+      "resim": "'EVET!' diyorlar."
+     },
+     {
+      "kelime": "kezzebe",
+      "yerine": "kezzap (yalanlamak)",
+      "resim": "Yazının üstüne kezzap dökülüyor: yalanlama."
+     },
+     {
+      "kelime": "dalâl kebîr",
+      "yerine": "dalalet, kebir",
+      "resim": "Uyarıcıya 'Büyük dalalettesin' diye bağırmışlar."
+     }
+    ],
+    "mealResmi": "'Evet, uyarıcı geldi; biz yalanladık, Allah bir şey indirmedi, siz büyük bir sapıklıktasınız dedik' derler.",
+    "bag": "Kulaklarını ve başlarını tutup pişman oluyorlar."
+   },
+   "10": {
+    "anahtarlar": [
+     {
+      "kelime": "nesme'u",
+      "yerine": "sema (işitmek)",
+      "resim": "Kulakları tıkalıymış."
+     },
+     {
+      "kelime": "na'kılü",
+      "yerine": "akıl",
+      "resim": "Akılları kapalıymış."
+     },
+     {
+      "kelime": "ashâbü-s-se'îr",
+      "yerine": "saîr (alevli ateş)",
+      "resim": "Alevli ateş halkının arasındalar."
+     }
+    ],
+    "mealResmi": "'Dinleseydik ya da aklımızı kullansaydık alevli ateşin halkından olmazdık' derler.",
+    "bag": "Günahlarını bir itiraf kâğıdına yazıyorlar."
+   },
+   "11": {
+    "anahtarlar": [
+     {
+      "kelime": "i'terafû",
+      "yerine": "itiraf",
+      "resim": "İtiraf kâğıdı imzalanıyor."
+     },
+     {
+      "kelime": "zenb",
+      "yerine": "zanlı (günah)",
+      "resim": "Kâğıtta: 'ZANLIYIM'."
+     },
+     {
+      "kelime": "suhkan",
+      "yerine": "sıkıntı → uzak olsun",
+      "resim": "'UZAK OLSUN' damgası."
+     }
+    ],
+    "mealResmi": "Günahlarını itiraf ederler; alevli ateş halkı rahmetten uzak olsun!",
+    "bag": "Öbür yanda görmeden saygıyla ürperenler."
+   },
+   "12": {
+    "anahtarlar": [
+     {
+      "kelime": "yahşevne",
+      "yerine": "haşyet",
+      "resim": "Görmeden haşyetle ürperenler."
+     },
+     {
+      "kelime": "ğayb",
+      "yerine": "gayp",
+      "resim": "Gözleri bağlı ama kalpleri titriyor."
+     },
+     {
+      "kelime": "mağfira · ecr kebîr",
+      "yerine": "mağfiret, büyük ecir",
+      "resim": "Ellerine 'AF' ve 'BÜYÜK ÖDÜL' zarfları."
+     }
+    ],
+    "mealResmi": "Rablerinden görmeden korkanlara bağışlanma ve büyük bir mükâfat var.",
+    "bag": "Bir fısıltı ve bir hoparlör; ikisi de aynı yere ulaşıyor."
+   },
+   "13": {
+    "anahtarlar": [
+     {
+      "kelime": "esirrû",
+      "yerine": "esrar (gizlemek)",
+      "resim": "Esrarlı bir fısıltı."
+     },
+     {
+      "kelime": "icherû",
+      "yerine": "cehri (açık ses)",
+      "resim": "Hoparlörden cehri bir ses."
+     },
+     {
+      "kelime": "zâti-s-sudûr",
+      "yerine": "sadr (göğüs)",
+      "resim": "İkisi de göğüslerin içinden okunuyor."
+     }
+    ],
+    "mealResmi": "Sözünüzü ister gizleyin ister açığa vurun; O göğüslerin özünü bilir.",
+    "bag": "Bir usta kendi yaptığı saate bakıyor: 'Yapan bilmez mi?'"
+   },
+   "14": {
+    "anahtarlar": [
+     {
+      "kelime": "ya'lem",
+      "yerine": "ilim (bilmek)",
+      "resim": "'Yapan bilmez mi?'"
+     },
+     {
+      "kelime": "halak",
+      "yerine": "halk (yaratmak)",
+      "resim": "Saatin içindeki her çark biliniyor."
+     },
+     {
+      "kelime": "latîf · habîr",
+      "yerine": "latif, haber",
+      "resim": "En ince çarkın bile haberi var."
+     }
+    ],
+    "mealResmi": "Yaratan bilmez mi? O Latîf'tir, her şeyden haberdardır.",
+    "bag": "Saat yere konunca yer uysal bir deve gibi çöküyor."
+   },
+   "15": {
+    "anahtarlar": [
+     {
+      "kelime": "zelûl",
+      "yerine": "zelil → uysal",
+      "resim": "Yer uysal bir deve gibi çökmüş."
+     },
+     {
+      "kelime": "menâkib",
+      "yerine": "menkıbe → omuzlar (sırtlar)",
+      "resim": "Devenin omuzlarında yürüyorsun."
+     },
+     {
+      "kelime": "rızk",
+      "yerine": "rızık",
+      "resim": "Heybeden rızık yiyorsun."
+     },
+     {
+      "kelime": "nüşûr",
+      "yerine": "neşr (diriliş)",
+      "resim": "Yolun sonunda 'DİRİLİŞ' tabelası."
+     }
+    ],
+    "mealResmi": "Yeri size boyun eğdirdi; omuzlarında yürüyün, rızkından yiyin. Dönüş O'nadır.",
+    "bag": "Deve birden sarsılıp yeri yutmaya başlıyor."
+   },
+   "16": {
+    "anahtarlar": [
+     {
+      "kelime": "e emintüm",
+      "yerine": "emin",
+      "resim": "'EMİN MİSİN?' tabelası."
+     },
+     {
+      "kelime": "yahsife",
+      "yerine": "husuf (tutulma, batma)",
+      "resim": "Yer ay tutulması gibi kararıp çöküyor."
+     },
+     {
+      "kelime": "temûr",
+      "yerine": "mor dalga (çalkalanmak)",
+      "resim": "Yer dalga dalga çalkalanıyor."
+     }
+    ],
+    "mealResmi": "Gökte olanın sizi yere geçirmeyeceğinden emin misiniz? O zaman yer çalkalanır.",
+    "bag": "Gökten taşlı bir fırtına yaklaşıyor."
+   },
+   "17": {
+    "anahtarlar": [
+     {
+      "kelime": "emintüm",
+      "yerine": "emin",
+      "resim": "Yine 'EMİN MİSİN?'"
+     },
+     {
+      "kelime": "hâsıb",
+      "yerine": "hasıp → çakıl taşı",
+      "resim": "Çakıl taşı yağdıran bir kasırga."
+     },
+     {
+      "kelime": "nezîr",
+      "yerine": "nezir (uyarı)",
+      "resim": "'UYARIMI GÖRECEKSİNİZ'."
+     }
+    ],
+    "mealResmi": "Yoksa gökte olanın üstünüze taş yağdıran bir kasırga göndermeyeceğinden mi eminsiniz? Uyarım nasılmış bileceksiniz.",
+    "bag": "Fırtınanın ardında eski kavimlerin yıkıntıları."
+   },
+   "18": {
+    "anahtarlar": [
+     {
+      "kelime": "kezzebe",
+      "yerine": "kezzap (yalanlamak)",
+      "resim": "Yazının üstüne kezzap dökülüyor: yalanlama."
+     },
+     {
+      "kelime": "kabl",
+      "yerine": "kabil → önceki",
+      "resim": "Eski kavimlerin yıkıntıları."
+     },
+     {
+      "kelime": "nekîr",
+      "yerine": "inkâr → cezalandırma",
+      "resim": "Yıkıntıların üstünde 'İNKÂR'ın sonu."
+     }
+    ],
+    "mealResmi": "Onlardan öncekiler de yalanlamıştı; beni inkâr nasıl oldu?",
+    "bag": "Yıkıntıların üstünde kanat çırpan kuşlar."
+   },
+   "19": {
+    "anahtarlar": [
+     {
+      "kelime": "tayr",
+      "yerine": "tayyare (kuş)",
+      "resim": "Tayyare gibi süzülen kuşlar."
+     },
+     {
+      "kelime": "sâffât · yakbıdn",
+      "yerine": "saf saf, kabz (kanat açıp kapamak)",
+      "resim": "Kanatlarını açıp kapayarak uçuyorlar."
+     },
+     {
+      "kelime": "yümsikühünne",
+      "yerine": "mesk → tutmak (imsak)",
+      "resim": "Görünmeyen bir tutuşla havada duruyorlar."
+     }
+    ],
+    "mealResmi": "Üstlerinde kanat açıp kapayan kuşları görmüyorlar mı? Onları Rahmân'dan başkası tutmuyor; O her şeyi görür.",
+    "bag": "Kuşların altında bir asker ordusu: 'Size kim yardım edecek?'"
+   },
+   "20": {
+    "anahtarlar": [
+     {
+      "kelime": "cünd",
+      "yerine": "cündi (asker)",
+      "resim": "Oyuncak askerler dizilmiş."
+     },
+     {
+      "kelime": "yensurukum",
+      "yerine": "nusret (yardım)",
+      "resim": "Askerler yardım edemiyor."
+     },
+     {
+      "kelime": "ğurûr",
+      "yerine": "gurur (aldanış)",
+      "resim": "İnkârcılar gurur aynasında aldanmış."
+     }
+    ],
+    "mealResmi": "Rahmân'a karşı size yardım edecek şu ordunuz kim? İnkârcılar yalnızca aldanış içindedir.",
+    "bag": "Askerlerin yanında boş bir rızık sepeti."
+   },
+   "21": {
+    "anahtarlar": [
+     {
+      "kelime": "yerzuku",
+      "yerine": "rızık",
+      "resim": "Rızık sepeti."
+     },
+     {
+      "kelime": "emseke",
+      "yerine": "imsak (kesmek)",
+      "resim": "Sepetin ağzı imsak edilmiş, kapalı."
+     },
+     {
+      "kelime": "'utüvv · nüfûr",
+      "yerine": "utanmaz, nefret",
+      "resim": "İnkârcılar nefretle yüz çeviriyor."
+     }
+    ],
+    "mealResmi": "O rızkını keserse size kim rızık verir? Hayır, onlar azgınlık ve nefrette direniyorlar.",
+    "bag": "İki yolcu: biri yüzüstü sürünüyor, biri dimdik yürüyor."
+   },
+   "22": {
+    "anahtarlar": [
+     {
+      "kelime": "mükibben",
+      "yerine": "kapaklanmak (ekebbe)",
+      "resim": "Biri yüzüstü kapaklanmış sürünüyor."
+     },
+     {
+      "kelime": "seviyy",
+      "yerine": "seviye (dosdoğru)",
+      "resim": "Öbürü dimdik, seviyeli yürüyor."
+     },
+     {
+      "kelime": "sırât müstakîm",
+      "yerine": "sırat, müstakim",
+      "resim": "Dosdoğru bir yol."
+     }
+    ],
+    "mealResmi": "Yüzüstü sürünen mi doğru yoldadır, yoksa dosdoğru yolda dimdik yürüyen mi?",
+    "bag": "Dimdik yürüyenin kulakları, gözleri ve gönlü parlıyor."
+   },
+   "23": {
+    "anahtarlar": [
+     {
+      "kelime": "kul",
+      "yerine": "kul (de ki)",
+      "resim": "Bir kul yüksek sesle sesleniyor."
+     },
+     {
+      "kelime": "sem' · ebsâr · ef'ide",
+      "yerine": "sema, basar, fuat",
+      "resim": "Kulak, göz ve kalp üç hediye kutusu."
+     },
+     {
+      "kelime": "kalîlen · teşkürûn",
+      "yerine": "kalil, teşekkür",
+      "resim": "Teşekkür kartı neredeyse boş."
+     }
+    ],
+    "mealResmi": "De ki: 'Sizi var eden, size kulak, göz ve gönül veren O'dur; ne kadar az şükrediyorsunuz!'",
+    "bag": "Hediyelerin açıldığı yerden tohumlar filizleniyor."
+   },
+   "24": {
+    "anahtarlar": [
+     {
+      "kelime": "kul",
+      "yerine": "kul (de ki)",
+      "resim": "Bir kul yüksek sesle sesleniyor."
+     },
+     {
+      "kelime": "zera'eküm",
+      "yerine": "zer (tohum ekmek)",
+      "resim": "İnsanlar tohum gibi yere ekilmiş."
+     },
+     {
+      "kelime": "tuhşerûn",
+      "yerine": "haşir (toplanmak)",
+      "resim": "Filizler bir meydanda haşrediliyor."
+     }
+    ],
+    "mealResmi": "De ki: 'Sizi yeryüzüne yayan O'dur, O'na toplanacaksınız.'",
+    "bag": "Meydanda biri saatini gösterip soruyor: 'Ne zaman?'"
+   },
+   "25": {
+    "anahtarlar": [
+     {
+      "kelime": "metâ",
+      "yerine": "mata → ne zaman?",
+      "resim": "'NE ZAMAN?' diye saat gösteriyorlar."
+     },
+     {
+      "kelime": "va'd",
+      "yerine": "vaat",
+      "resim": "'VAAT' yazan takvim."
+     },
+     {
+      "kelime": "sâdikîn",
+      "yerine": "sadık",
+      "resim": "'Sadıksanız söyleyin!'"
+     }
+    ],
+    "mealResmi": "'Doğruysanız bu vaat ne zaman?' derler.",
+    "bag": "Takvimin yerine kilitli bir bilgi kasası."
+   },
+   "26": {
+    "anahtarlar": [
+     {
+      "kelime": "kul",
+      "yerine": "kul (de ki)",
+      "resim": "Bir kul yüksek sesle sesleniyor."
+     },
+     {
+      "kelime": "'ilm",
+      "yerine": "ilim",
+      "resim": "Kasa: 'İLİM ALLAH KATINDA'."
+     },
+     {
+      "kelime": "nezîr mübîn",
+      "yerine": "inzar, mübin",
+      "resim": "Yalnız apaçık bir uyarı düdüğü."
+     }
+    ],
+    "mealResmi": "De ki: 'O bilgi Allah katındadır; ben yalnızca apaçık bir uyarıcıyım.'",
+    "bag": "Kasa yaklaşınca inkârcıların yüzü kararıyor."
+   },
+   "27": {
+    "anahtarlar": [
+     {
+      "kelime": "zülfe",
+      "yerine": "zülüf → yakın",
+      "resim": "Olay zülüf kadar yakına gelmiş."
+     },
+     {
+      "kelime": "sîet",
+      "yerine": "seyyie (kötü)",
+      "resim": "Yüzleri kötüleşip kararıyor."
+     },
+     {
+      "kelime": "tedde'ûn",
+      "yerine": "dava → çağırmak",
+      "resim": "'İşte davet ettiğiniz şey!'"
+     }
+    ],
+    "mealResmi": "Onu yakında görünce inkârcıların yüzleri kararır; 'İşte istediğiniz şey bu' denir.",
+    "bag": "Dürbünle bakıyorsun: helak ya da rahmet."
+   },
+   "28": {
+    "anahtarlar": [
+     {
+      "kelime": "kul",
+      "yerine": "kul (de ki)",
+      "resim": "Bir kul yüksek sesle sesleniyor."
+     },
+     {
+      "kelime": "era'eyte",
+      "yerine": "ara, gör",
+      "resim": "Dürbünle bakıyorsun: 'Gördün mü?'"
+     },
+     {
+      "kelime": "ehlekeniye",
+      "yerine": "helak",
+      "resim": "Bir yanda helak."
+     },
+     {
+      "kelime": "yücîru",
+      "yerine": "icare → aman vermek",
+      "resim": "'Size kim aman verir?'"
+     }
+    ],
+    "mealResmi": "De ki: 'Söyleyin: Allah beni ve yanımdakileri helak etse ya da bize merhamet etse, kâfirleri acı azaptan kim korur?'",
+    "bag": "Dürbünü bırakınca bir tevekkül bastonuna yaslanıyorsun."
+   },
+   "29": {
+    "anahtarlar": [
+     {
+      "kelime": "kul",
+      "yerine": "kul (de ki)",
+      "resim": "Bir kul yüksek sesle sesleniyor."
+     },
+     {
+      "kelime": "tevekkelnâ",
+      "yerine": "tevekkül",
+      "resim": "Tevekkül bastonuna yaslanmışsın."
+     },
+     {
+      "kelime": "dalâl mübîn",
+      "yerine": "dalalet, mübin",
+      "resim": "Kimin dalalette olduğu apaçık görünecek."
+     }
+    ],
+    "mealResmi": "De ki: 'O Rahmân'dır; O'na inandık, O'na dayandık. Kimin apaçık sapıklıkta olduğunu yakında bileceksiniz.'",
+    "bag": "Bastonun dibinde kurumuş bir kuyu."
+   },
+   "30": {
+    "anahtarlar": [
+     {
+      "kelime": "kul",
+      "yerine": "kul (de ki)",
+      "resim": "Bir kul yüksek sesle sesleniyor."
+     },
+     {
+      "kelime": "era'eyte",
+      "yerine": "ara, gör",
+      "resim": "Dürbünle bakıyorsun: 'Gördün mü?'"
+     },
+     {
+      "kelime": "ğavr",
+      "yerine": "gaip → yere çekilmiş",
+      "resim": "Kuyunun suyu yerin dibine çekilmiş."
+     },
+     {
+      "kelime": "mâ' me'în",
+      "yerine": "ma (su), maîn (akan)",
+      "resim": "Kim akan su getirecek?"
+     }
+    ],
+    "mealResmi": "De ki: 'Söyleyin: suyunuz yerin dibine çekilse size kim akan bir su getirir?'",
+    "bag": ""
+   }
+  }
+ },
+ "68": {
+  "adResmi": "Kalem 'kalem' demek: kendi kendine yazan bir kalem.",
+  "giris": "Bir ÇİVİ (68) tahtaya çakılıyor; ucu kaleme dönüşüp satır satır yazıyor.",
+  "ayetler": {
+   "1": {
+    "anahtarlar": [
+     {
+      "kelime": "nûn",
+      "yerine": "nun harfi (ن) → hokka",
+      "resim": "ن harfi mürekkep hokkası gibi."
+     },
+     {
+      "kelime": "kalem",
+      "yerine": "kalem",
+      "resim": "Hokkaya batan bir kalem."
+     },
+     {
+      "kelime": "yesturûn",
+      "yerine": "satır",
+      "resim": "Satır satır yazılar."
+     }
+    ],
+    "mealResmi": "Nûn. Kaleme ve satır satır yazdıklarına andolsun,",
+    "bag": "Yazılan ilk satır: 'MECNUN DEĞİL'."
+   },
+   "2": {
+    "anahtarlar": [
+     {
+      "kelime": "ni'met",
+      "yerine": "nimet",
+      "resim": "Satırın başında 'NİMET'."
+     },
+     {
+      "kelime": "mecnûn",
+      "yerine": "mecnun",
+      "resim": "'MECNUN DEĞİL' yazısı."
+     }
+    ],
+    "mealResmi": "Rabbinin nimeti sayesinde sen bir mecnun değilsin.",
+    "bag": "İkinci satırda ucu hiç kesilmeyen bir bordro."
+   },
+   "3": {
+    "anahtarlar": [
+     {
+      "kelime": "ecr",
+      "yerine": "ecir",
+      "resim": "Bordronun başlığı: ECİR."
+     },
+     {
+      "kelime": "ğayru memnûn",
+      "yerine": "memnun, kesilmeyen",
+      "resim": "Ucu hiç kesilmeyen bir bordro."
+     }
+    ],
+    "mealResmi": "Senin için tükenmeyen bir ecir var.",
+    "bag": "Üçüncü satırda yüce bir ahlak madalyası."
+   },
+   "4": {
+    "anahtarlar": [
+     {
+      "kelime": "hulük",
+      "yerine": "huy (ahlak)",
+      "resim": "Göğüste bir ahlak madalyası."
+     },
+     {
+      "kelime": "'azîm",
+      "yerine": "azim, azamet",
+      "resim": "Madalya azametli, parıl parıl."
+     }
+    ],
+    "mealResmi": "Sen elbette yüce bir ahlak üzeresin.",
+    "bag": "Madalyaya bakan iki taraf dürbün kaldırıyor."
+   },
+   "5": {
+    "anahtarlar": [
+     {
+      "kelime": "tübsıru",
+      "yerine": "basiret (görmek)",
+      "resim": "Sen de görüyorsun, onlar da dürbünle bakıyor."
+     }
+    ],
+    "mealResmi": "Sen de göreceksin, onlar da görecek,",
+    "bag": "Dürbünün ucunda 'FİTNE' yazan bir etiket."
+   },
+   "6": {
+    "anahtarlar": [
+     {
+      "kelime": "meftûn",
+      "yerine": "fitne, meftun",
+      "resim": "Etiket: 'MEFTUN KİM?'"
+     }
+    ],
+    "mealResmi": "hanginizde imiş o delilik.",
+    "bag": "Etiketin yanında iki yol: sapan ve doğru giden."
+   },
+   "7": {
+    "anahtarlar": [
+     {
+      "kelime": "dalle",
+      "yerine": "dalalet",
+      "resim": "Yoldan sapan biri."
+     },
+     {
+      "kelime": "sebîl",
+      "yerine": "sebil (yol)",
+      "resim": "Ana yol."
+     },
+     {
+      "kelime": "mühtedîn",
+      "yerine": "hidayet",
+      "resim": "Işıklı yolda yürüyenler."
+     }
+    ],
+    "mealResmi": "Rabbin yolundan sapanı da doğru yoldakileri de en iyi bilendir.",
+    "bag": "Sapan yoldakiler sana 'Bize uy!' diye el sallıyor."
+   },
+   "8": {
+    "anahtarlar": [
+     {
+      "kelime": "tüti'",
+      "yerine": "itaat",
+      "resim": "Onlara itaat etmiyorsun."
+     },
+     {
+      "kelime": "mükezzibîn",
+      "yerine": "kezzap (yalanlayanlar)",
+      "resim": "Ellerinde kezzap şişeleri."
+     }
+    ],
+    "mealResmi": "O hâlde yalanlayanlara itaat etme.",
+    "bag": "Ellerinde bir kavanoz yağ: 'Yumuşa, biz de yumuşayalım.'"
+   },
+   "9": {
+    "anahtarlar": [
+     {
+      "kelime": "veddû",
+      "yerine": "vedud → isterler",
+      "resim": "Gözlerinde bir istek."
+     },
+     {
+      "kelime": "tüdhin",
+      "yerine": "dühn → yağ (yağcılık)",
+      "resim": "Kavanozdan yağ sürüp yağcılık yapıyorlar."
+     }
+    ],
+    "mealResmi": "Yumuşak davranmanı istediler ki onlar da yumuşasınlar.",
+    "bag": "Yağcıların arasından durmadan yemin eden biri çıkıyor."
+   },
+   "10": {
+    "anahtarlar": [
+     {
+      "kelime": "hallâf",
+      "yerine": "half → yemin (hallaf)",
+      "resim": "Durmadan elini kaldırıp yemin ediyor."
+     },
+     {
+      "kelime": "mehîn",
+      "yerine": "mehin → hakir",
+      "resim": "Kılığı hakir, bayağı."
+     }
+    ],
+    "mealResmi": "Yemin edip duran aşağılık hiç kimseye boyun eğme,",
+    "bag": "Yemin eden adam kaşını kaldırıp laf taşıyor."
+   },
+   "11": {
+    "anahtarlar": [
+     {
+      "kelime": "hemmâz",
+      "yerine": "hümeze → hımm (kusur arayan)",
+      "resim": "'Hımm' diye arkadan kusur arıyor."
+     },
+     {
+      "kelime": "meşşâ' · nemîm",
+      "yerine": "meşi (yürümek), nemime (laf taşıma)",
+      "resim": "Kulaktan kulağa laf taşıyor."
+     }
+    ],
+    "mealResmi": "kusur arayıp duran, laf taşıyan,",
+    "bag": "Laf taşırken hayır kapısını kilitliyor."
+   },
+   "12": {
+    "anahtarlar": [
+     {
+      "kelime": "mennâ'",
+      "yerine": "mani, men (engellemek)",
+      "resim": "Hayır kapısına 'MANİ' kilidi."
+     },
+     {
+      "kelime": "hayr",
+      "yerine": "hayır",
+      "resim": "Üstünde 'HAYIRLI' yazan parlak bir etiket."
+     },
+     {
+      "kelime": "mu'tedî · esîm",
+      "yerine": "mütecaviz, ism (günah)",
+      "resim": "Sınırı çiğneyen, sırtında 'GÜNAH' çuvalı."
+     }
+    ],
+    "mealResmi": "hayrı engelleyen, saldırgan, günahkâr,",
+    "bag": "Kilidin yanında kaba, damgalı bir adam."
+   },
+   "13": {
+    "anahtarlar": [
+     {
+      "kelime": "'utül",
+      "yerine": "atıl → kaba",
+      "resim": "Kaba, iri yarı biri."
+     },
+     {
+      "kelime": "zenîm",
+      "yerine": "zam → damgalı (yapışık)",
+      "resim": "Alnında sonradan yapıştırılmış bir damga."
+     }
+    ],
+    "mealResmi": "kaba, üstelik soysuz olan kimseye.",
+    "bag": "Damgalı adam mal torbası ve oğullarıyla övünüyor."
+   },
+   "14": {
+    "anahtarlar": [
+     {
+      "kelime": "mâl",
+      "yerine": "mal",
+      "resim": "Torbada şıngırdayan mal."
+     },
+     {
+      "kelime": "benîn",
+      "yerine": "beni → oğullar",
+      "resim": "Arkasında sıra sıra oğulları."
+     }
+    ],
+    "mealResmi": "Mal ve oğul sahibi oldu diye,",
+    "bag": "Övünürken önüne bir kitap açılıyor; 'Masal!' diyor."
+   },
+   "15": {
+    "anahtarlar": [
+     {
+      "kelime": "tütlâ",
+      "yerine": "tilavet",
+      "resim": "Âyetler tilavet ediliyor."
+     },
+     {
+      "kelime": "esâtîr",
+      "yerine": "esatir (masal)",
+      "resim": "'Masal!' deyip kitabı fırlatıyor."
+     },
+     {
+      "kelime": "evvelîn",
+      "yerine": "evvel (öncekiler)",
+      "resim": "Kapakta 'EVVEL ZAMAN İÇİNDE'."
+     }
+    ],
+    "mealResmi": "Âyetlerimiz ona okunduğunda 'Öncekilerin masalları' der.",
+    "bag": "Fırlatan adamın burnuna kızgın bir damga yaklaşıyor."
+   },
+   "16": {
+    "anahtarlar": [
+     {
+      "kelime": "nesimühû",
+      "yerine": "vesm → damga (vesim)",
+      "resim": "Kızgın bir damga."
+     },
+     {
+      "kelime": "hurtûm",
+      "yerine": "hortum (burun)",
+      "resim": "Damga hortum gibi burnuna basılıyor."
+     }
+    ],
+    "mealResmi": "Onu burnunun üstünden damgalayacağız.",
+    "bag": "Damga yere düşüyor; bir bahçe kapısında yemin eden kardeşler."
+   },
+   "17": {
+    "anahtarlar": [
+     {
+      "kelime": "belevnâ",
+      "yerine": "bela → imtihan",
+      "resim": "İmtihan kâğıdı."
+     },
+     {
+      "kelime": "ashâbe-l-cenneh",
+      "yerine": "cennet (bahçe) sahipleri",
+      "resim": "Bahçe sahibi kardeşler."
+     },
+     {
+      "kelime": "yasrimunnehâ",
+      "yerine": "sarım (devşirmek)",
+      "resim": "Sabah olunca makasla devşireceklerine yemin ediyorlar."
+     }
+    ],
+    "mealResmi": "Biz onları, bahçe sahiplerini sınadığımız gibi sınadık; hani sabah bahçeyi devşireceklerine yemin etmişlerdi,",
+    "bag": "Yemin ederken 'inşallah' demiyorlar."
+   },
+   "18": {
+    "anahtarlar": [
+     {
+      "kelime": "lâ yestesnûn",
+      "yerine": "istisna",
+      "resim": "'İSTİSNA YOK' diyorlar; inşallah demiyorlar."
+     }
+    ],
+    "mealResmi": "istisna da etmiyorlardı.",
+    "bag": "Onlar uyurken bahçenin etrafında bir bela dolaşıyor."
+   },
+   "19": {
+    "anahtarlar": [
+     {
+      "kelime": "tâf",
+      "yerine": "tavaf (dolaşmak)",
+      "resim": "Bahçenin çevresinde tavaf eden bir fırtına."
+     },
+     {
+      "kelime": "nâimûn",
+      "yerine": "nimet? → uyku (nevm)",
+      "resim": "Kardeşler horul horul uyuyor."
+     }
+    ],
+    "mealResmi": "Onlar uyurken Rabbinden dolaşan bir bela bahçeyi sardı,",
+    "bag": "Sabah bahçe kapkara, kesilmiş gibi."
+   },
+   "20": {
+    "anahtarlar": [
+     {
+      "kelime": "sarîm",
+      "yerine": "sarım → kesilmiş, simsiyah",
+      "resim": "Bahçe kesilmiş ve kapkara."
+     }
+    ],
+    "mealResmi": "bahçe kesilmiş gibi simsiyah oldu.",
+    "bag": "Kardeşler uyanıp birbirine sesleniyor."
+   },
+   "21": {
+    "anahtarlar": [
+     {
+      "kelime": "tenâdev",
+      "yerine": "nida",
+      "resim": "Birbirine nida ediyorlar."
+     },
+     {
+      "kelime": "musbihîn",
+      "yerine": "sabah",
+      "resim": "Sabah erkenden."
+     }
+    ],
+    "mealResmi": "Sabah birbirlerine seslendiler:",
+    "bag": "'Haydi ekine erken gidelim!'"
+   },
+   "22": {
+    "anahtarlar": [
+     {
+      "kelime": "iğdû",
+      "yerine": "gadv → gündoğumu erken",
+      "resim": "'Erken çıkalım!'"
+     },
+     {
+      "kelime": "hars",
+      "yerine": "hasat (ekin)",
+      "resim": "Hasat tarlası."
+     },
+     {
+      "kelime": "sârimîn",
+      "yerine": "sarım (devşirmek)",
+      "resim": "Ellerinde budama makasları."
+     }
+    ],
+    "mealResmi": "'Devşirecekseniz erkenden ekininize gidin.'",
+    "bag": "Yolda fısıldaşarak yürüyorlar."
+   },
+   "23": {
+    "anahtarlar": [
+     {
+      "kelime": "intalakû",
+      "yerine": "talak → çıkıp gitmek",
+      "resim": "Kapıdan fırlıyorlar."
+     },
+     {
+      "kelime": "yetehâfetûn",
+      "yerine": "hafif fısıltı",
+      "resim": "Hafif hafif fısıldaşıyorlar."
+     }
+    ],
+    "mealResmi": "Fısıldaşarak yola koyuldular:",
+    "bag": "Fısıltı: 'Bugün hiçbir yoksul girmesin!'"
+   },
+   "24": {
+    "anahtarlar": [
+     {
+      "kelime": "yevm",
+      "yerine": "yevmiye (gün)",
+      "resim": "Herkes gündeliğini almak için sıraya girmiş; o gün hesap günü."
+     },
+     {
+      "kelime": "miskîn",
+      "yerine": "miskin",
+      "resim": "Kapıda miskin bir yoksul; kapı yüzüne kapanıyor."
+     }
+    ],
+    "mealResmi": "'Bugün hiçbir yoksul yanınıza girmesin.'",
+    "bag": "Kapıyı sürgülemeye kadir olduklarını sanıyorlar."
+   },
+   "25": {
+    "anahtarlar": [
+     {
+      "kelime": "hard",
+      "yerine": "hırs → engel",
+      "resim": "Hırsla kapıyı sürgülüyorlar."
+     },
+     {
+      "kelime": "kâdirîn",
+      "yerine": "kadir",
+      "resim": "'Buna kadiriz!' diye kaslarını gösteriyorlar."
+     }
+    ],
+    "mealResmi": "Engellemeye güçleri yeterek erkenden gittiler.",
+    "bag": "Bahçeye varınca kapkara tarlayı görüyorlar."
+   },
+   "26": {
+    "anahtarlar": [
+     {
+      "kelime": "raevhâ",
+      "yerine": "rey (görmek)",
+      "resim": "Kara tarlayı görüyorlar."
+     },
+     {
+      "kelime": "dâllûn",
+      "yerine": "dalalet (yolunu şaşırmak)",
+      "resim": "'Yolu şaşırdık!' diyorlar."
+     }
+    ],
+    "mealResmi": "Bahçeyi görünce 'Yolumuzu şaşırdık' dediler.",
+    "bag": "Sonra tabelayı okuyorlar: kendi bahçeleri."
+   },
+   "27": {
+    "anahtarlar": [
+     {
+      "kelime": "mahrûmûn",
+      "yerine": "mahrum",
+      "resim": "Tabela: 'MAHRUM'."
+     }
+    ],
+    "mealResmi": "'Hayır, biz mahrum bırakıldık.'",
+    "bag": "Kardeşlerin ortancası parmağını kaldırıyor."
+   },
+   "28": {
+    "anahtarlar": [
+     {
+      "kelime": "evsat",
+      "yerine": "vasat (ortanca)",
+      "resim": "Ortanca kardeş parmağını kaldırıyor."
+     },
+     {
+      "kelime": "elem",
+      "yerine": "elem (… değil mi?)",
+      "resim": "Yüzdeki elem bir soru işaretine dönüşüyor: 'Değil mi?'"
+     },
+     {
+      "kelime": "tüsebbihûn",
+      "yerine": "tesbih",
+      "resim": "Elinde tesbih: 'Tesbih edin demedim mi?'"
+     }
+    ],
+    "mealResmi": "İçlerinden en makulü 'Size tesbih etsenize dememiş miydim?' dedi.",
+    "bag": "Kardeşler tesbihi alıp başlarını eğiyor."
+   },
+   "29": {
+    "anahtarlar": [
+     {
+      "kelime": "sübhâne",
+      "yerine": "sübhanallah",
+      "resim": "Hep bir ağızdan 'Sübhânallah!'"
+     },
+     {
+      "kelime": "zâlimîn",
+      "yerine": "zalim",
+      "resim": "Göğüslerinde 'ZALİM' etiketi."
+     }
+    ],
+    "mealResmi": "'Rabbimizi tesbih ederiz, biz gerçekten zalimmişiz' dediler.",
+    "bag": "Sonra birbirlerini parmakla suçluyorlar."
+   },
+   "30": {
+    "anahtarlar": [
+     {
+      "kelime": "akbele",
+      "yerine": "ikbal → yönelmek",
+      "resim": "Birbirlerine dönüyorlar."
+     },
+     {
+      "kelime": "yetelâvemûn",
+      "yerine": "levm → kınamak (levm)",
+      "resim": "Parmaklar birbirini kınıyor."
+     }
+    ],
+    "mealResmi": "Birbirlerine dönüp kınamaya başladılar.",
+    "bag": "Başlarını dövüp bağırıyorlar: 'Vay bize!'"
+   },
+   "31": {
+    "anahtarlar": [
+     {
+      "kelime": "yâ veylenâ",
+      "yerine": "vay",
+      "resim": "'VAY BİZE!'"
+     },
+     {
+      "kelime": "tâğîn",
+      "yerine": "tağut, taşkın",
+      "resim": "Taşkın bir nehir gibi azmışız."
+     }
+    ],
+    "mealResmi": "'Vay bize! Biz azgınmışız' dediler.",
+    "bag": "Başlarını kaldırıp daha hayırlı bir bahçe umuyorlar."
+   },
+   "32": {
+    "anahtarlar": [
+     {
+      "kelime": "yübdilena",
+      "yerine": "bedel",
+      "resim": "Kara bahçenin yerine bir bedel."
+     },
+     {
+      "kelime": "hayr",
+      "yerine": "hayır",
+      "resim": "Üstünde 'HAYIRLI' yazan parlak bir etiket."
+     },
+     {
+      "kelime": "râğıbûn",
+      "yerine": "rağbet",
+      "resim": "Bütün rağbetleri Rablerine."
+     }
+    ],
+    "mealResmi": "'Belki Rabbimiz bize yerine daha hayırlısını verir; biz Rabbimize yöneliyoruz.'",
+    "bag": "Kara bahçenin üstünde tabela: 'AZAP BÖYLEDİR'."
+   },
+   "33": {
+    "anahtarlar": [
+     {
+      "kelime": "'azâb",
+      "yerine": "azap",
+      "resim": "Tabela: 'AZAP BÖYLE'."
+     },
+     {
+      "kelime": "âhira · ekber",
+      "yerine": "ahiret, ekber (en büyük)",
+      "resim": "Arkasında dev bir kapı: 'AHİRET AZABI DAHA BÜYÜK'."
+     }
+    ],
+    "mealResmi": "İşte azap böyledir; ahiret azabı ise daha büyüktür; keşke bilselerdi.",
+    "bag": "Öbür yanda takva sahiplerine nimet bahçeleri."
+   },
+   "34": {
+    "anahtarlar": [
+     {
+      "kelime": "müttekîn",
+      "yerine": "takva",
+      "resim": "Takva sahipleri."
+     },
+     {
+      "kelime": "cennâti-n-na'îm",
+      "yerine": "cennet, nimet",
+      "resim": "Nimet dolu bahçeler."
+     }
+    ],
+    "mealResmi": "Takva sahiplerine Rableri katında nimet bahçeleri var.",
+    "bag": "Bahçe kapısında iki grup: teslim olanlar ve suçlular."
+   },
+   "35": {
+    "anahtarlar": [
+     {
+      "kelime": "müslimîn",
+      "yerine": "müslim, teslim",
+      "resim": "Teslim olanların grubu."
+     },
+     {
+      "kelime": "mücrimîn",
+      "yerine": "cürüm",
+      "resim": "Cürümlü suçlular."
+     }
+    ],
+    "mealResmi": "Teslim olanları suçlular gibi tutar mıyız?",
+    "bag": "Hakem düdüğü: 'Nasıl hüküm veriyorsunuz?'"
+   },
+   "36": {
+    "anahtarlar": [
+     {
+      "kelime": "mâ leküm",
+      "yerine": "ma leküm → ne oluyor size?",
+      "resim": "'NE OLUYOR SİZE?'"
+     },
+     {
+      "kelime": "tahkümûn",
+      "yerine": "hüküm",
+      "resim": "Hâkim tokmağını ters tutuyorlar."
+     }
+    ],
+    "mealResmi": "Neyiniz var, nasıl hüküm veriyorsunuz?",
+    "bag": "Ellerinde okudukları garip bir kitap."
+   },
+   "37": {
+    "anahtarlar": [
+     {
+      "kelime": "kitâb",
+      "yerine": "kitap",
+      "resim": "Garip bir kitap."
+     },
+     {
+      "kelime": "tedrusûn",
+      "yerine": "ders",
+      "resim": "Kitaptan ders çalışıyorlar."
+     }
+    ],
+    "mealResmi": "Yoksa size ait bir kitap var da onda mı okuyorsunuz?",
+    "bag": "Kitabın içinde: 'BEĞENDİĞİNİZ HER ŞEY SİZİN'."
+   },
+   "38": {
+    "anahtarlar": [
+     {
+      "kelime": "tehayyerûn",
+      "yerine": "hayır, ihtiyar (seçmek)",
+      "resim": "Kitapta: 'BEĞENDİĞİNİZİ SEÇİN'."
+     }
+    ],
+    "mealResmi": "Beğendiğiniz her şey o kitapta sizin için mi var?",
+    "bag": "Kitabın arkasında kıyamete kadar geçerli bir yemin senedi."
+   },
+   "39": {
+    "anahtarlar": [
+     {
+      "kelime": "eymân",
+      "yerine": "yemin",
+      "resim": "Yemin senedi."
+     },
+     {
+      "kelime": "bâliğa",
+      "yerine": "baliğ → ulaşan",
+      "resim": "Senet kıyamete kadar uzanıyor."
+     },
+     {
+      "kelime": "yevmi-l-kıyâme",
+      "yerine": "kıyamet",
+      "resim": "Senedin son tarihi: 'KIYAMET GÜNÜ'."
+     }
+    ],
+    "mealResmi": "Yoksa elinizde kıyamete kadar geçerli, ne hükmederseniz sizin olacağına dair bizden yeminler mi var?",
+    "bag": "Senedin altında kefil imzası boş."
+   },
+   "40": {
+    "anahtarlar": [
+     {
+      "kelime": "selhüm",
+      "yerine": "sual",
+      "resim": "'Sor onlara!'"
+     },
+     {
+      "kelime": "za'îm",
+      "yerine": "zaim → kefil (lider)",
+      "resim": "Kefil imzası yerinde kimse yok."
+     }
+    ],
+    "mealResmi": "Sor onlara: bunun kefili hangisi?",
+    "bag": "Kefil yerine putlar getiriliyor."
+   },
+   "41": {
+    "anahtarlar": [
+     {
+      "kelime": "şürakâ'",
+      "yerine": "şirket (ortaklar)",
+      "resim": "Ortak diye putlar getiriliyor."
+     },
+     {
+      "kelime": "sâdikîn",
+      "yerine": "sadık",
+      "resim": "'Sadıksanız getirin!'"
+     }
+    ],
+    "mealResmi": "Yoksa ortakları mı var? Doğruysalar ortaklarını getirsinler.",
+    "bag": "O gün işler zorlaşıyor; incik açılıyor, herkes secdeye çağrılıyor."
+   },
+   "42": {
+    "anahtarlar": [
+     {
+      "kelime": "yevm",
+      "yerine": "yevmiye (gün)",
+      "resim": "Herkes gündeliğini almak için sıraya girmiş; o gün hesap günü."
+     },
+     {
+      "kelime": "sâk",
+      "yerine": "saka → incik (baldır)",
+      "resim": "Paçalar sıvanmış, incik açılmış: iş zorlaştı."
+     },
+     {
+      "kelime": "sücûd",
+      "yerine": "secde",
+      "resim": "Secdeye çağrılıyorlar ama belleri bükülmüyor."
+     }
+    ],
+    "mealResmi": "O gün incik açılır, secdeye çağrılırlar ama güç yetiremezler.",
+    "bag": "Belleri tahta gibi; gözleri yere düşmüş."
+   },
+   "43": {
+    "anahtarlar": [
+     {
+      "kelime": "hâşi'a",
+      "yerine": "huşu → zillet",
+      "resim": "Gözler yere düşmüş."
+     },
+     {
+      "kelime": "zille",
+      "yerine": "zillet",
+      "resim": "Zillet onları sarıyor."
+     },
+     {
+      "kelime": "sâlimûn",
+      "yerine": "salim (sağlam)",
+      "resim": "Oysa sağlamken de çağrılmışlardı."
+     }
+    ],
+    "mealResmi": "Gözleri düşük, zillet onları sarar; oysa sağlamken de secdeye çağrılıyorlardı.",
+    "bag": "Bir merdiven basamak basamak aşağı iniyor."
+   },
+   "44": {
+    "anahtarlar": [
+     {
+      "kelime": "zernî",
+      "yerine": "zer → bırak",
+      "resim": "'Onu bana bırak.'"
+     },
+     {
+      "kelime": "hadîs",
+      "yerine": "hadis (söz)",
+      "resim": "Söz kâğıdına kezzap dökülüyor."
+     },
+     {
+      "kelime": "nestedricühüm",
+      "yerine": "derece, tedrici",
+      "resim": "Merdivenden derece derece aşağı iniyorlar."
+     }
+    ],
+    "mealResmi": "Bu sözü yalanlayanı bana bırak; onları bilmedikleri yerden derece derece yakalayacağız.",
+    "bag": "Merdivenin dibinde sağlam bir tuzak."
+   },
+   "45": {
+    "anahtarlar": [
+     {
+      "kelime": "ümlî",
+      "yerine": "mühlet",
+      "resim": "Kum saati: 'MÜHLET'."
+     },
+     {
+      "kelime": "keyd metîn",
+      "yerine": "keyd (tuzak), metin (sağlam)",
+      "resim": "Çelik gibi metin bir tuzak."
+     }
+    ],
+    "mealResmi": "Onlara mühlet veriyorum; tuzağım sağlamdır.",
+    "bag": "Tuzağın yanında bir fatura: 'Senden ücret mi istendi?'"
+   },
+   "46": {
+    "anahtarlar": [
+     {
+      "kelime": "ecr",
+      "yerine": "ecir (ücret)",
+      "resim": "Fatura: 'ÜCRET'."
+     },
+     {
+      "kelime": "mağram · müskalûn",
+      "yerine": "gramaj, sıklet (ağır borç)",
+      "resim": "Borç yükünün altında eziliyorlar mı?"
+     }
+    ],
+    "mealResmi": "Yoksa onlardan bir ücret istiyorsun da borç yükünden mi eziliyorlar?",
+    "bag": "Faturanın yanında gizli bir defter."
+   },
+   "47": {
+    "anahtarlar": [
+     {
+      "kelime": "ğayb",
+      "yerine": "gayp",
+      "resim": "Kilitli gayp defteri."
+     },
+     {
+      "kelime": "yektübûn",
+      "yerine": "kitabet (yazmak)",
+      "resim": "Onlar mı yazıyor? Kalem ellerinde değil."
+     }
+    ],
+    "mealResmi": "Yoksa gayb onların yanında da onlar mı yazıyor?",
+    "bag": "Defterin yanında bir balık figürü: 'Sabret'."
+   },
+   "48": {
+    "anahtarlar": [
+     {
+      "kelime": "isbir",
+      "yerine": "sabır",
+      "resim": "Kum saati: 'SABIR'."
+     },
+     {
+      "kelime": "sâhibi-l-hût",
+      "yerine": "hut → balık",
+      "resim": "Bir balık figürü; sahibi görünmüyor."
+     },
+     {
+      "kelime": "mekzûm",
+      "yerine": "kazım → öfkesini yutmuş",
+      "resim": "Balığın karnında yutulmuş bir öfke."
+     }
+    ],
+    "mealResmi": "Rabbinin hükmüne sabret; öfkeyle nida eden balık sahibi gibi olma.",
+    "bag": "Balık bir kıyıya bir şey bırakıyor; ıssız bir sahil."
+   },
+   "49": {
+    "anahtarlar": [
+     {
+      "kelime": "ni'met",
+      "yerine": "nimet",
+      "resim": "Kıyıya nimet dalgası yetişiyor."
+     },
+     {
+      "kelime": "'arâ'",
+      "yerine": "ara → ıssız, çıplak arazi",
+      "resim": "Çıplak, ıssız bir arazi."
+     },
+     {
+      "kelime": "mezmûm",
+      "yerine": "zem (kınanmış)",
+      "resim": "Kınama damgası vurulmayacak."
+     }
+    ],
+    "mealResmi": "Rabbinden bir nimet yetişmeseydi, kınanmış olarak ıssız bir yere atılacaktı.",
+    "bag": "Kıyıda bir seçim mührü: 'SEÇİLDİ'."
+   },
+   "50": {
+    "anahtarlar": [
+     {
+      "kelime": "ictebâhu",
+      "yerine": "ictiba → seçmek (müctebâ)",
+      "resim": "'SEÇİLDİ' mührü."
+     },
+     {
+      "kelime": "sâlihîn",
+      "yerine": "salih",
+      "resim": "'SALİHLERDEN' yazısı."
+     }
+    ],
+    "mealResmi": "Rabbi onu seçti ve salihlerden kıldı.",
+    "bag": "Kıyıdan uzakta inkârcılar gözlerini dikmiş bakıyor."
+   },
+   "51": {
+    "anahtarlar": [
+     {
+      "kelime": "yüzlikûneke",
+      "yerine": "zelil, kaydırmak (izlâk)",
+      "resim": "Bakışlarıyla ayağını kaydırmak istiyorlar."
+     },
+     {
+      "kelime": "ebsâr",
+      "yerine": "basar (göz)",
+      "resim": "Gözleri dürbün gibi dikilmiş."
+     },
+     {
+      "kelime": "mecnûn",
+      "yerine": "mecnun",
+      "resim": "'Mecnun!' diye bağırıyorlar."
+     }
+    ],
+    "mealResmi": "İnkârcılar öğüdü duyunca neredeyse seni gözleriyle devireceklerdi; 'O bir mecnun' diyorlar.",
+    "bag": "Bağırışların üstünde bütün âlemlere asılmış bir öğüt."
+   },
+   "52": {
+    "anahtarlar": [
+     {
+      "kelime": "zikr",
+      "yerine": "zikir (öğüt)",
+      "resim": "Öğüt broşürü."
+     },
+     {
+      "kelime": "'âlemîn",
+      "yerine": "alem (bayrak direği)",
+      "resim": "Her âlemin direğine bir broşür asılıyor."
+     }
+    ],
+    "mealResmi": "Oysa o âlemler için bir öğütten başka bir şey değildir.",
+    "bag": ""
+   }
+  }
+ },
+ "69": {
+  "adResmi": "Hâkka 'gerçekleşecek olan' demek: kaçınılmaz, gerçek gün.",
+  "giris": "Bir ÇÖP (69) kamyonu bütün sahte şeyleri götürüyor; geriye yalnız HAKK kalıyor.",
+  "ayetler": {
+   "1": {
+    "anahtarlar": [
+     {
+      "kelime": "el-hâkka",
+      "yerine": "hak (gerçek)",
+      "resim": "Dev bir damga: 'HAKK'."
+     }
+    ],
+    "mealResmi": "Gerçekleşecek olan!",
+    "bag": "Damganın altında soru: 'Nedir?'"
+   },
+   "2": {
+    "anahtarlar": [
+     {
+      "kelime": "me-l-hâkka",
+      "yerine": "ne hak?",
+      "resim": "Tabela: 'NEDİR O HAKK?'"
+     }
+    ],
+    "mealResmi": "Nedir o gerçekleşecek olan?",
+    "bag": "Tabelanın önünde omuzlarını kaldırıyorsun."
+   },
+   "3": {
+    "anahtarlar": [
+     {
+      "kelime": "mâ edrâke",
+      "yerine": "ne dersin, ne bildin",
+      "resim": "Omuzlarını kaldırıyorsun: 'Nereden bileyim?'"
+     }
+    ],
+    "mealResmi": "Gerçekleşecek olanın ne olduğunu sen nereden bileceksin?",
+    "bag": "İki kavim kapıya vuran felaketi yalanlıyor."
+   },
+   "4": {
+    "anahtarlar": [
+     {
+      "kelime": "kezzebe",
+      "yerine": "kezzap (yalanlamak)",
+      "resim": "Yazının üstüne kezzap dökülüyor: yalanlama."
+     },
+     {
+      "kelime": "semûd · 'âd",
+      "yerine": "semt → Semûd, âdet → Âd",
+      "resim": "Kayalara oyulmuş Semûd semti ve dev Âd kavmi."
+     },
+     {
+      "kelime": "kâria",
+      "yerine": "kar-ya (kapıyı çarpan)",
+      "resim": "Kapıya dev tokmak: GÜM!"
+     }
+    ],
+    "mealResmi": "Semûd ve Âd kapıyı çarpan felaketi yalanladı.",
+    "bag": "Semûd'un üstünde korkunç bir ses patlıyor."
+   },
+   "5": {
+    "anahtarlar": [
+     {
+      "kelime": "ühlikû",
+      "yerine": "helak",
+      "resim": "Helak damgası."
+     },
+     {
+      "kelime": "tâğiye",
+      "yerine": "tağut, taşkın (azgın ses)",
+      "resim": "Taşkın, sınırı aşan bir çığlık."
+     }
+    ],
+    "mealResmi": "Semûd, o azgın sesle helak edildi.",
+    "bag": "Âd'ın üstünde uğuldayan buz gibi bir fırtına."
+   },
+   "6": {
+    "anahtarlar": [
+     {
+      "kelime": "rîh",
+      "yerine": "rüzgâr (rîh)",
+      "resim": "Buz gibi rüzgâr."
+     },
+     {
+      "kelime": "sarsar",
+      "yerine": "sarsar → sarsan",
+      "resim": "Her şeyi sarsan uğultulu fırtına."
+     },
+     {
+      "kelime": "'âtiye",
+      "yerine": "atik → azgın",
+      "resim": "Atik, dizginsiz."
+     }
+    ],
+    "mealResmi": "Âd ise uğultulu, azgın bir rüzgârla helak edildi.",
+    "bag": "Fırtına bir takvimde yedi gece sekiz gün boyunca esiyor."
+   },
+   "7": {
+    "anahtarlar": [
+     {
+      "kelime": "seb' · semâniye",
+      "yerine": "seb (yedi), semaniye (sekiz)",
+      "resim": "Takvimde 7 gece, 8 gün."
+     },
+     {
+      "kelime": "husûm",
+      "yerine": "husum → peş peşe",
+      "resim": "Günler peş peşe, ara vermeden."
+     },
+     {
+      "kelime": "a'câz nahl",
+      "yerine": "acuze, nahıl → hurma kütükleri",
+      "resim": "İnsanlar içi boş hurma kütükleri gibi yerde."
+     }
+    ],
+    "mealResmi": "Onu üstlerine yedi gece sekiz gün peş peşe musallat etti; onları içi boş hurma kütükleri gibi yere serilmiş görürdün.",
+    "bag": "Kütüklerin arasında bir kalıntı arıyorsun."
+   },
+   "8": {
+    "anahtarlar": [
+     {
+      "kelime": "bâkiye",
+      "yerine": "baki (kalıntı)",
+      "resim": "Büyüteçle bakıyorsun: hiçbir kalıntı yok."
+     }
+    ],
+    "mealResmi": "Onlardan bir kalıntı görüyor musun?",
+    "bag": "Büyüteçte altın maskeli bir firavun ve ters dönmüş şehirler."
+   },
+   "9": {
+    "anahtarlar": [
+     {
+      "kelime": "fir'avn",
+      "yerine": "Firavun",
+      "resim": "Altın maskeli bir firavun."
+     },
+     {
+      "kelime": "mü'tefikât",
+      "yerine": "ifk → alt üst edilmiş",
+      "resim": "Alt üst olmuş şehirler."
+     },
+     {
+      "kelime": "hâtıe",
+      "yerine": "hata",
+      "resim": "Hepsinin üstünde 'HATA' damgası."
+     }
+    ],
+    "mealResmi": "Firavun, öncekiler ve alt üst edilen şehirler hep o hatayı işlediler.",
+    "bag": "Elçi mektubunu yırtıp atıyorlar."
+   },
+   "10": {
+    "anahtarlar": [
+     {
+      "kelime": "'asav",
+      "yerine": "isyan",
+      "resim": "İsyan bayrağı."
+     },
+     {
+      "kelime": "resûl",
+      "yerine": "resul (elçi)",
+      "resim": "Yırtılan elçilik mektubu; elçi görünmüyor."
+     },
+     {
+      "kelime": "râbiye",
+      "yerine": "rabıta → artan, şiddetli",
+      "resim": "Şiddeti artan bir kıskaç onları yakalıyor."
+     }
+    ],
+    "mealResmi": "Rablerinin elçisine isyan ettiler; O da onları şiddetle yakaladı.",
+    "bag": "Kıskacın altından sular yükselmeye başlıyor."
+   },
+   "11": {
+    "anahtarlar": [
+     {
+      "kelime": "tağâ",
+      "yerine": "tuğyan (taşmak)",
+      "resim": "Sular taşıyor."
+     },
+     {
+      "kelime": "câriye",
+      "yerine": "cari (akan) → gemi",
+      "resim": "Suların üstünde akıp giden bir gemi."
+     }
+    ],
+    "mealResmi": "Su taştığında sizi akıp giden gemide taşıdık,",
+    "bag": "Gemi bir hatıra defterine dönüşüyor."
+   },
+   "12": {
+    "anahtarlar": [
+     {
+      "kelime": "tezkira",
+      "yerine": "tezkere (öğüt)",
+      "resim": "Hatıra tezkeresi."
+     },
+     {
+      "kelime": "üzün vâ'iye",
+      "yerine": "üzüm → kulak (üzün), vaaz",
+      "resim": "Bir kulak vaazı dinleyip belliyor."
+     }
+    ],
+    "mealResmi": "onu size bir öğüt yapalım ve belleyen kulaklar bellesin diye.",
+    "bag": "Kulağa bir boru sesi çarpıyor."
+   },
+   "13": {
+    "anahtarlar": [
+     {
+      "kelime": "nüfiha",
+      "yerine": "nefha → üflemek",
+      "resim": "Tek bir üfleme."
+     },
+     {
+      "kelime": "sûr",
+      "yerine": "sur (boru)",
+      "resim": "Gökten dev bir boru sesi; kimse görünmüyor."
+     },
+     {
+      "kelime": "vâhide",
+      "yerine": "vahit (tek)",
+      "resim": "Yalnız bir kez: 1."
+     }
+    ],
+    "mealResmi": "Sûr'a tek bir üfleme üflendiğinde,",
+    "bag": "Ses çarpınca yer ve dağlar havaya kalkıyor."
+   },
+   "14": {
+    "anahtarlar": [
+     {
+      "kelime": "humilet",
+      "yerine": "hamal (taşınmak)",
+      "resim": "Yer ve dağlar hamal sırtında gibi kaldırılıyor."
+     },
+     {
+      "kelime": "dükketâ",
+      "yerine": "dek dek (dövülmek)",
+      "resim": "Birbirine çarpılıp dek dek dövülüyor."
+     }
+    ],
+    "mealResmi": "yer ve dağlar kaldırılıp bir çarpışta darmadağın edildiğinde,",
+    "bag": "O anda vuku bulacak olan vuku buluyor."
+   },
+   "15": {
+    "anahtarlar": [
+     {
+      "kelime": "yevm",
+      "yerine": "yevmiye (gün)",
+      "resim": "Herkes gündeliğini almak için sıraya girmiş; o gün hesap günü."
+     },
+     {
+      "kelime": "vâkı'a",
+      "yerine": "vaka",
+      "resim": "Manşet: 'VAKA GERÇEKLEŞTİ'."
+     }
+    ],
+    "mealResmi": "işte o gün olacak olan olmuştur.",
+    "bag": "Başını kaldırınca gök yarılmış, sarkıyor."
+   },
+   "16": {
+    "anahtarlar": [
+     {
+      "kelime": "inşakkat",
+      "yerine": "şak! (yarılmak)",
+      "resim": "Gök şak diye yarılıyor."
+     },
+     {
+      "kelime": "vâhiye",
+      "yerine": "vahi → gevşek, sarkık",
+      "resim": "Gök eski bir perde gibi sarkmış."
+     }
+    ],
+    "mealResmi": "Gök yarılmıştır; o gün o gevşek ve sarkıktır.",
+    "bag": "Göğün kenarlarında ışıklar, en üstte yüce bir taht."
+   },
+   "17": {
+    "anahtarlar": [
+     {
+      "kelime": "erca'",
+      "yerine": "ırk → kenar (eteğe)",
+      "resim": "Göğün kenarlarında sıra sıra ışık; yalnız kanat hışırtısı."
+     },
+     {
+      "kelime": "'arş",
+      "yerine": "arş (en yüce taht)",
+      "resim": "En üstte yüce bir taht; kimse tasvir edilmiyor."
+     },
+     {
+      "kelime": "semâniye",
+      "yerine": "semaniye (sekiz)",
+      "resim": "Tahtın altında sekiz ışık sütunu."
+     }
+    ],
+    "mealResmi": "Melekler onun kenarlarındadır; o gün Rabbinin Arşını üstlerinde sekiz taşır.",
+    "bag": "Tahtın önünde herkes bir sergiye çıkarılıyor."
+   },
+   "18": {
+    "anahtarlar": [
+     {
+      "kelime": "tü'radûn",
+      "yerine": "arz (sunulmak)",
+      "resim": "Herkes bir sergiye arz ediliyor."
+     },
+     {
+      "kelime": "hâfiye",
+      "yerine": "hafi (gizli)",
+      "resim": "Hiçbir gizli köşe kalmıyor."
+     }
+    ],
+    "mealResmi": "O gün arz olunursunuz; hiçbir gizliniz saklı kalmaz.",
+    "bag": "Birine kitabı sağ elinden veriliyor; sevinçle havaya kaldırıyor."
+   },
+   "19": {
+    "anahtarlar": [
+     {
+      "kelime": "yemîn",
+      "yerine": "yemin (sağ el)",
+      "resim": "Kitap sağ ele veriliyor."
+     },
+     {
+      "kelime": "hâümu-kraû",
+      "yerine": "haydi okuyun",
+      "resim": "'Hâ! Alın okuyun!' diye kitabı herkese uzatıyor."
+     },
+     {
+      "kelime": "kitâbiyeh",
+      "yerine": "kitap",
+      "resim": "Kitabın kapağı ışıl ışıl."
+     }
+    ],
+    "mealResmi": "Kitabı sağından verilen 'Alın, kitabımı okuyun' der.",
+    "bag": "Kitabı uzatırken eski bir sezgisini anlatıyor."
+   },
+   "20": {
+    "anahtarlar": [
+     {
+      "kelime": "zanentü",
+      "yerine": "zan (sezmek)",
+      "resim": "Kafasında bir sezgi balonu."
+     },
+     {
+      "kelime": "mülâk",
+      "yerine": "mülakat (kavuşmak)",
+      "resim": "Balonda: 'HESABIMLA MÜLAKAT'."
+     },
+     {
+      "kelime": "hisâbiyeh",
+      "yerine": "hesap",
+      "resim": "Hesap dosyası hazır."
+     }
+    ],
+    "mealResmi": "'Hesabıma kavuşacağımı zaten biliyordum.'",
+    "bag": "Kavuştuğu hayat razı ve mutlu."
+   },
+   "21": {
+    "anahtarlar": [
+     {
+      "kelime": "'îşe",
+      "yerine": "yaşam (maişet)",
+      "resim": "Güzel bir yaşam."
+     },
+     {
+      "kelime": "râdiye",
+      "yerine": "razı",
+      "resim": "Yüzü razı, gülüyor."
+     }
+    ],
+    "mealResmi": "Artık o hoşnut bir hayattadır,",
+    "bag": "Hayatı bulutların üstünde bir bahçede."
+   },
+   "22": {
+    "anahtarlar": [
+     {
+      "kelime": "cennet 'âliye",
+      "yerine": "cennet, âli (yüce)",
+      "resim": "Bulutların üstünde en âli bahçe."
+     }
+    ],
+    "mealResmi": "yüce bir cennette;",
+    "bag": "Dallardaki meyveler eline kadar sarkıyor."
+   },
+   "23": {
+    "anahtarlar": [
+     {
+      "kelime": "kutûf",
+      "yerine": "kutu → meyve salkımı (katf)",
+      "resim": "Meyve salkımları kutu kutu."
+     },
+     {
+      "kelime": "dâniye",
+      "yerine": "dani → yakın, sarkık",
+      "resim": "Salkımlar eline kadar sarkıyor."
+     }
+    ],
+    "mealResmi": "meyveleri eğilip sarkmıştır.",
+    "bag": "Bir sofra kuruluyor: 'Afiyetle yiyin.'"
+   },
+   "24": {
+    "anahtarlar": [
+     {
+      "kelime": "külû veşrabû",
+      "yerine": "kül (ye), şerbet (iç)",
+      "resim": "Sofrada yemek ve şerbet."
+     },
+     {
+      "kelime": "henîen",
+      "yerine": "hani → afiyet (hanî)",
+      "resim": "'Afiyet olsun!' yazılı peçete."
+     },
+     {
+      "kelime": "eyyâmi-l-hâliye",
+      "yerine": "eyyam, hali (geçmiş günler)",
+      "resim": "Geçmiş günlerin takvim yaprakları sofra örtüsü olmuş."
+     }
+    ],
+    "mealResmi": "'Geçmiş günlerde önden gönderdiklerinize karşılık afiyetle yiyin, için.'",
+    "bag": "Öbür yanda kitabı sol elinden verilen biri."
+   },
+   "25": {
+    "anahtarlar": [
+     {
+      "kelime": "şimâl",
+      "yerine": "şimal (sol)",
+      "resim": "Kitap sol ele veriliyor."
+     },
+     {
+      "kelime": "yâ leytenî",
+      "yerine": "ya leyte → keşke",
+      "resim": "Adam iç çekiyor: 'Keşke!'"
+     },
+     {
+      "kelime": "kitâbiyeh",
+      "yerine": "kitap",
+      "resim": "Kapkara kapaklı bir kitap."
+     }
+    ],
+    "mealResmi": "Kitabı solundan verilen ise 'Keşke kitabım bana verilmeseydi' der,",
+    "bag": "Kitabı açmadan hesabından kaçıyor."
+   },
+   "26": {
+    "anahtarlar": [
+     {
+      "kelime": "lem edri",
+      "yerine": "idrak → bilmemek",
+      "resim": "'Keşke idrak etmeseydim!'"
+     },
+     {
+      "kelime": "hisâbiyeh",
+      "yerine": "hesap",
+      "resim": "Hesap dosyasına bakmıyor."
+     }
+    ],
+    "mealResmi": "'Hesabımın ne olduğunu hiç bilmeseydim.'",
+    "bag": "Ölümün her şeyi bitirmesini diliyor."
+   },
+   "27": {
+    "anahtarlar": [
+     {
+      "kelime": "yâ leytehâ",
+      "yerine": "keşke",
+      "resim": "'Keşke!'"
+     },
+     {
+      "kelime": "kâdiye",
+      "yerine": "kadı → işi bitiren",
+      "resim": "Kadı tokmağı: 'DAVA KAPANDI' olsaydı."
+     }
+    ],
+    "mealResmi": "'Keşke ölüm her şeyi bitirseydi.'",
+    "bag": "Mal torbası elinde boş sallanıyor."
+   },
+   "28": {
+    "anahtarlar": [
+     {
+      "kelime": "mâ ağnâ",
+      "yerine": "gani → fayda",
+      "resim": "Torba hiç fayda etmiyor."
+     },
+     {
+      "kelime": "mâliyeh",
+      "yerine": "mal",
+      "resim": "Mal torbası bomboş."
+     }
+    ],
+    "mealResmi": "'Malım bana fayda vermedi.'",
+    "bag": "Başındaki taç yere düşüp kırılıyor."
+   },
+   "29": {
+    "anahtarlar": [
+     {
+      "kelime": "heleke",
+      "yerine": "helak",
+      "resim": "Taç helak oluyor."
+     },
+     {
+      "kelime": "sultâniyeh",
+      "yerine": "sultan",
+      "resim": "Kırılan sultan tacı."
+     }
+    ],
+    "mealResmi": "'Gücüm de yok olup gitti.'",
+    "bag": "Bir ses: 'Yakalayın, bağlayın!'"
+   },
+   "30": {
+    "anahtarlar": [
+     {
+      "kelime": "huzûhu",
+      "yerine": "hız → yakalamak (ahz)",
+      "resim": "Hızla yakalanıyor."
+     },
+     {
+      "kelime": "ğullûh",
+      "yerine": "gulyabani? → gul (bukağı)",
+      "resim": "Boynuna bukağı geçiriliyor."
+     }
+    ],
+    "mealResmi": "'Onu yakalayın ve bağlayın!'",
+    "bag": "Bağlanınca alevli çukura sürükleniyor."
+   },
+   "31": {
+    "anahtarlar": [
+     {
+      "kelime": "sümme",
+      "yerine": "sümme (sonra)",
+      "resim": "Saatin yelkovanı bir tur atıyor: 'Sonra…'"
+     },
+     {
+      "kelime": "cahîm",
+      "yerine": "cehennem",
+      "resim": "Alevli, dipsiz bir çukur."
+     },
+     {
+      "kelime": "sallûh",
+      "yerine": "salâ (ateşe atmak)",
+      "resim": "Ateşe salınıyor."
+     }
+    ],
+    "mealResmi": "'Sonra cehenneme atın!'",
+    "bag": "Çukurun kenarında yetmiş arşınlık bir zincir."
+   },
+   "32": {
+    "anahtarlar": [
+     {
+      "kelime": "silsile",
+      "yerine": "silsile (zincir)",
+      "resim": "Uzun bir zincir silsilesi."
+     },
+     {
+      "kelime": "seb'ûne zirâ'",
+      "yerine": "seb'in (yetmiş), zira",
+      "resim": "Zincirin üstünde metre: 70 arşın."
+     },
+     {
+      "kelime": "usluküh",
+      "yerine": "sülük → geçirmek",
+      "resim": "Zincir sülük gibi sarılıyor."
+     }
+    ],
+    "mealResmi": "'Sonra onu boyu yetmiş arşın bir zincire geçirin!'",
+    "bag": "Zincirin sebebi: yüce Allah'a inanmamış."
+   },
+   "33": {
+    "anahtarlar": [
+     {
+      "kelime": "lâ yü'min",
+      "yerine": "iman",
+      "resim": "Kalbinde iman ampulü sönük."
+     },
+     {
+      "kelime": "'azîm",
+      "yerine": "azim, azamet",
+      "resim": "Azametli bir isim, ama önünde eğilmemiş."
+     }
+    ],
+    "mealResmi": "Çünkü o yüce Allah'a inanmıyordu,",
+    "bag": "Kapıda aç bir yoksul; adam kimseyi teşvik etmemiş."
+   },
+   "34": {
+    "anahtarlar": [
+     {
+      "kelime": "yehuddu",
+      "yerine": "hadd → teşvik",
+      "resim": "Kimseyi teşvik etmiyor."
+     },
+     {
+      "kelime": "ta'âm",
+      "yerine": "taam (yemek)",
+      "resim": "Boş bir tabak."
+     },
+     {
+      "kelime": "miskîn",
+      "yerine": "miskin",
+      "resim": "Kapıda miskin bir yoksul."
+     }
+    ],
+    "mealResmi": "yoksulu doyurmaya teşvik etmiyordu.",
+    "bag": "Bugün onun yanında ne bir dost ne bir candan."
+   },
+   "35": {
+    "anahtarlar": [
+     {
+      "kelime": "el-yevm",
+      "yerine": "yevm (gün)",
+      "resim": "Takvimde 'BUGÜN'."
+     },
+     {
+      "kelime": "hamîm",
+      "yerine": "hamim → candan dost (sıcak)",
+      "resim": "Sıcak bir dost eli yok; yanındaki sandalye boş."
+     }
+    ],
+    "mealResmi": "Bugün burada onun bir dostu yok,",
+    "bag": "Tabağında yalnız irin."
+   },
+   "36": {
+    "anahtarlar": [
+     {
+      "kelime": "ta'âm",
+      "yerine": "taam (yemek)",
+      "resim": "Tabak."
+     },
+     {
+      "kelime": "ğıslîn",
+      "yerine": "gasil → yıkantı, irin",
+      "resim": "Tabakta yara yıkantısı."
+     }
+    ],
+    "mealResmi": "yara irininden başka yiyeceği de yok.",
+    "bag": "O tabaktan yalnız 'HATA' etiketliler yiyor."
+   },
+   "37": {
+    "anahtarlar": [
+     {
+      "kelime": "hâtiûn",
+      "yerine": "hata",
+      "resim": "Göğüslerinde 'HATA' etiketi."
+     }
+    ],
+    "mealResmi": "Onu ancak günahkârlar yer.",
+    "bag": "Gözlerini açıyorsun: gördüğün her şeye yemin."
+   },
+   "38": {
+    "anahtarlar": [
+     {
+      "kelime": "uksimu",
+      "yerine": "kasem (yemin)",
+      "resim": "'Yemin ederim!'"
+     },
+     {
+      "kelime": "tübsırûn",
+      "yerine": "basar (görmek)",
+      "resim": "Açık gözle gördüğün her şey."
+     }
+    ],
+    "mealResmi": "Gördüklerinize yemin ederim,",
+    "bag": "Gözlerini kapayınca görmediklerin de orada."
+   },
+   "39": {
+    "anahtarlar": [
+     {
+      "kelime": "mâ lâ tübsırûn",
+      "yerine": "basar değil (görülmeyen)",
+      "resim": "Gözü kapalı; görünmeyen bir dünya."
+     }
+    ],
+    "mealResmi": "ve görmediklerinize,",
+    "bag": "Görünmeyen dünyadan değerli bir mektup geliyor."
+   },
+   "40": {
+    "anahtarlar": [
+     {
+      "kelime": "kavl",
+      "yerine": "kavil (söz)",
+      "resim": "Mektupta bir söz."
+     },
+     {
+      "kelime": "resûl kerîm",
+      "yerine": "resul (elçi), kerem",
+      "resim": "Zarfta 'DEĞERLİ ELÇİ' mührü; elçi görünmüyor."
+     }
+    ],
+    "mealResmi": "O, değerli bir elçinin sözüdür.",
+    "bag": "Mektubu bir şair kıskanıyor."
+   },
+   "41": {
+    "anahtarlar": [
+     {
+      "kelime": "şâ'ir",
+      "yerine": "şair",
+      "resim": "Şairin lirini kenara koyuyorlar: 'ŞİİR DEĞİL'."
+     },
+     {
+      "kelime": "kalîlen",
+      "yerine": "kalil (az)",
+      "resim": "İnananlar pek az."
+     }
+    ],
+    "mealResmi": "O bir şair sözü değildir; ne az inanıyorsunuz!",
+    "bag": "Şairin yanında fal bakan bir kâhin."
+   },
+   "42": {
+    "anahtarlar": [
+     {
+      "kelime": "kâhin",
+      "yerine": "kâhin",
+      "resim": "Kâhinin fal küresi kırılıyor: 'KEHANET DEĞİL'."
+     },
+     {
+      "kelime": "tezekkerûn",
+      "yerine": "tezkere (düşünmek)",
+      "resim": "Tezkere boş: pek az düşünüyorsunuz."
+     }
+    ],
+    "mealResmi": "Bir kâhin sözü de değildir; ne az düşünüyorsunuz!",
+    "bag": "Mektubun inişi bir paraşüt gibi: 'TENZİL'."
+   },
+   "43": {
+    "anahtarlar": [
+     {
+      "kelime": "tenzîl",
+      "yerine": "tenzil → indirilmiş (nüzul)",
+      "resim": "Gökten paraşütle inen bir kitap."
+     },
+     {
+      "kelime": "rabbi-l-'âlemîn",
+      "yerine": "alem (bayrak direği)",
+      "resim": "Paraşütte sayısız bayrak direği."
+     }
+    ],
+    "mealResmi": "Âlemlerin Rabbinden indirilmiştir.",
+    "bag": "Kitaba sahte bir söz ekleyen el havada kalıyor."
+   },
+   "44": {
+    "anahtarlar": [
+     {
+      "kelime": "tekavvele",
+      "yerine": "kavil → söz uydurmak",
+      "resim": "Sahte bir söz eklenmek isteniyor."
+     },
+     {
+      "kelime": "ekâvîl",
+      "yerine": "akavil (sözler)",
+      "resim": "Uydurma söz kâğıtları."
+     }
+    ],
+    "mealResmi": "Eğer bize karşı bazı sözler uydursaydı,",
+    "bag": "Bir kıskaç sağ elini yakalıyor."
+   },
+   "45": {
+    "anahtarlar": [
+     {
+      "kelime": "ehaznâ",
+      "yerine": "ahz (yakalamak)",
+      "resim": "Kıskaç yakalıyor."
+     },
+     {
+      "kelime": "yemîn",
+      "yerine": "yemin (sağ el, kuvvet)",
+      "resim": "Sağ el sımsıkı tutuluyor."
+     }
+    ],
+    "mealResmi": "elbette onu sağ elinden yakalardık,",
+    "bag": "Boynundaki şah damarına bir makas yaklaşıyor."
+   },
+   "46": {
+    "anahtarlar": [
+     {
+      "kelime": "sümme",
+      "yerine": "sümme (sonra)",
+      "resim": "Saatin yelkovanı bir tur atıyor: 'Sonra…'"
+     },
+     {
+      "kelime": "vetîn",
+      "yerine": "vatan? → şah damarı (vetin)",
+      "resim": "Şah damarı kesiliyor."
+     }
+    ],
+    "mealResmi": "sonra şah damarını keserdik.",
+    "bag": "Kimse siper olmak için öne çıkmıyor."
+   },
+   "47": {
+    "anahtarlar": [
+     {
+      "kelime": "ehad",
+      "yerine": "ahad (hiç kimse)",
+      "resim": "'HİÇ KİMSE'."
+     },
+     {
+      "kelime": "hâcizîn",
+      "yerine": "haciz → engel, siper",
+      "resim": "Haciz levhası gibi siper olan yok."
+     }
+    ],
+    "mealResmi": "Sizden hiçbiriniz ona siper olamazdınız.",
+    "bag": "Siperin yerine takva sahiplerine bir öğüt tezkeresi."
+   },
+   "48": {
+    "anahtarlar": [
+     {
+      "kelime": "tezkira",
+      "yerine": "tezkere (öğüt)",
+      "resim": "Öğüt tezkeresi."
+     },
+     {
+      "kelime": "müttekîn",
+      "yerine": "takva",
+      "resim": "Takva sahiplerinin elinde."
+     }
+    ],
+    "mealResmi": "O, takva sahipleri için bir öğüttür.",
+    "bag": "Kalabalıkta kezzap şişesi tutanlar."
+   },
+   "49": {
+    "anahtarlar": [
+     {
+      "kelime": "na'lemu",
+      "yerine": "ilim",
+      "resim": "Hepsi biliniyor."
+     },
+     {
+      "kelime": "mükezzibîn",
+      "yerine": "kezzap (yalanlayanlar)",
+      "resim": "Ellerinde kezzap şişeleri."
+     }
+    ],
+    "mealResmi": "Biz biliyoruz ki içinizde yalanlayanlar var.",
+    "bag": "Yalanlayanların yüzünde hasret gözyaşları."
+   },
+   "50": {
+    "anahtarlar": [
+     {
+      "kelime": "hasret",
+      "yerine": "hasret (pişmanlık)",
+      "resim": "Yüzlerinde hasret gözyaşı."
+     },
+     {
+      "kelime": "kâfirîn",
+      "yerine": "küfür",
+      "resim": "İnkârcılar."
+     }
+    ],
+    "mealResmi": "O, kâfirler için bir pişmanlıktır.",
+    "bag": "Gözyaşlarının üstünde kesin bir mühür: 'HAKKU'L-YAKÎN'."
+   },
+   "51": {
+    "anahtarlar": [
+     {
+      "kelime": "hakk",
+      "yerine": "hak",
+      "resim": "Mühür: 'HAK'."
+     },
+     {
+      "kelime": "yakîn",
+      "yerine": "yakin (kesin)",
+      "resim": "Altında: '%100 KESİN'."
+     }
+    ],
+    "mealResmi": "O, kesin gerçektir.",
+    "bag": "Mührü görünce elinde tesbihle yüce ismi anıyorsun."
+   },
+   "52": {
+    "anahtarlar": [
+     {
+      "kelime": "sebbih",
+      "yerine": "tesbih",
+      "resim": "Elinde tesbih."
+     },
+     {
+      "kelime": "bismi",
+      "yerine": "besmele",
+      "resim": "Sayfanın en üstünde parlayan besmele."
+     },
+     {
+      "kelime": "'azîm",
+      "yerine": "azim, azamet",
+      "resim": "İmamede 'AZÎM'."
+     }
+    ],
+    "mealResmi": "Öyleyse yüce Rabbinin adını tesbih et.",
+    "bag": ""
+   }
+  }
+ },
+ "70": {
+  "adResmi": "Meâric 'yükselme yolları' demek: göğe basamak basamak uzanan merdivenler.",
+  "giris": "Bir KUZU (70) göğe uzanan basamaklı bir merdivenin dibinde duruyor.",
+  "ayetler": {
+   "1": {
+    "anahtarlar": [
+     {
+      "kelime": "seele sâil",
+      "yerine": "sual, sail",
+      "resim": "Biri sual edip azabı istiyor."
+     },
+     {
+      "kelime": "vâkı'",
+      "yerine": "vaka",
+      "resim": "'VAKA OLACAK' yazısı."
+     }
+    ],
+    "mealResmi": "Bir isteyen, gelecek olan azabı istedi;",
+    "bag": "İstediği azap inkârcıların üstüne; savan kimse yok."
+   },
+   "2": {
+    "anahtarlar": [
+     {
+      "kelime": "kâfirîn",
+      "yerine": "küfür",
+      "resim": "İnkârcılar."
+     },
+     {
+      "kelime": "dâfi'",
+      "yerine": "defetmek",
+      "resim": "Defedecek kalkan yok."
+     }
+    ],
+    "mealResmi": "kâfirler için; onu savacak yok.",
+    "bag": "Azabın geldiği yer basamaklı merdivenlerin sahibinden."
+   },
+   "3": {
+    "anahtarlar": [
+     {
+      "kelime": "me'âric",
+      "yerine": "miraç (yükselme yolları)",
+      "resim": "Göğe basamak basamak uzanan merdivenler."
+     }
+    ],
+    "mealResmi": "O, yükselme yollarının sahibi Allah'tandır.",
+    "bag": "Merdivenden ışıklar yükseliyor; bir günlük takvimde 50.000 yıl."
+   },
+   "4": {
+    "anahtarlar": [
+     {
+      "kelime": "ta'rucu",
+      "yerine": "uruç → yükselmek (miraç)",
+      "resim": "Işıklar merdivenden yükseliyor; yalnız kanat hışırtısı."
+     },
+     {
+      "kelime": "rûh",
+      "yerine": "ruh",
+      "resim": "Işıkların arasında bir esinti."
+     },
+     {
+      "kelime": "hamsîne elfe sene",
+      "yerine": "hamsin (elli), elf (bin)",
+      "resim": "Takvimde tek günün altında: 50.000 YIL."
+     }
+    ],
+    "mealResmi": "Melekler ve Ruh O'na, süresi elli bin yıl olan bir günde yükselir.",
+    "bag": "Merdivenin dibinde güzel bir sabır taşı."
+   },
+   "5": {
+    "anahtarlar": [
+     {
+      "kelime": "isbir",
+      "yerine": "sabır",
+      "resim": "Sabır taşı."
+     },
+     {
+      "kelime": "cemîl",
+      "yerine": "cemile (güzel)",
+      "resim": "Taş güzel çiçeklerle süslü."
+     }
+    ],
+    "mealResmi": "Öyleyse güzel bir sabırla sabret.",
+    "bag": "Dürbünle bakanlar o günü çok uzakta görüyor."
+   },
+   "6": {
+    "anahtarlar": [
+     {
+      "kelime": "ba'îd",
+      "yerine": "baid → uzak (bu'd)",
+      "resim": "Dürbünün ucunda minicik, uzak bir nokta."
+     }
+    ],
+    "mealResmi": "Onlar onu uzak görüyorlar,",
+    "bag": "Dürbün ters çevrilince o gün burnunun dibinde."
+   },
+   "7": {
+    "anahtarlar": [
+     {
+      "kelime": "karîb",
+      "yerine": "kurbet → yakın (karip)",
+      "resim": "Burnunun dibinde, çok yakın."
+     }
+    ],
+    "mealResmi": "biz ise onu yakın görüyoruz.",
+    "bag": "O gün gök erimiş maden gibi akıyor."
+   },
+   "8": {
+    "anahtarlar": [
+     {
+      "kelime": "yevm",
+      "yerine": "yevmiye (gün)",
+      "resim": "Herkes gündeliğini almak için sıraya girmiş; o gün hesap günü."
+     },
+     {
+      "kelime": "mühl",
+      "yerine": "mühl → erimiş maden",
+      "resim": "Gök erimiş bakır gibi akıyor."
+     }
+    ],
+    "mealResmi": "O gün gök erimiş maden gibi olur,",
+    "bag": "Dağlar atılmış renkli yün gibi uçuşuyor."
+   },
+   "9": {
+    "anahtarlar": [
+     {
+      "kelime": "cibâl",
+      "yerine": "cebel (dağ)",
+      "resim": "Dağlar."
+     },
+     {
+      "kelime": "'ihn",
+      "yerine": "hindi yünü",
+      "resim": "Renkli yün gibi atılıp dağılıyor."
+     }
+    ],
+    "mealResmi": "dağlar atılmış renkli yün gibi olur.",
+    "bag": "Yünlerin arasında iki eski dost birbirine bakmıyor."
+   },
+   "10": {
+    "anahtarlar": [
+     {
+      "kelime": "hamîm",
+      "yerine": "hamim → candan dost (sıcak)",
+      "resim": "İki sıcak dost yan yana; ama soru sormuyorlar."
+     }
+    ],
+    "mealResmi": "Hiçbir dost dostunu sormaz.",
+    "bag": "Birbirlerine gösteriliyorlar; suçlu fidye pazarlığında."
+   },
+   "11": {
+    "anahtarlar": [
+     {
+      "kelime": "yübassarûnehüm",
+      "yerine": "basar (göstermek)",
+      "resim": "Birbirlerine gösteriliyorlar."
+     },
+     {
+      "kelime": "mücrim",
+      "yerine": "cürüm",
+      "resim": "Suçlu."
+     },
+     {
+      "kelime": "yeftedî",
+      "yerine": "fidye",
+      "resim": "Fidye olarak oğullarını teklif ediyor."
+     }
+    ],
+    "mealResmi": "Birbirlerine gösterilirler; suçlu o günün azabından kurtulmak için oğullarını fidye vermek ister,",
+    "bag": "Oğullarından sonra eşini ve kardeşini de ekliyor."
+   },
+   "12": {
+    "anahtarlar": [
+     {
+      "kelime": "sâhibe",
+      "yerine": "sahibe (eş)",
+      "resim": "Eşi."
+     },
+     {
+      "kelime": "ahîh",
+      "yerine": "ahi (kardeş)",
+      "resim": "Kardeşi."
+     }
+    ],
+    "mealResmi": "eşini ve kardeşini,",
+    "bag": "Ardından onu barındıran bütün aşireti."
+   },
+   "13": {
+    "anahtarlar": [
+     {
+      "kelime": "fasîle",
+      "yerine": "fasıla → aile, aşiret",
+      "resim": "Kalabalık bir aşiret."
+     },
+     {
+      "kelime": "tü'vîh",
+      "yerine": "iva → barındırmak (me'vâ)",
+      "resim": "Aşiret onu çatısı altında barındırmış."
+     }
+    ],
+    "mealResmi": "kendisini barındıran ailesini,",
+    "bag": "Hatta yeryüzündeki herkesi teraziye koyuyor."
+   },
+   "14": {
+    "anahtarlar": [
+     {
+      "kelime": "arz · cemî'",
+      "yerine": "arz (yer), cemi (hepsi)",
+      "resim": "Yeryüzündeki herkes terazide."
+     },
+     {
+      "kelime": "sümme",
+      "yerine": "sümme (sonra)",
+      "resim": "Saatin yelkovanı bir tur atıyor: 'Sonra…'"
+     },
+     {
+      "kelime": "yüncîh",
+      "yerine": "necat (kurtuluş)",
+      "resim": "Terazinin öbür kefesinde tek başına: 'NECAT'."
+     }
+    ],
+    "mealResmi": "ve yeryüzündekilerin hepsini, sonra bu onu kurtarsın diye.",
+    "bag": "Kel hakem terazinin önüne çıkıyor."
+   },
+   "15": {
+    "anahtarlar": [
+     {
+      "kelime": "kellâ",
+      "yerine": "kel ala (hayır!)",
+      "resim": "Kel hakem kırmızı kart kaldırıyor: 'HAYIR!'"
+     },
+     {
+      "kelime": "lezâ",
+      "yerine": "lazer gibi alev (lezâ)",
+      "resim": "Lazer gibi alevlenen bir ateş."
+     }
+    ],
+    "mealResmi": "Hayır! O alevlenen bir ateştir,",
+    "bag": "Ateş derileri soyup kavuruyor."
+   },
+   "16": {
+    "anahtarlar": [
+     {
+      "kelime": "nezzâ'a",
+      "yerine": "naz → soyup çekmek (nez')",
+      "resim": "Ateş deriyi soyup çekiyor."
+     },
+     {
+      "kelime": "şevâ",
+      "yerine": "şiş → kavurmak",
+      "resim": "Şişte kavrulur gibi."
+     }
+    ],
+    "mealResmi": "derileri soyup kavurur.",
+    "bag": "Ateş sırtını dönüp gidenleri çağırıyor."
+   },
+   "17": {
+    "anahtarlar": [
+     {
+      "kelime": "ted'û",
+      "yerine": "davet",
+      "resim": "Ateş davet ediyor."
+     },
+     {
+      "kelime": "edbera · tevellâ",
+      "yerine": "idbar, tavla (sırt çevirmek)",
+      "resim": "Tavla masasına sırtını dönüp gidenler."
+     }
+    ],
+    "mealResmi": "Sırtını dönüp gideni çağırır,",
+    "bag": "Giden adam mal toplayıp kasaya kilitliyor."
+   },
+   "18": {
+    "anahtarlar": [
+     {
+      "kelime": "ceme'a",
+      "yerine": "cem (toplamak)",
+      "resim": "Mal topluyor."
+     },
+     {
+      "kelime": "ev'â",
+      "yerine": "evani → kap, kasa (vi'â)",
+      "resim": "Kasaya kilitliyor."
+     }
+    ],
+    "mealResmi": "mal toplayıp yığanı.",
+    "bag": "Kasanın yanında aynaya bakan sabırsız bir insan."
+   },
+   "19": {
+    "anahtarlar": [
+     {
+      "kelime": "insân",
+      "yerine": "insan",
+      "resim": "Aynadaki sen: bu âyet sana söyleniyor."
+     },
+     {
+      "kelime": "helû'",
+      "yerine": "helecan (sabırsız)",
+      "resim": "Helecanla ayak tepiyor."
+     }
+    ],
+    "mealResmi": "İnsan gerçekten sabırsız yaratılmıştır:",
+    "bag": "Üstüne kara bir duman dokunuyor."
+   },
+   "20": {
+    "anahtarlar": [
+     {
+      "kelime": "şerr",
+      "yerine": "şer",
+      "resim": "Kara bir duman."
+     },
+     {
+      "kelime": "cezû'",
+      "yerine": "cezbe → feryat (cez')",
+      "resim": "Dumana değince feryat ediyor."
+     }
+    ],
+    "mealResmi": "kötülük dokununca feryat eder,",
+    "bag": "Duman gidince eline altın düşüyor; hemen cebine saklıyor."
+   },
+   "21": {
+    "anahtarlar": [
+     {
+      "kelime": "hayr",
+      "yerine": "hayır",
+      "resim": "Üstünde 'HAYIRLI' yazan parlak bir etiket."
+     },
+     {
+      "kelime": "menû'",
+      "yerine": "men (esirgemek)",
+      "resim": "Altını cebine koyup 'MEN' kilidi vuruyor."
+     }
+    ],
+    "mealResmi": "iyilik dokununca da esirger.",
+    "bag": "Kilidin yanında seccadeler serili: namaz kılanlar hariç."
+   },
+   "22": {
+    "anahtarlar": [
+     {
+      "kelime": "musallîn",
+      "yerine": "salat, musalla",
+      "resim": "Musallada sıra sıra namaz kılanlar."
+     }
+    ],
+    "mealResmi": "Ancak namaz kılanlar böyle değildir;",
+    "bag": "Namazları hiç kesilmiyor; saat hep namaz vaktini gösteriyor."
+   },
+   "23": {
+    "anahtarlar": [
+     {
+      "kelime": "salât",
+      "yerine": "salat",
+      "resim": "Seccade."
+     },
+     {
+      "kelime": "dâimûn",
+      "yerine": "daimi",
+      "resim": "Seccade daimi serili, hiç toplanmıyor."
+     }
+    ],
+    "mealResmi": "onlar namazlarını sürekli kılarlar,",
+    "bag": "Seccadenin yanında malından ayrılmış bir pay."
+   },
+   "24": {
+    "anahtarlar": [
+     {
+      "kelime": "emvâl",
+      "yerine": "emval (mallar)",
+      "resim": "Mal torbaları."
+     },
+     {
+      "kelime": "hakk ma'lûm",
+      "yerine": "hak, malum",
+      "resim": "Torbadan ayrılmış malum bir pay."
+     }
+    ],
+    "mealResmi": "mallarında belli bir hak vardır,",
+    "bag": "Pay, isteyen ve utanan iki yoksula uzatılıyor."
+   },
+   "25": {
+    "anahtarlar": [
+     {
+      "kelime": "sâil",
+      "yerine": "sail (isteyen)",
+      "resim": "Avucunu açan biri."
+     },
+     {
+      "kelime": "mahrûm",
+      "yerine": "mahrum",
+      "resim": "Utançtan isteyemeyen mahrum biri."
+     }
+    ],
+    "mealResmi": "isteyen ve mahrum olan için;",
+    "bag": "Pay verenler 'HESAP GÜNÜ' takvimini tasdik ediyor."
+   },
+   "26": {
+    "anahtarlar": [
+     {
+      "kelime": "yüsaddikûn",
+      "yerine": "tasdik",
+      "resim": "'TASDİK' mührü."
+     },
+     {
+      "kelime": "yevm",
+      "yerine": "yevmiye (gün)",
+      "resim": "Herkes gündeliğini almak için sıraya girmiş; o gün hesap günü."
+     },
+     {
+      "kelime": "dîn",
+      "yerine": "din (hesap günü)",
+      "resim": "Kâğıtta 'hesap günü' yazıyor."
+     }
+    ],
+    "mealResmi": "onlar hesap gününü tasdik ederler,",
+    "bag": "Tasdik ederken azaptan içleri titriyor."
+   },
+   "27": {
+    "anahtarlar": [
+     {
+      "kelime": "'azâb",
+      "yerine": "azap",
+      "resim": "Azap kapısı."
+     },
+     {
+      "kelime": "müşfikûn",
+      "yerine": "şefkat → korku (işfak)",
+      "resim": "İçleri şefkat ve korkuyla titriyor."
+     }
+    ],
+    "mealResmi": "onlar Rablerinin azabından korkarlar;",
+    "bag": "Kapıda tabela: 'KİMSE EMİN DEĞİL'."
+   },
+   "28": {
+    "anahtarlar": [
+     {
+      "kelime": "ğayru me'mûn",
+      "yerine": "emin değil",
+      "resim": "Tabela: 'EMİN OLUNMAZ'."
+     }
+    ],
+    "mealResmi": "çünkü Rablerinin azabından emin olunmaz;",
+    "bag": "Tabelanın ardında iffetini koruyanların kilitli kapısı."
+   },
+   "29": {
+    "anahtarlar": [
+     {
+      "kelime": "fürûc",
+      "yerine": "ferç → mahrem",
+      "resim": "Mahrem bir kapı."
+     },
+     {
+      "kelime": "hâfizûn",
+      "yerine": "muhafız",
+      "resim": "Kapıda muhafız: iffet korunuyor."
+     }
+    ],
+    "mealResmi": "onlar iffetlerini korurlar,",
+    "bag": "Kapı yalnız nikâh yüzüğüyle açılıyor."
+   },
+   "30": {
+    "anahtarlar": [
+     {
+      "kelime": "ezvâc",
+      "yerine": "zevç, zevce (eş)",
+      "resim": "Nikâh yüzükleri."
+     },
+     {
+      "kelime": "mâ meleket eymân",
+      "yerine": "mülk, yemin",
+      "resim": "Sağ elin sahip olduğu."
+     },
+     {
+      "kelime": "ğayru melûmîn",
+      "yerine": "levm → kınanmaz",
+      "resim": "'KINAMA YOK' damgası."
+     }
+    ],
+    "mealResmi": "eşleri ve sahip oldukları dışında; bunlarda kınanmazlar.",
+    "bag": "Yüzüğün ötesine uzanan el sınır çizgisini aşıyor."
+   },
+   "31": {
+    "anahtarlar": [
+     {
+      "kelime": "ibteğâ",
+      "yerine": "bağa → aramak",
+      "resim": "Ötesini arayan bir el."
+     },
+     {
+      "kelime": "verâe",
+      "yerine": "vera → öte",
+      "resim": "Sınırın ötesi."
+     },
+     {
+      "kelime": "'âdûn",
+      "yerine": "adavet, tecavüz (haddi aşan)",
+      "resim": "Sınır çizgisini çiğneyen ayak."
+     }
+    ],
+    "mealResmi": "Bunun ötesini arayanlar haddi aşanlardır.",
+    "bag": "Sınırın berisinde emanet sandığını koruyanlar."
+   },
+   "32": {
+    "anahtarlar": [
+     {
+      "kelime": "emânât",
+      "yerine": "emanet",
+      "resim": "Mühürlü emanet sandığı."
+     },
+     {
+      "kelime": "'ahd",
+      "yerine": "ahit",
+      "resim": "Sandığın üstünde bir ahitname."
+     },
+     {
+      "kelime": "râ'ûn",
+      "yerine": "raiyet → gözetmek (ra'y)",
+      "resim": "Sandığı gözetiyorlar."
+     }
+    ],
+    "mealResmi": "Onlar emanetlerini ve ahitlerini gözetirler,",
+    "bag": "Sandıktan sonra şahitlik kürsüsünde dimdik duruyorlar."
+   },
+   "33": {
+    "anahtarlar": [
+     {
+      "kelime": "şehâdet",
+      "yerine": "şahadet, şahitlik",
+      "resim": "Şahit kürsüsü."
+     },
+     {
+      "kelime": "kâimûn",
+      "yerine": "kaim (dimdik)",
+      "resim": "Kürsüde dimdik duruyorlar."
+     }
+    ],
+    "mealResmi": "şahitliklerini dosdoğru yaparlar,",
+    "bag": "Kürsüden inip namazlarını korumaya koşuyorlar."
+   },
+   "34": {
+    "anahtarlar": [
+     {
+      "kelime": "salât",
+      "yerine": "salat",
+      "resim": "Seccade."
+     },
+     {
+      "kelime": "yühâfizûn",
+      "yerine": "muhafaza",
+      "resim": "Seccadeyi muhafaza ediyorlar."
+     }
+    ],
+    "mealResmi": "namazlarını korurlar.",
+    "bag": "Seccadelerden bir ikram bahçesine çıkıyorlar."
+   },
+   "35": {
+    "anahtarlar": [
+     {
+      "kelime": "cennât",
+      "yerine": "cennet (bahçe)",
+      "resim": "Bahçeler."
+     },
+     {
+      "kelime": "mükramûn",
+      "yerine": "ikram",
+      "resim": "Onlara ikram ediliyor."
+     }
+    ],
+    "mealResmi": "İşte bunlar cennetlerde ağırlanırlar.",
+    "bag": "Bahçenin dışında boyunlarını uzatıp koşan inkârcılar."
+   },
+   "36": {
+    "anahtarlar": [
+     {
+      "kelime": "kıbeleke",
+      "yerine": "kıble → önüne doğru",
+      "resim": "Sana doğru, kıbleye döner gibi."
+     },
+     {
+      "kelime": "mühtı'în",
+      "yerine": "mühte → boyun uzatıp koşan",
+      "resim": "Boyunlarını uzatıp koşuyorlar."
+     }
+    ],
+    "mealResmi": "O inkâr edenlere ne oluyor ki sana doğru boyunlarını uzatıp koşuyorlar,",
+    "bag": "Sağdan soldan bölük bölük akıyorlar."
+   },
+   "37": {
+    "anahtarlar": [
+     {
+      "kelime": "yemîn · şimâl",
+      "yerine": "yemin (sağ), şimal (sol)",
+      "resim": "Sağdan ve soldan."
+     },
+     {
+      "kelime": "'izîn",
+      "yerine": "izin? → izbe (bölük bölük)",
+      "resim": "Bölük bölük gruplar."
+     }
+    ],
+    "mealResmi": "sağdan ve soldan bölük bölük?",
+    "bag": "Her biri nimet bahçesinin kapısını zorluyor."
+   },
+   "38": {
+    "anahtarlar": [
+     {
+      "kelime": "yatma'u",
+      "yerine": "tamah",
+      "resim": "Tamahla kapıya bakıyor."
+     },
+     {
+      "kelime": "cennete na'îm",
+      "yerine": "cennet, nimet",
+      "resim": "Nimet bahçesinin kapısı."
+     }
+    ],
+    "mealResmi": "Her biri nimet cennetine sokulmayı mı umuyor?",
+    "bag": "Kel hakem kapının önüne dikiliyor."
+   },
+   "39": {
+    "anahtarlar": [
+     {
+      "kelime": "kellâ",
+      "yerine": "kel ala (hayır!)",
+      "resim": "Kel hakem kırmızı kart kaldırıyor: 'HAYIR!'"
+     },
+     {
+      "kelime": "halaknâhüm",
+      "yerine": "halk (yaratmak)",
+      "resim": "Hakem bir damla suyu gösteriyor: 'Bildikleri şeyden!'"
+     }
+    ],
+    "mealResmi": "Hayır! Biz onları bildikleri şeyden yarattık.",
+    "bag": "Damlanın arkasında doğular ve batılar; sayısız güneş doğup batıyor."
+   },
+   "40": {
+    "anahtarlar": [
+     {
+      "kelime": "uksimu",
+      "yerine": "kasem (yemin)",
+      "resim": "'Yemin ederim!'"
+     },
+     {
+      "kelime": "meşârik · meğârib",
+      "yerine": "maşrık, mağrip",
+      "resim": "Sayısız doğu ve batı; güneşler doğup batıyor."
+     },
+     {
+      "kelime": "kâdirûn",
+      "yerine": "kadir",
+      "resim": "'KADİRİZ' yazısı."
+     }
+    ],
+    "mealResmi": "Doğuların ve batıların Rabbine yemin ederim ki buna gücümüz yeter:",
+    "bag": "Güneşlerin altında bir değiştirme tezgâhı."
+   },
+   "41": {
+    "anahtarlar": [
+     {
+      "kelime": "nübeddile",
+      "yerine": "bedel, tebdil",
+      "resim": "Tebdil tezgâhı: yerlerine daha hayırlıları."
+     },
+     {
+      "kelime": "hayr",
+      "yerine": "hayır",
+      "resim": "Üstünde 'HAYIRLI' yazan parlak bir etiket."
+     },
+     {
+      "kelime": "mesbûkîn",
+      "yerine": "sebk → geçilmek (sabık)",
+      "resim": "Yarışta kimse öne geçemiyor."
+     }
+    ],
+    "mealResmi": "onların yerine kendilerinden daha hayırlılarını getirmeye; kimse bizi geçemez.",
+    "bag": "Tezgâhın yanında dalıp oynayanlar."
+   },
+   "42": {
+    "anahtarlar": [
+     {
+      "kelime": "yehûdû",
+      "yerine": "hevz → dalmak",
+      "resim": "Boş işlere dalmışlar."
+     },
+     {
+      "kelime": "yel'abû",
+      "yerine": "lüab → oyun",
+      "resim": "Oyun oynuyorlar."
+     },
+     {
+      "kelime": "hattâ",
+      "yerine": "hatta (-e kadar)",
+      "resim": "Bir ışık çizgisi ta ufka kadar uzanıyor."
+     },
+     {
+      "kelime": "yülâkû",
+      "yerine": "mülakat (kavuşmak)",
+      "resim": "Vaat edilen günle mülakat."
+     }
+    ],
+    "mealResmi": "Bırak onları, vaat edildikleri güne kavuşuncaya kadar dalıp oynasınlar.",
+    "bag": "O gün kabirlerden koşa koşa çıkıyorlar."
+   },
+   "43": {
+    "anahtarlar": [
+     {
+      "kelime": "ecdâs",
+      "yerine": "ceset → kabir",
+      "resim": "Kabirler."
+     },
+     {
+      "kelime": "sirâ'",
+      "yerine": "sür'at (hızlı)",
+      "resim": "Sür'atle çıkıyorlar."
+     },
+     {
+      "kelime": "nusub",
+      "yerine": "nasb → dikili taş",
+      "resim": "Dikili bir taşa koşar gibi koşuyorlar."
+     }
+    ],
+    "mealResmi": "O gün kabirlerden hızla çıkarlar, sanki dikili taşlara koşuyorlarmış gibi;",
+    "bag": "Koşarken gözleri yere düşmüş, zillet sarıyor."
+   },
+   "44": {
+    "anahtarlar": [
+     {
+      "kelime": "hâşi'a",
+      "yerine": "huşu → zillet",
+      "resim": "Gözler yere düşmüş."
+     },
+     {
+      "kelime": "zille",
+      "yerine": "zillet",
+      "resim": "Zillet onları sarıyor."
+     },
+     {
+      "kelime": "yû'adûn",
+      "yerine": "vaat",
+      "resim": "Takvimde: 'VAAT EDİLEN GÜN'."
+     }
+    ],
+    "mealResmi": "Gözleri düşük, zillet onları sarar; işte bu, vaat edildikleri gündür.",
+    "bag": ""
+   }
+  }
+ },
  "78": {
   "adResmi": "Nebe 'haber' demek: herkesin fısıldaştığı büyük bir haber.",
   "giris": "Bir KAHVE (78) ocağında herkes gazeteye eğilmiş, büyük haberi birbirine soruyor.",

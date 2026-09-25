@@ -18,6 +18,11 @@ KUL = ("kul", "kul (de ki)", "Bir kul yüksek sesle sesleniyor.")
 NAS = ("nâs", "nas(ıl) → insanlar", "Kalabalık insanlar.")
 SERR = ("şerr", "şer", "Kara bir duman.")
 ERAEYTE = ("era'eyte", "ara, gör", "Dürbünle bakıyorsun: 'Gördün mü?'")
+KELLA = ("kellâ", "kel ala (hayır!)", "Kel hakem kırmızı kart kaldırıyor: 'HAYIR!'")
+MA_EDRAKE = ("mâ edrâke", "ne dersin, ne bildin", "Omuzlarını kaldırıyorsun: 'Nereden bileyim?'")
+KEZZEBE = ("kezzebe", "kezzap (yalanlamak)", "Yazının üstüne kezzap dökülüyor: yalanlama.")
+CAHIM = ("cahîm", "cehennem", "Alevli, dipsiz bir çukur.")
+VEYL = ("veylün yevmeizin li-l-mükezzibîn", "vay + kezzap (yalanlayanlar)", "Kezzap şişesi tutanların boynunda aynı tabela: 'O GÜN VAY HALİNE!'")
 
 def ekle(parti, ek):
     """ek = {sure: {ayet: [anahtar, ...]}}; aynı kelime zaten varsa atlanır."""
