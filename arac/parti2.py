@@ -432,16 +432,8 @@ PARTI = {
 }),
 }
 
-# Ek çağrışımlar: âyette açıkta kalan kelimeler. Tekrar eden kelimeler her sûrede aynı resmi kullanır.
-YEVM = ("yevm", "yevmiye (gün)", "Herkes gündeliğini almak için sıraya girmiş; o gün hesap günü.")
-INSAN = ("insân", "insan", "Aynadaki sen: bu âyet sana söyleniyor.")
-SUMME = ("sümme", "sümme (sonra)", "Saatin yelkovanı bir tur atıyor: 'Sonra…'")
-EMME = ("emme", "amma (öyleyse)", "Bir işaret parmağı kalkıyor: 'Amma…'")
-HATTA = ("hattâ", "hatta (-e kadar)", "Bir ışık çizgisi ta ufka kadar uzanıyor.")
-ILA = ("ilâ", "ila (-e doğru)", "Tek yöne dönük bir yön oku.")
-ELEM = ("elem", "elem (… değil mi?)", "Yüzdeki elem bir soru işaretine dönüşüyor: 'Değil mi?'")
-VECEDE = ("vecede", "vecd (buldu)", "Fenerli biri sevinçle bağırıyor: 'Buldum!'")
-HAYR = ("hayr", "hayır", "Üstünde 'HAYIRLI' yazan parlak bir etiket.")
+# Ek çağrışımlar: âyette açıkta kalan kelimeler (ortak resimler sabitler.py'de).
+from sabitler import *
 EK = {
 93: {2: [("leyl", "Leyla (gece)", "Leyla adında bir kız gece lambasını söndürüyor.")],
      4: [HAYR],
@@ -453,11 +445,11 @@ EK = {
      4: [("leke", "leke (senin için)", "Adının yanında hiç leke yok; pırıl pırıl.")],
      5: [("me'a", "mea (beraber)", "Zorluk ve kolaylık kapıları el ele tutuşmuş.")],
      8: [ILA]},
-95: {3: [("hâzâ", "hazır (bu)", "Parmağınla gösteriyorsun: işte bu, hazır burada.")],
+95: {3: [HAZA],
      4: [("halaknâ", "halk etmek (yaratmak)", "Heykelin kaidesinde tek kelime: YARATILDI."), INSAN],
      5: [SUMME],
      6: [("ecr", "ecir", "Bordronun başlığı: ECİR.")]},
-96: {1: [("bismi", "besmele", "Sayfanın en üstünde parlayan besmele.")],
+96: {1: [BESMELE],
      2: [INSAN],
      4: [("'alleme", "allame (öğretmen)", "Kalemi tutan eli bir öğretmen yönlendiriyor.")],
      5: [("lem ya'lem", "ilim (bilmediği)", "Tahtada daha önce hiç görmediğin bir satır.")],
@@ -493,9 +485,6 @@ EK = {
 103: {2: [INSAN],
       3: [("illâ", "illa (ancak)", "Kapıda liste: 'İLLA BU DÖRT KİŞİ'.")]},
 104: {1: [("küll", "külliyen (her)", "Her birinin boynunda aynı tabela.")],
-      2: [("mâl", "mal", "Torbada şıngırdayan mal.")]},
+      2: [MAL]},
 }
-for _s, _ek in EK.items():
-    for _a, _yeni in _ek.items():
-        _an = PARTI[_s][2][_a][0]
-        _an += [k for k in _yeni if k[0] not in {x[0] for x in _an}]
+ekle(PARTI, EK)

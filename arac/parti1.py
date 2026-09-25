@@ -235,3 +235,35 @@ PARTI = {
      "Gerek cinlerden, gerek insanlardan.", ""),
 }),
 }
+
+# Ek çağrışımlar: âyette açıkta kalan kelimeler (ortak resimler sabitler.py'de).
+from sabitler import *
+_ayni = lambda s, a, i=0: PARTI[s][2][a][0][i]  # aynı sûredeki tekrar için önceki âyetin resmi
+EK = {
+1: {1: [BESMELE],
+    2: [HAMD, ("rabb", "terbiye", "Küçük bir fidan adım adım büyüyüp ağaç oluyor.")],
+    3: [_ayni(1, 1)],
+    4: [DIN],
+    7: [("aleyhim", "aleyhim (onların üstüne)", "Her yolun üstünde bir tabela asılı."),
+        ("ğayri", "gayrı (değil)", "Kara bulutun önünde levha: 'GAYRI — bu yol değil'.")]},
+105: {1: [("keyfe", "keyif (nasıl)", "Terasta keyifle çay içerken soruyorsun: 'Nasıl yaptı?'"),
+          ("fe'ale", "fiil (yaptı)", "Yapılmış büyük bir iş: FİİL.")],
+      2: [ELEM],
+      3: [("ersele", "irsal (gönderdi)", "Kuşlar posta güvercini gibi gönderiliyor.")]},
+106: {3: [("felya'büdû", "ibadet", "Kervancılar Beyt'in önünde secdeye kapanıyor."), HAZA]},
+107: {1: [DIN],
+      2: [("zâlike", "zalim ki (işte o)", "Parmakla gösterilen zalim: 'İşte o!'")],
+      5: [("salât", "salat (namaz)", "Namaz vakti okunan ezan.")]},
+109: {3: [("'âbidûn", "abid (ibadet eden)", "Putların önünde eğilen abidler.")],
+      5: [_ayni(109, 3), ("tekrar", "3. âyetin aynısı", "Aynı sahne yankı gibi bir kez daha: 'Siz de benim taptığıma tapmazsınız.'")]},
+110: {1: [("izâ câe", "caddeye geldi", "Zafer alayı caddeye giriyor.")],
+      2: [ERAEYTE, NAS],
+      3: [HAMD]},
+111: {1: [("yedâ", "yed (el)", "Havaya kalkmış iki el kuruyor.")],
+      2: [MAL]},
+112: {1: [KUL, ("hüve", "hu (O)", "Tek bir 'HU' yankısı.")],
+      4: [_ayni(112, 1)]},
+113: {1: [KUL], 2: [SERR], 3: [SERR], 4: [SERR], 5: [SERR]},
+114: {1: [KUL, _ayni(113, 1)], 2: [NAS], 3: [NAS], 4: [SERR], 5: [NAS], 6: [NAS]},
+}
+ekle(PARTI, EK)
