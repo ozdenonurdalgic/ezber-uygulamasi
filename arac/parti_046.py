@@ -6,7 +6,6 @@ L_MIN_DUNILLAH = ("min dûni-llâh", "dun (Allah'tan başka)", "Rafta sıralanm�
 L_ARD_NAR = ("yü'radu … 'ale-n-nâr", "arz (sunulmak), nar", "Bir sırayı bir ateş çukurunun kenarına dizip gösteriyorlar.")
 L_SEBILILLAH = ("sebîli-llâh", "sebil (Allah yolu)", "Bir çeşme başından uzanan aydınlık yol.")
 L_EDBAR = ("edbâr", "idbar (arka dönmek)", "Geri dönüp arkasına bakmadan kaçan ayak izleri.")
-L_KULUB = ("kulûb", "kalp (kalpler)", "Göğüslerde yan yana atan kalpler.")
 L_SEKINE = ("sekîne", "sükûnet", "Fırtınalı bir göle serpilen sükûnet; su aynaya dönüyor.")
 L_CUNUD = ("cünûdü-s-semâvâti ve-l-ard", "cunud (ordular)", "Gökte ve yerde sayısız ordunun parlayan sancakları.")
 L_ITAAT = ("yutı'illâhe ve resûlehû", "itaat, resul", "Mühürlü bir zarfı başının üstüne koyan el: itaat.")
