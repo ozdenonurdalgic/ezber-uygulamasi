@@ -207,7 +207,7 @@ PARTI = {
       "Allah'tan başka taptıkları onu engellemişti; inkârcı bir kavimdendi.",
       "Set yıkılıyor, önünde parlak camdan bir köşk açılıyor."),
  44: ([("sarh", "saray, sarh (köşk)", "Camdan pırıl pırıl bir köşk."),
-       ("lücce", "lüccə → derin su", "Zemin derin su gibi görünüyor, etekler çekiliyor."),
+       ("lücce", "lücce → derin su", "Zemin derin su gibi görünüyor, etekler çekiliyor."),
        ("kavârîr", "kavanoz (billur)", "Zemin billur kavanoz camından döşenmiş."),
        ("eslemtü", "İslam (teslim oldum)", "Melike tacını çıkarıp: 'Âlemlerin Rabbine teslim oldum.'")],
       "'Köşke gir' denince derin su sanıp eteğini çekti; billur zemindi; 'Rabbim, nefsime zulmetmişim, teslim oldum' dedi.",
