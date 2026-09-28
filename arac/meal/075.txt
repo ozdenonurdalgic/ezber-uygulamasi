@@ -1,0 +1,40 @@
+75|1|Hayır, kıyamet gününe yemin ederim!
+75|2|Hayır, kendini kınayan nefse yemin ederim!
+75|3|İnsan, kemiklerini bir araya getirmeyeceğimizi mi sanıyor?
+75|4|Evet, parmak uçlarını bile düzeltmeye gücümüz yeter.
+75|5|Hayır, insan önündekini çiğneyip günaha dalmak istiyor.
+75|6|Soruyor: "Kıyamet günü ne zaman?"
+75|7|Göz kamaştığında,
+75|8|ay tutulduğunda,
+75|9|güneş ve ay bir araya getirildiğinde,
+75|10|o gün insan der ki: "Kaçacak yer nerede?"
+75|11|Hayır! Sığınak yok.
+75|12|O gün varıp durulacak yer ancak Rabbinin katıdır.
+75|13|O gün insana önden gönderdiği ve geride bıraktığı haber verilir.
+75|14|Hatta insan kendine karşı bir tanıktır,
+75|15|özürlerini ortaya koysa bile.
+75|16|Onu çabucak almak için dilini onunla kıpırdatma.
+75|17|Onu toplamak ve okutmak Bize düşer.
+75|18|Biz onu okuduğumuzda sen onun okunuşuna uy.
+75|19|Sonra onu açıklamak da Bize düşer.
+75|20|Hayır! Aslında siz çabuk geçeni seviyorsunuz,
+75|21|ve ahireti bırakıyorsunuz.
+75|22|O gün birtakım yüzler parlaktır,
+75|23|Rablerine bakar.
+75|24|O gün birtakım yüzler de asıktır;
+75|25|kendilerine bel kıran bir şey yapılacağını sanır.
+75|26|Hayır! Can köprücük kemiklerine dayandığında,
+75|27|"Kim okuyup iyileştirecek?" dendiğinde,
+75|28|ve bunun ayrılık olduğunu anladığında,
+75|29|bacak bacağa dolandığında,
+75|30|o gün sevk ancak Rabbinedir.
+75|31|O ne doğruladı ne de namaz kıldı;
+75|32|ama yalanladı ve yüz çevirdi.
+75|33|Sonra çalım satarak ailesine gitti.
+75|34|Yazıklar olsun sana, yazıklar!
+75|35|Sonra yine yazıklar olsun sana, yazıklar!
+75|36|İnsan başıboş bırakılacağını mı sanıyor?
+75|37|Akıtılan meniden bir damla değil miydi?
+75|38|Sonra alaka (asılı duran pıhtı) oldu; O da yarattı ve düzenledi.
+75|39|Ondan iki eşi, erkeği ve dişiyi yaptı.
+75|40|O'nun ölüleri diriltmeye gücü yetmez mi?
