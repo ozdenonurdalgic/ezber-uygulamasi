@@ -1,0 +1,5 @@
+105|1|Rabbinin fil sahiplerine ne yaptığını görmedin mi?
+105|2|Onların tuzağını boşa çıkarmadı mı?
+105|3|Üzerlerine sürü sürü kuşlar gönderdi;
+105|4|onlara siccîlden (pişmiş çamurdan) taşlar atıyorlardı;
+105|5|böylece onları yenik ekin yaprağı gibi yaptı.

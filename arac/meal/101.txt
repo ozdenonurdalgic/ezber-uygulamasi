@@ -1,0 +1,11 @@
+101|1|Kâria (çarpıp sarsan)!
+101|2|Nedir Kâria?
+101|3|Kâria nedir, sana ne bildirdi?
+101|4|İnsanların yayılmış pervaneler gibi olacağı gün,
+101|5|ve dağların atılmış renkli yün gibi olacağı.
+101|6|Artık kimin tartıları ağır gelirse,
+101|7|o, hoşnut bir yaşayış içindedir.
+101|8|Kimin de tartıları hafif gelirse,
+101|9|onun anası Hâviye'dir (dipsiz çukur).
+101|10|Onun ne olduğunu sana ne bildirdi?
+101|11|Kızgın bir ateş.
