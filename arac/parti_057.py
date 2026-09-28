@@ -12,7 +12,6 @@ L_HUDUD = ("hudûdü-llâh", "hudut (Allah'ın sınırları)", "Beyaz taşlarla 
 L_NECVA = ("necvâ", "necva (fısıltı)", "Köşede başlarını birleştirmiş, fısıldaşan üç kişi.")
 L_HIZB = ("hizb", "hizip (parti)", "İki ayrı bayrak altında toplanmış iki hizip.")
 L_MUHADDE = ("yühâddûne-llâhe ve resûlehû", "had (sınır), karşı durmak", "Sınır taşını söküp karşı tarafa fırlatan eller.")
-L_KALB = ("kulûb", "kalp (kalpler)", "Göğüslerde yan yana atan kalpler.")
 PARTI = {
 57: ("Hadîd 'demir' demek: örste dövülen, kıvılcım saçan sert bir demir kütlesi.",
      "Bir HALKA (57) örste demirden dövülüyor; her çekiç darbesinde kıvılcımlar göğe sıçrıyor.", {
@@ -397,7 +396,7 @@ PARTI = {
      "Savrulan tozun ardından bir çömlekçi çarkı dönmeye başlıyor."),
  24: ([("el-hâlik · el-bâri' · el-musavvir", "halk, beri, suret (yaratan, var eden, şekil veren)", "Çömlekçi çarkı: çamur var oluyor, şekilleniyor, sureti çıkıyor — çarkı çeviren görünmüyor."),
       ("el-esmâü-l-hüsnâ", "esma, hüsn (güzel isimler)", "Gökte doksan dokuz parlak isim yazılı bir tesbih."),
-      L_SEBBEHA, AZIZ_HAKIM],
+      ("yüsebbihu lehû", "tesbih eder", "Gökteki ve yerdeki her şey tesbih taneleri gibi dönüyor."), AZIZ_HAKIM],
      "O Allah'tır; Hâlık, Bâri', Musavvir; en güzel isimler O'nundur; göklerde ve yerde ne varsa O'nu tesbih eder; O Azîz'dir, Hakîm'dir.", ""),
 }),
 }
