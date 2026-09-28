@@ -3,7 +3,7 @@
 
 Arapça → arac/arapca.txt (önce `Rscript arapca_disa.R`)
 Okunuş → mealler/tr.transliteration.txt
-Meal   → mealler/tr.yazir.txt (Elmalılı)
+Meal   → arac/meal/NNN.txt (kendi çevirimiz, varsa) yoksa mealler/tr.yazir.txt (Elmalılı)
 """
 import csv, json, os
 
@@ -21,6 +21,10 @@ def oku(dosya):
 arapca = oku(os.path.join(BURA, "arapca.txt"))
 okunus = oku(os.path.join(KOK, "mealler/tr.transliteration.txt"))
 meal = oku(os.path.join(KOK, "mealler/tr.yazir.txt"))
+MEAL_DIZIN = os.path.join(BURA, "meal")
+for ad in sorted(os.listdir(MEAL_DIZIN)) if os.path.isdir(MEAL_DIZIN) else []:
+    if ad.endswith(".txt"):  # kendi çevirimiz Elmalılı'nın yerine geçer
+        meal.update({(int(ad[:3]), a): m for (_, a), m in oku(os.path.join(MEAL_DIZIN, ad)).items()})
 bilgi = {int(r["no"]): r for r in csv.DictReader(
     open(os.path.join(KOK, "kuran-not-uygulamasi/data/surah_list.csv"), encoding="utf-8"))}
 
