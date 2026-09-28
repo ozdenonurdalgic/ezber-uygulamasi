@@ -4,7 +4,6 @@ from sabitler import *
 L_TENZIL = ("tenzîlü-l-kitâb", "tenzil (indiriliş), kitap", "Gökten ışık içinde süzülüp inen kapalı bir kitap.")
 L_MIN_DUNILLAH = ("min dûni-llâh", "dun (Allah'tan başka)", "Rafta sıralanmış, tozlu taş putlar.")
 L_ARD_NAR = ("yü'radu … 'ale-n-nâr", "arz (sunulmak), nar", "Bir sırayı bir ateş çukurunun kenarına dizip gösteriyorlar.")
-L_SEYYIAT = ("seyyiât", "seyyie (kötülük)", "Elinde kara lekeli bir çuval.")
 L_SEBILILLAH = ("sebîli-llâh", "sebil (Allah yolu)", "Bir çeşme başından uzanan aydınlık yol.")
 L_EDBAR = ("edbâr", "idbar (arka dönmek)", "Geri dönüp arkasına bakmadan kaçan ayak izleri.")
 L_KULUB = ("kulûb", "kalp (kalpler)", "Göğüslerde yan yana atan kalpler.")
@@ -168,7 +167,8 @@ PARTI = {
        KADIR],
       "Gökleri ve yeri yaratıp yorulmayan Allah'ın ölüleri diriltmeye gücü yetmez mi? Evet, her şeye kadirdir.",
       "Aynı ateş çukurunun kenarına inkârcılar yeniden diziliyor."),
- 34: ([("eleyse hâzâ bi-l-hakk", "hak değil mi?", "Çukurun önünde bir soru: 'BU GERÇEK DEĞİL MİYMİŞ?'"),
+ 34: ([L_ARD_NAR,
+       ("eleyse hâzâ bi-l-hakk", "hak değil mi?", "Çukurun önünde bir soru: 'BU GERÇEK DEĞİL MİYMİŞ?'"),
        ("belâ", "bela (evet!)", "Başlar belaya düşmüş gibi eğiliyor: 'Evet!'"),
        ("zûkû", "zevk (tadın)", "Ateşin tadı dillerinde.")],
       "Ateşe sunulduklarında 'Bu gerçek değil miymiş?' denir; 'Evet, Rabbimize andolsun' derler: 'Tadın azabı!'",
