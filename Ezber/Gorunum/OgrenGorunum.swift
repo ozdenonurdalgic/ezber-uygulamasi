@@ -21,6 +21,7 @@ struct OgrenGorunum: View {
         }
         .tabViewStyle(.page(indexDisplayMode: .never))
         .navigationTitle("\(sure.ad) \(secili)/\(sure.ayetler.count)")
+        .temaZemini()
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
             ToolbarItem(placement: .bottomBar) {

@@ -23,6 +23,8 @@ struct SurelerGorunum: View {
             }
         }
         .navigationTitle("Ezber")
+        .toolbar { TemaSecici() }
+        .temaZemini()
     }
 }
 
@@ -62,5 +64,6 @@ struct SureGorunum: View {
             }
         }
         .navigationTitle(sure.ad)
+        .temaZemini()
     }
 }

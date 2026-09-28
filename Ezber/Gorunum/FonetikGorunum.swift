@@ -46,6 +46,7 @@ struct FonetikGorunum: View {
             }
         }
         .navigationTitle("Sayılar")
+        .temaZemini()
     }
 
     private func yeniSoru() {

@@ -2,6 +2,7 @@ import SwiftUI
 
 struct KokGorunum: View {
     @EnvironmentObject private var depo: EzberDepo
+    @AppStorage("tema") private var tema = Tema.sistem
 
     var body: some View {
         TabView {
@@ -13,5 +14,8 @@ struct KokGorunum: View {
             NavigationStack { FonetikGorunum() }
                 .tabItem { Label("Sayılar", systemImage: "number") }
         }
+        .environment(\.tema, tema)
+        .tint(tema.vurgu)
+        .preferredColorScheme(tema.sema)
     }
 }

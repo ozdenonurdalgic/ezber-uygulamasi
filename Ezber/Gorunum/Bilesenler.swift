@@ -39,6 +39,7 @@ func ilkHarfler(_ metin: String, arapca: Bool = false) -> String {
 
 struct CagrisimKarti: View {
     @EnvironmentObject private var depo: EzberDepo
+    @Environment(\.tema) private var tema
     let sure: Int
     let ayet: Int
     var duzenlenebilir = true
@@ -75,7 +76,7 @@ struct CagrisimKarti: View {
         }
         .padding()
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(.yellow.opacity(0.12), in: RoundedRectangle(cornerRadius: 12))
+        .background(tema.kart, in: RoundedRectangle(cornerRadius: 12))
         .sheet(isPresented: $duzenle) {
             CagrisimDuzenle(sure: sure, ayet: ayet, c: depo.cagrisim(sure, ayet))
         }
@@ -115,6 +116,7 @@ struct CagrisimDuzenle: View {
                 }
             }
             .navigationTitle("\(depo.sure(sure)?.ad ?? "") \(ayet)")
+            .temaZemini()
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) { Button("Vazgeç") { kapat() } }

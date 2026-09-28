@@ -2,6 +2,7 @@ import SwiftUI
 
 struct KartGorunum: View {
     @EnvironmentObject private var depo: EzberDepo
+    @Environment(\.tema) private var tema
     let kimlik: KartKimligi
     let bitti: (Cevap) -> Void
     @State private var acik = false
@@ -83,7 +84,7 @@ struct KartGorunum: View {
         .font(.callout)
         .padding(10)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(.yellow.opacity(0.12), in: RoundedRectangle(cornerRadius: 10))
+        .background(tema.kart, in: RoundedRectangle(cornerRadius: 10))
     }
 
     @ViewBuilder private var cevap: some View {
@@ -148,6 +149,7 @@ struct SinaGorunum: View {
             + hepsi.filter { $0.tur == .sira } + hepsi.filter { $0.tur == .yer }
         KartKuyrugu(kuyruk: sirali)
             .navigationTitle("Sına: \(sure.ad)")
+            .temaZemini()
             .navigationBarTitleDisplayMode(.inline)
             .onAppear { depo.tekrarayaEkle(sure) }
     }
@@ -176,5 +178,6 @@ struct TekrarGorunum: View {
             }
         }
         .navigationTitle("Tekrar")
+        .temaZemini()
     }
 }

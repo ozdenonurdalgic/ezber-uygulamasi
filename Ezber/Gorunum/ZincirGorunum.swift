@@ -41,6 +41,7 @@ struct ZincirGorunum: View {
             .padding()
         }
         .navigationTitle("Zincir")
+        .temaZemini()
         .toolbar { Toggle("Metin", isOn: $metinAcik).toggleStyle(.button) }
     }
 }

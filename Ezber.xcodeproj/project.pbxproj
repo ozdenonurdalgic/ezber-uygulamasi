@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		1ED996E6E3A9C496F351027A /* Tema.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0E084DFE63A161702EBD16 /* Tema.swift */; };
 		263C638C882C652BECE6E020 /* cagrisimlar.json in Resources */ = {isa = PBXBuildFile; fileRef = 7FA4A9255D79731EBF851FD2 /* cagrisimlar.json */; };
 		2E737BCAF78B8F945C7F5B25 /* ZincirGorunum.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7DC2C6409E7745BB02442B9 /* ZincirGorunum.swift */; };
 		40510AEADFB2B9D99231929D /* Bilesenler.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA6BE97FE7C3181A7C4478DA /* Bilesenler.swift */; };
@@ -36,6 +37,7 @@
 		964F6B1BE3C52E0E5A3CD300 /* fonetik.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = fonetik.json; sourceTree = "<group>"; };
 		97352A82457C355AB2B558C9 /* Kart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Kart.swift; sourceTree = "<group>"; };
 		A17A41C2DEDDD03A8A0EC931 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AB0E084DFE63A161702EBD16 /* Tema.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tema.swift; sourceTree = "<group>"; };
 		AD8FB428F1C92FFBD5E255B2 /* KokGorunum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KokGorunum.swift; sourceTree = "<group>"; };
 		C8FB72FEED322B8EC010BBB4 /* Ezber.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Ezber.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		DA6BE97FE7C3181A7C4478DA /* Bilesenler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bilesenler.swift; sourceTree = "<group>"; };
@@ -88,6 +90,7 @@
 			isa = PBXGroup;
 			children = (
 				97352A82457C355AB2B558C9 /* Kart.swift */,
+				AB0E084DFE63A161702EBD16 /* Tema.swift */,
 				FEC1C6E56D2913F95995F617 /* Veri.swift */,
 			);
 			path = Model;
@@ -197,6 +200,7 @@
 				70495B73C174BF289A67677D /* KokGorunum.swift in Sources */,
 				B09F6DF80ED0BAD15372AD34 /* OgrenGorunum.swift in Sources */,
 				EE5E811199588B512F8D0EAA /* SurelerGorunum.swift in Sources */,
+				1ED996E6E3A9C496F351027A /* Tema.swift in Sources */,
 				F43479D70AF63F0EE7C2315D /* Veri.swift in Sources */,
 				2E737BCAF78B8F945C7F5B25 /* ZincirGorunum.swift in Sources */,
 			);
