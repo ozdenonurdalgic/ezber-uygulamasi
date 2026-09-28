@@ -8,7 +8,6 @@ L_SAAT = ("sâ'a", "saat (kıyamet)", "Dev bir kum saatinin son taneleri akıyor
 L_DUA = ("ed'û · ud'û", "dua (çağırmak)", "Avuçlar göğe açılmış: 'Yalvarın!'")
 L_TENZIL = ("tenzîl", "tenzil (indirilmek)", "Gökten yavaşça inen, ışıklı bir kitap.")
 L_VELI = ("veliyy", "veli (dost, koruyucu)", "Omzuna koruyucu bir el konuyor.")
-L_ASMA = ("ta'âlâ · 'aliyy", "âli (yüce)", "Başını kaldırıp bakıyorsun: tepe görünmüyor, çok yüce.")
 PARTI = {
 40: ("Mü'min 'inanan' demek: Firavun'un sarayında imanını gizleyen bir adam; yakasının içinde saklı küçük bir ışık. Sûrenin diğer adı Gâfir: 'bağışlayan'.",
      "Bir HOROZ (40) sabah ötüyor; öttüğü çatının üstünde iki harf yanıyor: HÂ MÎM, bir hamam kapısında.", {
@@ -94,7 +93,7 @@ PARTI = {
  18: ([("yevme-l-âzife", "ezif → yaklaşan gün", "Sireni yaklaşan bir felaket."),
        ("hanâcir", "hançere (gırtlak)", "Yürekler gırtlağa dayanmış, yutkunuyorlar."),
        ("hamîm · şefî'", "hami, şefaat", "Zalimin yanında ne bir dost ne bir şefaatçi var.")],
-      "Onları yaklaşan günle uyar; yürekler gırtlağa dayanmış; zalimlerin ne dostu ne sözü dinlenir şefaatçisi var.",
+      "Onları yaklaşan günle uyar; yürekler gırtlağa dayanmış; zalimlerin ne yakın dostu ne sözü geçen şefaatçisi var.",
       "Kalabalıkta kaçamak bakan gözler."),
  19: ([("hâinete-l-a'yün", "hain göz", "Kaçamak, hain bir göz kırpması; biliniyor."),
        ("tuhfi-s-sudûr", "sadr (göğüs) gizler", "Göğsün içindeki kilitli kutu; o da biliniyor.")],
@@ -235,10 +234,10 @@ PARTI = {
        ("hakeme beyne-l-'ibâd", "hüküm", "Tokmak inmiş: hüküm verilmiş.")],
       "Büyüklenenler: 'Hepimiz içindeyiz; Allah kullar arasında hükmünü verdi.'",
       "Ateşin kapısındaki bekçilere dönüp yalvarıyorlar."),
- 49: ([("hazeneti cehennem", "hazine (bekçiler)", "Ateşin kapısında anahtarlı bekçiler; ışık ve kanat hışırtısı."),
+ 49: ([("hazeneti cehennem", "hazine (bekçiler)", "Ateşin kapısında anahtar şıngırtısı; ışık ve kanat hışırtısı."),
        ("yühaffif", "hafif", "'Bir gün olsun hafiflesin!'")],
       "Ateştekiler bekçilere: 'Rabbinize yalvarın, azabı bir gün olsun hafifletsin.'",
-      "Bekçiler delil dosyalarını hatırlatıyor."),
+      "Kapıdan bir ses delil dosyalarını hatırlatıyor."),
  50: ([("belâ", "belâ → evet", "Başlarını sallıyorlar: 'Evet, geldi.'"),
        ("fed'û", "dua edin", "'Öyleyse kendiniz yalvarın!'"),
        ("dalâl", "dalalet (boşa)", "Duaları boşluğa savruluyor.")],
