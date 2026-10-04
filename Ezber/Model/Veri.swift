@@ -51,7 +51,7 @@ struct Fonetik: Codable {
 
 enum Kaynak {
     static func yukle<T: Decodable>(_ ad: String, _ tur: T.Type) -> T {
-        guard let url = Bundle.main.url(forResource: ad, withExtension: "json"),
+        guard let url = Bundle(for: EzberDepo.self).url(forResource: ad, withExtension: "json"),
               let veri = try? Data(contentsOf: url),
               let deger = try? JSONDecoder().decode(T.self, from: veri)
         else { fatalError("\(ad).json okunamadı") }
